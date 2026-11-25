@@ -1,0 +1,12 @@
+# Heavy sprite assets are not needed by the headless evaluator
+simulator/pokemon/
+
+# Hidden opponent variants must never be used for tuning
+simulator/variants_private/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Scratch copy left over from log triage
+temp

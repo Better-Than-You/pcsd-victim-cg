@@ -1,0 +1,59 @@
+{
+  "team_name": "team_b_coverage",
+  "pokemon": [
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "night-slash",
+        "brick-break",
+        "shadow-claw"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "thunderbolt",
+        "psychic"
+      ]
+    },
+    {
+      "species": "roserade",
+      "moves": [
+        "energy-ball",
+        "giga-drain",
+        "sludge-bomb",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "electabuzz",
+      "moves": [
+        "thunderbolt",
+        "ice-punch",
+        "fire-punch",
+        "psychic"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "rock-slide"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "volt-tackle",
+        "thunderbolt",
+        "iron-tail",
+        "shock-wave"
+      ]
+    }
+  ]
+}

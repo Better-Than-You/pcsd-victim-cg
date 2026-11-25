@@ -1,0 +1,58 @@
+# Policy design
+
+Submission: `policy2.py` (identical to `policy.py`). It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes `python -m engine.policy --check`.
+
+## Observation contract
+
+From `simulator/engine/battle.py::Battle.observation()`:
+
+```
+turn, active_pokemon, bench, opponent_active, opponent_remaining_count,
+legal_actions, battle_history
+```
+
+Own active keys: `species`, `types`, `stats` (`hp/atk/def/spa/spd/spe`), `current_hp`, `max_hp`, `hp_percent`, `status`, `stat_stages` (`attack/defense/sp_atk/sp_def/speed/accuracy/evasion`), `moves` (with `identifier`, `pp`, etc.).
+
+Opponent active keys are intentionally limited: `species`, `types`, `hp_percent`, `status`, `stat_stages`, `known_moves`. No bench, seed, variant, or exact HP.
+
+Bench entries include their own index, stats, HP, status, stages, and moves.
+
+## Static tables
+
+- `OPP_STATS`: level-50, IV31/EV0 stats for all default-form species with BST ≥ 430, plus `giratina-altered`. Tuple order `(hp, atk, def, spa, spd, spe)`.
+- `MOVE_INFO`: type, category, power, accuracy, priority, crit rate for every supported damaging move, plus `shadow-force` and `shadow-bone`, which Cynthia can use but participants cannot.
+- `TYPE_CHART`: non-1.0 multipliers only.
+- `CRIT_PROB`, `RECOIL_MOVES`, `DRAIN_MOVES`.
+
+These tables were generated from the CSVs in `simulator/cynthia_data`; the generator artifacts are preserved in `tools/provenance/`.
+
+## Decision flow
+
+1. Read `legal_actions`. If empty, return `struggle`.
+2. If no legal move remains, pick the best healthy bench Pokémon via `_switch_score(..., forced=True)`; otherwise fall back to a legal struggle/action.
+3. For every legal move, compute `_move_value`: exact min/avg/max damage using the engine's floor-by-floor formula, crit probability, accuracy stages, STAB, and type effectiveness. Score is expected fraction of opponent HP plus bonuses for guaranteed KO, near-KO, and priority; small penalties for recoil, low PP, and drains.
+4. **Proactive switching** only when:
+   - cooldown allows it (`turn - _last_switch_turn >= 2`), and
+   - the best move does <14% of opponent HP (walled), **or** the predicted incoming hit is lethal and the best move does <32% (in danger), and
+   - the best bench switch beats `stay_score` by >35 points.
+5. Otherwise return the highest-scoring move.
+6. Any exception falls back to a legal move/struggle.
+
+## Behaviours observed in real logs
+
+- Almost no voluntary switches occur. Every switch in the six supplied wins follows a faint. This is desirable: proactive switching gives Cynthia a free attack.
+- Turn-1 actions can be "wrong" if Cynthia leads a previously unrevealed type — e.g. Strength into Giratina for 0 damage — but her send-out turn does not attack, so the cost is only PP.
+- The policy correctly never sends Ralts or Pichu into a healthy Cynthia Pokémon in any winning log.
+
+## Tuning status
+
+Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, cooldowns 1/2/3, and walled threshold 0.20 all held at 85.0%; more aggressive danger threshold dropped to 83.3%. Do not change these without real loss logs.
+
+## Validation checklist after any edit
+
+```bash
+cd simulator && python -m engine.policy --check ../policy.py && cd ..
+N_SEEDS=50 python tools/bench.py team_current
+```
+
+Keep decisions under 1 second; current latency is ~1 ms after warm-up.

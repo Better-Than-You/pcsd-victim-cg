@@ -1,0 +1,59 @@
+{
+  "team_name": "team_d_bulky",
+  "pokemon": [
+    {
+      "species": "vaporeon",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "shadow-ball",
+        "signal-beam"
+      ]
+    },
+    {
+      "species": "gliscor",
+      "moves": [
+        "earthquake",
+        "stone-edge",
+        "x-scissor",
+        "night-slash"
+      ]
+    },
+    {
+      "species": "skarmory",
+      "moves": [
+        "brave-bird",
+        "steel-wing",
+        "rock-slide",
+        "x-scissor"
+      ]
+    },
+    {
+      "species": "staraptor",
+      "moves": [
+        "brave-bird",
+        "aerial-ace",
+        "quick-attack",
+        "u-turn"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "rock-slide"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "volt-tackle",
+        "thunderbolt",
+        "iron-tail",
+        "shock-wave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+=== Cynthia's Gauntlet Battle Log ===
+Seed: 792963 | Variant: public
+Total Events: 88
+--------------------------------------------------
+
+--- Turn 1 ---
+[Cynthia (B)] Sent out GIRATINA-ALTERED!
+[Player (A)] SLAKING used STRENGTH (PP: 14)
+[Cynthia (B)] GIRATINA-ALTERED took 0 dmg (0x) (HP: 225/225)
+
+--- Turn 2 ---
+[Player (A)] SLAKING used ICE-PUNCH (PP: 14)
+[Cynthia (B)] GIRATINA-ALTERED took 86 dmg (2x) (HP: 139/225)
+[Cynthia (B)] GIRATINA-ALTERED used AURA-SPHERE (PP: 19)
+[Player (A)] SLAKING took 98 dmg (2x) (HP: 127/225)
+
+--- Turn 3 ---
+[Player (A)] SLAKING used ICE-PUNCH (PP: 13)
+[Cynthia (B)] GIRATINA-ALTERED took 78 dmg (2x) (HP: 61/225)
+[Cynthia (B)] GIRATINA-ALTERED used AURA-SPHERE (PP: 18)
+[Player (A)] SLAKING took 108 dmg (2x) (HP: 19/225)
+
+--- Turn 4 ---
+[Player (A)] SLAKING used ICE-PUNCH (PP: 12)
+[Cynthia (B)] GIRATINA-ALTERED took 74 dmg (2x) (HP: 0/225)
+[Cynthia (B)] GIRATINA-ALTERED fainted!
+[Cynthia (B)] Sent out LUCARIO!
+
+--- Turn 5 ---
+[Cynthia (B)] LUCARIO used EXTREME-SPEED (PP: 4)
+[Player (A)] SLAKING took 38 dmg (HP: 0/225)
+[Player (A)] SLAKING fainted!
+[Player (A)] Sent out STARMIE!
+
+--- Turn 6 ---
+[Player (A)] STARMIE used SURF (PP: 14)
+[Cynthia (B)] LUCARIO took 162 dmg [CRITICAL HIT!] (HP: 0/145)
+[Cynthia (B)] LUCARIO fainted!
+[Cynthia (B)] Sent out ROSERADE!
+
+--- Turn 7 ---
+[Player (A)] STARMIE used PSYCHIC (PP: 9)
+[Cynthia (B)] ROSERADE took 108 dmg (2x) (HP: 27/135)
+[Cynthia (B)] ROSERADE used ENERGY-BALL (PP: 9)
+[Player (A)] STARMIE took 144 dmg (2x) (HP: 0/135)
+[Player (A)] STARMIE fainted!
+[Player (A)] Sent out ALAKAZAM!
+
+--- Turn 8 ---
+[Player (A)] ALAKAZAM used PSYCHIC (PP: 9)
+[Cynthia (B)] ROSERADE took 152 dmg (2x) (HP: 0/135)
+[Cynthia (B)] ROSERADE fainted!
+[Cynthia (B)] Sent out GASTRODON!
+
+--- Turn 9 ---
+[Player (A)] ALAKAZAM used ENERGY-BALL (PP: 9)
+[Cynthia (B)] GASTRODON took 204 dmg (4x) (HP: 0/186)
+[Cynthia (B)] GASTRODON fainted!
+[Cynthia (B)] Sent out GARCHOMP!
+
+--- Turn 10 ---
+[Player (A)] ALAKAZAM used PSYCHIC (PP: 8)
+[Cynthia (B)] GARCHOMP took 153 dmg [CRITICAL HIT!] (HP: 30/183)
+[Cynthia (B)] GARCHOMP used EARTHQUAKE (PP: 9)
+[Player (A)] ALAKAZAM took 148 dmg (HP: 0/130)
+[Player (A)] ALAKAZAM fainted!
+[Player (A)] Sent out STARAPTOR!
+
+--- Turn 11 ---
+[Cynthia (B)] GARCHOMP used STONE-EDGE (PP: 4)
+[Player (A)] STARAPTOR took 132 dmg (2x) (HP: 28/160)
+[Player (A)] STARAPTOR used BRAVE-BIRD (PP: 14)
+[Cynthia (B)] GARCHOMP took 88 dmg (HP: 0/183)
+[Cynthia (B)] GARCHOMP fainted!
+[Player (A)] STARAPTOR took 9 dmg (HP: 19/160)
+[Cynthia (B)] Sent out MILOTIC!
+
+--- Turn 12 ---
+[Player (A)] STARAPTOR used BRAVE-BIRD (PP: 13)
+[Cynthia (B)] MILOTIC took 99 dmg (HP: 71/170)
+[Player (A)] STARAPTOR took 32 dmg (HP: 0/160)
+[Player (A)] STARAPTOR fainted!
+[Player (A)] Sent out RALTS!
+
+--- Turn 13 ---
+[Cynthia (B)] MILOTIC used SURF (PP: 14)
+[Player (A)] RALTS took 253 dmg [CRITICAL HIT!] (HP: 0/103)
+[Player (A)] RALTS fainted!
+[Player (A)] Sent out PICHU!
+
+--- Turn 14 ---
+[Cynthia (B)] MILOTIC used SURF (PP: 13)
+[Player (A)] PICHU took 118 dmg (HP: 0/95)
+[Player (A)] PICHU fainted!
+
+[Battle Over] Winner: Side B via all_opponents_fainted

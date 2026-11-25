@@ -1,0 +1,59 @@
+{
+  "team_name": "team_h_no_alakazam",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "thunderbolt",
+        "psychic"
+      ]
+    },
+    {
+      "species": "staraptor",
+      "moves": [
+        "brave-bird",
+        "take-down",
+        "aerial-ace",
+        "quick-attack"
+      ]
+    },
+    {
+      "species": "sneasel",
+      "moves": [
+        "ice-punch",
+        "x-scissor",
+        "shadow-claw",
+        "brick-break"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "rock-slide"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "team_name": "team_official_best",
+  "pokemon": [
+    {
+      "species": "roserade",
+      "moves": [
+        "seed-bomb",
+        "energy-ball",
+        "giga-drain",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-beam",
+        "blizzard",
+        "ice-punch",
+        "dark-pulse"
+      ]
+    },
+    {
+      "species": "flygon",
+      "moves": [
+        "earthquake",
+        "dragon-pulse",
+        "earth-power",
+        "dragon-claw"
+      ]
+    },
+    {
+      "species": "sceptile",
+      "moves": [
+        "leaf-blade",
+        "seed-bomb",
+        "energy-ball",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "earthquake",
+        "ice-beam",
+        "blizzard",
+        "earth-power"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "volt-tackle",
+        "thunderbolt",
+        "thunder",
+        "thunder-punch"
+      ]
+    }
+  ]
+}

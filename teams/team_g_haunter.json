@@ -1,0 +1,59 @@
+{
+  "team_name": "team_g_haunter",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "thunderbolt",
+        "psychic"
+      ]
+    },
+    {
+      "species": "haunter",
+      "moves": [
+        "shadow-ball",
+        "sludge-bomb",
+        "thunderbolt",
+        "energy-ball"
+      ]
+    },
+    {
+      "species": "staraptor",
+      "moves": [
+        "brave-bird",
+        "take-down",
+        "aerial-ace",
+        "quick-attack"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "rock-slide"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    }
+  ]
+}
