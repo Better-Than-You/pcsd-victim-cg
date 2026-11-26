@@ -5,8 +5,8 @@
 # Usage:
 #   ./save_log.sh <logfile> [policy_num] [team_num]
 #
-#   policy_num  defaults to 2  (policy2.py)
-#   team_num    defaults to 2  (team2.json)
+#   policy_num  defaults to 4  (policy4.py)
+#   team_num    defaults to 5  (team5.json)
 #
 # Examples:
 #   ./save_log.sh ~/Downloads/log.txt
@@ -34,8 +34,8 @@ if [[ -z "$seed" ]]; then
     exit 1
 fi
 
-policy_num="${2:-2}"
-team_num="${3:-2}"
+policy_num="${2:-4}"
+team_num="${3:-5}"
 if [[ ! "$policy_num" =~ ^[0-9]+$ || ! "$team_num" =~ ^[0-9]+$ ]]; then
     echo "Error: policy_num and team_num must be integers" >&2
     exit 1

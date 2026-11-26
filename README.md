@@ -4,30 +4,29 @@ Gen 4 singles challenge: submit a legal 6-Pokémon team (≤40 points) and optio
 
 ## Ready-to-submit artifacts
 
-- `team2.json` — Slaking lead, then Starmie, Alakazam, Staraptor, Ralts, Pichu. Cost 40/40.
-- `policy2.py` — curated exact-damage policy. Identical copies without numbers: `team.json`, `policy.py`.
+- `team5.json` — promoted generalized priority core: Slaking, Weavile, Alakazam, Sneasel, Ralts, Swinub. Cost 40/40. `team.json` is the live copy.
+- `policy.py` — curated exact-damage policy with an accuracy-reliability penalty (`policy4`). `policy4.py` and `versions/policies/policy4.py` are identical numbered mirrors; `policy2.py` is the former active version.
 
-Real-simulator result: **91.8% over 500 simulations** (user-reported). Local proxy result: ~85–87% mean across six public variants.
+The old team (`versions/teams/team2.json`) scored **91.8% over 500 simulations** on the real simulator (user-reported); that figure no longer applies to `team5`. Official-engine local results, excluding the Giratina troll variant: old team **89.73%** over 500 seeds × nine variants; `team5` **91.51%** on the same seeds and **92.44%** on holdout seeds 500–699, with zero policy fallbacks (`docs/BENCHMARKS.md` §§9–10). Promoted `policy4` holds **91.51%** on seeds 0–499 and raises the holdout to **92.94%** (`docs/BENCHMARKS.md` §11). Per the updated intel, the troll team is not in private scoring.
+
+Every historical team and policy version lives in `versions/teams/` and `versions/policies/`. `VERSIONS.csv` in the repo root explains what each version was built for and whether it is active, archived, or rejected. The former `teams/`, `old_teams/`, and `old_policies/` folders (plus root `team4.json` and `policy1.py`) were removed as duplicates; the benchmark scripts now read `versions/`. The live submission files stay at `team.json` and `policy.py` because the benchmark scripts and submission workflow depend on those paths. `team5.json` and `versions/teams/team5.json` are byte-identical to the promoted `team.json`.
 
 ## Useful commands
 
 From the repo root:
 
 ```bash
-# Validate the policy (engine paths are relative to simulator/)
-cd simulator && python -m engine.policy --check ../policy.py && cd ..
+# Validate the policy against the official engine
+cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 
-# Local benchmark (N_SEEDS controls speed)
-N_SEEDS=50 python tools/bench.py team_current
+# Official-engine benchmark; omit troll for private-style scoring
+python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 
-# Compare policies
-N_SEEDS=50 python tools/bench_policy.py
-
-# File a real log as logs/log<seed>_2_2.txt
-./save_log.sh ~/Downloads/log.txt
+# File a real log as logs/log<seed>_4_5.txt
+./save_log.sh ~/Downloads/log.txt 4 5
 ```
 
-The local simulator lives in `simulator/`. It was moved from `/tmp/opencode/gauntlet-official`; headless evaluation does not need the 149 MB of sprites in `simulator/pokemon/`, which is git-ignored.
+The old reconstructed proxy engine in `simulator/` has been removed. `CynthiaXCustodia/` is the only local engine; it is organizer-supplied and git-ignored. Historical proxy tables remain in `docs/BENCHMARKS.md` §§1–8 for provenance only.
 
 ## Documentation
 

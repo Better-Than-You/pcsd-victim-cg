@@ -1,10 +1,10 @@
 # Policy design
 
-Submission: `policy2.py` (identical to `policy.py`). It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes `python -m engine.policy --check`.
+Submission: `policy.py` at the repo root; `versions/policies/policy4.py` is the identical numbered archive. `policy2.py` is the former active version. It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes both the proxy and official `python -m engine.policy --check`.
 
 ## Observation contract
 
-From `simulator/engine/battle.py::Battle.observation()`:
+From `CynthiaXCustodia/engine/battle.py::Battle.observation()`:
 
 ```
 turn, active_pokemon, bench, opponent_active, opponent_remaining_count,
@@ -24,13 +24,13 @@ Bench entries include their own index, stats, HP, status, stages, and moves.
 - `TYPE_CHART`: non-1.0 multipliers only.
 - `CRIT_PROB`, `RECOIL_MOVES`, `DRAIN_MOVES`.
 
-These tables were generated from the CSVs in `simulator/cynthia_data`; the generator artifacts are preserved in `tools/provenance/`.
+These tables were generated from the CSV data package; the generator artifacts are preserved in `tools/provenance/`. The removed proxy engine's `simulator/cynthia_data` copy is no longer used.
 
 ## Decision flow
 
 1. Read `legal_actions`. If empty, return `struggle`.
 2. If no legal move remains, pick the best healthy bench Pokémon via `_switch_score(..., forced=True)`; otherwise fall back to a legal struggle/action.
-3. For every legal move, compute `_move_value`: exact min/avg/max damage using the engine's floor-by-floor formula, crit probability, accuracy stages, STAB, and type effectiveness. Score is expected fraction of opponent HP plus bonuses for guaranteed KO, near-KO, and priority; small penalties for recoil, low PP, and drains.
+3. For every legal move, compute `_move_value`: exact min/avg/max damage using the engine's floor-by-floor formula, crit probability, accuracy stages, STAB, and type effectiveness. Score is expected fraction of opponent HP plus bonuses for guaranteed KO, near-KO, and priority; small penalties for recoil, low PP, and drains. `policy4` adds a 60-point penalty below 85% accuracy and an 8-point bonus at 95%+ accuracy, which stops Alakazam from repeatedly choosing missed Focus Blast over Psychic.
 4. **Proactive switching** only when:
    - cooldown allows it (`turn - _last_switch_turn >= 2`), and
    - the best move does <14% of opponent HP (walled), **or** the predicted incoming hit is lethal and the best move does <32% (in danger), and
@@ -46,17 +46,19 @@ These tables were generated from the CSVs in `simulator/cynthia_data`; the gener
 
 ## Tuning status
 
-Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, cooldowns 1/2/3, and walled threshold 0.20 all held at 85.0%; more aggressive danger threshold dropped to 83.3%. Do not change these without real loss logs. Status/support ideas that would require a policy change are parked in `docs/STATUS_TECH.md`.
+Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, cooldowns 1/2/3, and walled threshold 0.20 all held at 85.0%; more aggressive danger threshold dropped to 83.3%.
+
+Proactive switching out of predicted super-effective hits was revisited on the official engine in 2026-11-26 after a user log highlighted Weavile vs Lucario. Broad lethal-threat switching dropped to 74.2–74.4% on seeds 0–49 (baseline 90.0%); a narrow 4×-only rule with a safe-switch filter reached 89.3% on the screen and 91.31% over seeds 0–499 (baseline 91.51%). In almost every changed battle, Weavile switches away from Lucario instead of landing Brick Break, then Alakazam/Ralts/Sneasel are stranded without chip damage. Adding the accuracy penalty recovers some of that, but still trails the reliability-only policy. Do not add these switches without new evidence. Status/support ideas that would require a policy change are parked in `docs/STATUS_TECH.md`.
 
 ## Team-3 specialization
 
-`policy3.py` is the same AST-safe damage engine as `policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `team3.json` preserves legality and flexibility, but the measured best play is still to spend the turn on damage.
+`versions/policies/policy3.py` is the same AST-safe damage engine as `policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `versions/teams/team3.json` preserves proxy legality only — the official engine rejects that team — and the measured best play is still to spend the turn on damage.
 
 ## Validation checklist after any edit
 
 ```bash
-cd simulator && python -m engine.policy --check ../policy.py && cd ..
-N_SEEDS=50 python tools/bench.py team_current
+cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
+python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 ```
 
 Keep decisions under 1 second; current latency is ~1 ms after warm-up.

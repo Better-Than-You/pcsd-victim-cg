@@ -1,6 +1,6 @@
 # Progression log
 
-Chronological record of decisions, evidence, and reversals. Numbers below are from the local proxy unless explicitly marked **real sim**.
+Chronological record of decisions, evidence, and reversals. Numbers below are from the former local proxy unless explicitly marked **real sim** or **official engine**. The proxy engine has been removed; those tables are historical provenance only.
 
 ## 1. Reading the original log
 
@@ -10,8 +10,8 @@ That log was also a **loss**: Slaking killed Giratina, died to Lucario's Extreme
 
 ## 2. Auditing the original artifacts
 
-- `old_teams/team1.json`: legal, cost 40/40 — Slaking 13, Starmie 9, Alakazam 8, Staraptor 8, Ralts 1, Pichu 1.
-- `policy1.py`: used guessed observation keys and contained dead setup/recovery logic. It scored 46.7% mean across six public variants.
+- `versions/teams/team1.json`: legal, cost 40/40 — Slaking 13, Starmie 9, Alakazam 8, Staraptor 8, Ralts 1, Pichu 1.
+- `versions/policies/policy1.py`: used guessed observation keys and contained dead setup/recovery logic. It scored 46.7% mean across six public variants.
 
 ## 3. Building the curated policy
 
@@ -37,7 +37,7 @@ The curated policy was kept.
 
 ## 4. Screening team archetypes
 
-Eight archetypes were built and validated in `teams/`. On 50 seeds × 6 public variants with the curated policy:
+Eight archetypes were built and validated; they now live in `versions/teams/`. On 50 seeds × 6 public variants with the curated policy:
 
 | Team | Mean |
 |---|---:|
@@ -88,11 +88,11 @@ Switch margin (15/35/55), cooldown (1/2/3), walled threshold (0.14/0.20) all lef
 
 Artifacts were numbered `team2.json` / `policy2.py`, and `save_log.sh` was added to file real logs as `log<seed>_2_2.txt`.
 
-**Real sim, user-reported: 91.8% win rate over 500 simulations**, with and without Giratina-Altered present. This is the headline result and supersedes the proxy numbers.
+**Real sim, user-reported: 91.8% win rate over 500 simulations** for `team2`, with and without Giratina-Altered present. This superseded the proxy numbers at the time; the later promoted `team5` has not yet been measured on the real simulator (§13).
 
 ## 9. Log analysis follow-up
 
-Six logs were supplied as "3 wins, 3 losses", but all six are wins; `temp` is a duplicate of one of them. Analysis of the six wins and the single older loss is in `docs/LOG_ANALYSIS.md`. The immediate blocker is obtaining genuine losing logs before attempting to close the remaining 8.2%.
+Six logs were supplied as "3 wins, 3 losses", but all six are wins; the duplicate `temp` file was removed. Analysis of the six wins and the single older loss is in `docs/LOG_ANALYSIS.md`. The immediate blocker is obtaining genuine losing logs before attempting to close the remaining 8.2%.
 
 ## 10. CSV-driven status/setup engine rewrite
 
@@ -115,6 +115,20 @@ Loss diagnosis showed why: every deliberate Recover/Calm Mind/Thunder Wave/Will-
 
 ## 12. Archive and generalist build
 
-`team2.json`/`team3.json` moved to `old_teams/`, `policy2.py`/`policy3.py` to `old_policies/`; `team.json` + `policy.py` remain the active submission.
+Numbered versions and archetypes now live only in `versions/teams/` and `versions/policies/`; the former `old_teams/`, `old_policies/`, and `teams/` duplicate folders were removed. `team.json` + `policy.py` remain the active submission.
 
-A user request for "general Pokémon like Garchomp or Metagross" led to a screen of pseudo-legendary cores with the existing damage policy. Garchomp + Starmie + Alakazam + Staraptor + Kirlia + Pichu (`team4.json`) was the best generalist at 63.2% mean over 100 seeds × six variants, versus 86.8% for the submission. Garchomp + Metagross cores collapsed to ~29% because two 11-point mons force three frail slots. Loss logs show why: Garchomp is 4× weak to Ice Beam and Cynthia's Gastrodon/Milotic both carry it, so the lead is often one-shot before trading. Slaking's 225 HP / 180 Atk has no legal general-team replacement under the 40-point cap. See `docs/BENCHMARKS.md` §8.
+A user request for "general Pokémon like Garchomp or Metagross" led to a screen of pseudo-legendary cores with the existing damage policy. Garchomp + Starmie + Alakazam + Staraptor + Kirlia + Pichu (`versions/teams/team4.json`) was the best generalist at 63.2% mean over 100 seeds × six variants, versus 86.8% for the submission. The official engine also rejects its `close-combat`. Garchomp + Metagross cores collapsed to ~29% because two 11-point mons force three frail slots. Loss logs show why: Garchomp is 4× weak to Ice Beam and Cynthia's Gastrodon/Milotic both carry it, so the lead is often one-shot before trading. Slaking's 225 HP / 180 Atk has no legal general-team replacement under the 40-point cap. See `docs/BENCHMARKS.md` §8.
+
+## 13. Official-engine generalist build — `team5`
+
+The updated intel rules out the Giratina troll variant and confirms Glaceon in one private variant, with Salamence rumoured. That changes the target: the old team's 73.8–76.8% Salamence rows matter more than its 74.0% troll row. I screened 27 legal 40-point builds on the official engine using seeds 0–49 and nine non-troll variants. Single swaps with Sneasel, Weavile, Glaceon, Froslass, Rotom or Electabuzz all lost too much elsewhere; the only build that held the screen mean while fixing Salamence was the redundant priority core:
+
+Slaking / Weavile / Alakazam / Sneasel / Ralts / Swinub (`team5.json`, 40 points). It keeps Slaking, Alakazam and Ralts, replaces Starmie with Weavile, and replaces Staraptor + Pichu with Sneasel + Swinub's priority Ice core.
+
+Full official comparison with `troll` excluded: old team 89.73% over seeds 0–499 versus `team5` 91.51%; on holdout seeds 500–699, 90.11% versus 92.44%. Zero policy fallbacks. `team5` gives up defensive/speed/status matchups (e.g. defensive 81.8% vs 96.4%) but gains 20+ points on Salamence swaps (94.2% vs 73.8%). It was promoted to `team.json`; the old 91.8% real-simulator result remains attributable to `team2` and must be revalidated for the new pair. See `docs/BENCHMARKS.md` §10.
+
+## 14. Policy reliability fix — `policy4`
+
+A user log highlighted Weavile sitting in against Lucario and taking a 4× Fighting hit, so proactive switching was tested on the official engine. Broad "incoming hit can KO" switching fell to 74.2–74.4% on seeds 0–49 (baseline 90.0%). Narrowing it to 4× super-effective hits with a safe-switch filter recovered most of the loss but still scored 91.31% over seeds 0–499 versus 91.51% baseline. The changed battles were almost all Weavile-vs-Lucario turns where switching away gave up Brick Break chip damage and left Alakazam, Ralts or Sneasel unable to finish.
+
+The underlying issue was move choice after a switch: Alakazam repeatedly picked 70%-accuracy Focus Blast over Psychic and missed. `policy4` keeps the original switch rules and adds a 60-point penalty to moves below 85% accuracy plus an 8-point bonus at 95%+. Official engine, troll excluded: 91.51% on seeds 0–499 (same as baseline) and 92.94% on holdout 500–699 (baseline 92.44%), with zero fallbacks. Across 700 seeds that is +9 wins. `policy4` was promoted to `policy.py`, archived as `versions/policies/policy4.py`; the rejected switch policy is preserved as `versions/policies/policy_switch_lethal_rejected.py`. See `docs/BENCHMARKS.md` §11.

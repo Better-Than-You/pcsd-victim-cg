@@ -1,0 +1,11 @@
+public_canonical             457/500   91.40%  turns=12.11  fallbacks=  0  first_faint=slaking   37.6s
+offensive                    480/500   96.00%  turns=10.60  fallbacks=  0  first_faint=slaking   56.8s
+defensive                    409/500   81.80%  turns=12.56  fallbacks=  0  first_faint=slaking   59.5s
+speed                        468/500   93.60%  turns=12.07  fallbacks=  0  first_faint=slaking   34.6s
+status                       449/500   89.80%  turns=12.30  fallbacks=  0  first_faint=slaking   36.0s
+glaceon                      482/500   96.40%  turns=10.27  fallbacks=  0  first_faint=slaking   30.8s
+salamence                    471/500   94.20%  turns=12.03  fallbacks=  0  first_faint=slaking   33.0s
+glaceon_salamence            491/500   98.20%  turns= 9.92  fallbacks=  0  first_faint=slaking   31.5s
+glaceon_for_roserade_salamence 411/500   82.20%  turns=13.33  fallbacks=  0  first_faint=slaking   34.9s
+Wrote /home/phoenix/Projects/brainstrom projects/gauntlet-sim/logs/official_eval_team5_candidate_0_499.json
+OVERALL: 4118/4500 = 91.51%

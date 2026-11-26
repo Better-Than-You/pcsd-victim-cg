@@ -324,6 +324,10 @@ def _move_value(active, opp, opp_stats, opp_stages, move, opp_hp):
     frac = exp_d / max(1.0, opp_hp)
 
     score = frac * 100.0
+    if acc < 0.85:
+        score -= 60.0
+    elif acc >= 0.95:
+        score += 8.0
     if min_d >= opp_hp and acc >= 0.90:
         score += 240.0
     elif max_d >= opp_hp and acc >= 0.70:

@@ -50,4 +50,4 @@ Verified against `references/moves.csv` and `references/learnsets.csv` with `eng
 
 ## If/when the rules change
 
-Keep Slaking in slot 0 and the four core damage sets intact. Benchmark 100 seeds × the six public variants against the 86.8% proxy / 91.8% real baseline. Promote only at ≥90% proxy mean with no variant regressing more than 3 points, then confirm on the real simulator. Never tune against `simulator/variants_private/`.
+Keep Slaking in slot 0. The active team is now `team5`, so "the four core damage sets" refers to the old `team2` experiment, not the submission. Benchmark candidates with `tools/official_bench.py` against the active 91.51% / 92.44% official-engine results (seeds 0–499 / 500–699, troll excluded), then confirm on the real simulator. Promote only if the gain holds on holdout seeds. Never tune against `CynthiaXCustodia/variants_private/`; the old `simulator/variants_private/` path no longer exists.

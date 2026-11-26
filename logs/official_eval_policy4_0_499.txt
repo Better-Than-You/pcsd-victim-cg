@@ -1,0 +1,16 @@
+# official_eval_policy4_0_499
+team: /home/phoenix/Projects/brainstrom projects/gauntlet-sim/team.json
+policy: /home/phoenix/Projects/brainstrom projects/gauntlet-sim/policy.py
+seeds: 0-499
+
+public_canonical                    458/ 500  91.60%  fallbacks=0
+offensive                           480/ 500  96.00%  fallbacks=0
+defensive                           404/ 500  80.80%  fallbacks=0
+speed                               469/ 500  93.80%  fallbacks=0
+status                              449/ 500  89.80%  fallbacks=0
+glaceon                             482/ 500  96.40%  fallbacks=0
+salamence                           471/ 500  94.20%  fallbacks=0
+glaceon_salamence                   491/ 500  98.20%  fallbacks=0
+glaceon_for_roserade_salamence      414/ 500  82.80%  fallbacks=0
+
+OVERALL: 4118/4500 = 91.51%

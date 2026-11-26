@@ -10,7 +10,6 @@
 | `logs/log622413_2_2.txt` | Win | 11 | Alakazam takes 274 crit Earthquake, Starmie still wins |
 | `logs/log622569_2_2.txt` | Win | 12 | Giratina lead; turn-1 wasted Strength; crit Focus Blast on Lucario |
 | `logs/log622592_2_2.txt` | Win | 10 | Crit Ice Punch kills Giratina in two hits |
-| `temp` | Win | 11 | Byte-identical to `622413` |
 | `logs/log792963_1_1.txt` | **Loss** | 14 | Old policy 1 / team 1; chain breaks at Milotic |
 
 The six new logs are all wins. There are no losing logs from policy 2 / team 2 in the repo.

@@ -1,0 +1,294 @@
+"""Headless benchmark against the official CynthiaXCustodia simulator.
+
+This harness imports the simulator package in ``CynthiaXCustodia/`` directly, so
+results use the official engine (validator, damage, Cynthia AI). The former
+local proxy in ``simulator/`` has been removed.
+
+It never reads or tunes against ``CynthiaXCustodia/variants_private/``.
+Publicly shipped variants and locally defined, intel-driven "what-if" variants
+(no legendaries/mythicals, Glaceon/Salamence swaps, crit-boosted RNG) are used
+only for robustness checks.
+
+Example:
+    python tools/official_bench.py --variants troll,public_canonical,offensive \
+        --seeds 100 --out logs/official_eval.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import time
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SIM = ROOT / "CynthiaXCustodia"
+import sys
+
+sys.path.insert(0, str(SIM))
+
+# engine.data resolves cynthia_data/ relative to the process working directory.
+import os
+
+os.chdir(SIM)
+
+from engine import runner
+from engine.config import get_mechanics, set_mechanics_path
+from engine.cynthia import CynthiaBot as _OfficialCynthiaBot
+from engine.data import load_all
+from engine.policy import check_policy_file, load_policy_callable
+from engine.validator import validate_team
+
+VARIANTS_DIR = SIM / "variants"
+TMP_VARIANTS = Path("/tmp/opencode/gauntlet_official_variants")
+TMP_CONFIG = TMP_VARIANTS / "mechanics.json"
+
+# Cynthia's D/P/Pt core (the canonical public team), with only supported moves.
+CORE_TEAM = [
+    {"species": "spiritomb", "moves": ["dark-pulse", "shadow-ball", "silver-wind", "psychic"]},
+    {"species": "roserade", "moves": ["sludge-bomb", "energy-ball", "shadow-ball", "extrasensory"]},
+    {"species": "gastrodon", "moves": ["earthquake", "surf", "ice-beam", "sludge-bomb"]},
+    {"species": "lucario", "moves": ["aura-sphere", "dragon-pulse", "flash-cannon", "extreme-speed"]},
+    {"species": "milotic", "moves": ["hydro-pump", "surf", "ice-beam", "dragon-pulse"]},
+    {"species": "garchomp", "moves": ["earthquake", "dragon-claw", "stone-edge", "brick-break"]},
+]
+
+# Intel-driven "0-2 swaps" from the published D/P/Pt core.
+SWAP_SPECIES = {
+    "glaceon": {"species": "glaceon", "moves": ["ice-beam", "shadow-ball", "water-pulse", "quick-attack"]},
+    "salamence": {
+        "species": "salamence",
+        "moves": ["dragon-claw", "aerial-ace", "fire-blast", "earthquake"],
+    },
+}
+
+# (variant name, team slot indexes to replace, replacement keys)
+CUSTOM_SPEC = {
+    "public_canonical": (),
+    "glaceon": ((0, "glaceon"),),
+    "salamence": ((5, "salamence"),),
+    "glaceon_salamence": ((0, "glaceon"), (5, "salamence")),
+    # Roserade -> Glaceon, Garchomp -> Salamence: a second distinct placement.
+    "glaceon_for_roserade_salamence": ((1, "glaceon"), (5, "salamence")),
+}
+
+PUBLISHED = {"troll": "policy.json", "public_bot": "public.json"}
+CRIT_BASE = [0.0625, 0.125, 0.25, 1.0 / 3.0, 0.5]
+
+
+def resolve_input(path: str) -> Path:
+    """Resolve CLI paths against the repo root, not the simulator working dir."""
+    p = Path(path)
+    return (p if p.is_absolute() else ROOT / p).resolve()
+
+
+def parse_seeds(spec: str) -> list[int]:
+    seeds: list[int] = []
+    for part in spec.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if "-" in part:
+            lo, hi = part.split("-", 1)
+            seeds.extend(range(int(lo), int(hi) + 1))
+        else:
+            seeds.append(int(part))
+    return seeds
+
+
+def build_variant_configs() -> dict[str, Path]:
+    """Write intel-driven variant configs to /tmp (never into variants_private/)."""
+    TMP_VARIANTS.mkdir(parents=True, exist_ok=True)
+    overrides: dict[str, Path] = {}
+    base = json.loads((VARIANTS_DIR / "public.json").read_text(encoding="utf-8"))
+    for name, alias in PUBLISHED.items():
+        overrides[name] = VARIANTS_DIR / alias
+    for name, swaps in CUSTOM_SPEC.items():
+        cfg = json.loads(json.dumps(base))
+        cfg["variant"] = name
+        team = [dict(p) for p in CORE_TEAM]
+        for idx, key in swaps:
+            team[idx] = dict(SWAP_SPECIES[key])
+        cfg["team"] = team
+        path = TMP_VARIANTS / f"{name}.json"
+        path.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
+        overrides[name] = path
+    return overrides
+
+
+class _ConfiguredBot(_OfficialCynthiaBot):
+    """CynthiaBot with an explicit config path for each benchmark alias."""
+
+    overrides: dict[str, Path] = {}
+
+    def __init__(self, variant: str = "public", config_path=None):
+        super().__init__(variant=variant, config_path=self.overrides.get(variant, config_path))
+
+
+def set_crit_mode(mode: str) -> None:
+    """Point the engine at a mechanics.json with the requested crit probabilities."""
+    if mode == "normal":
+        set_mechanics_path(None)
+        get_mechanics(reload=True)
+        return
+    if mode.startswith("crit"):
+        p_base = float(mode[4:]) / 100.0
+        cfg = json.loads((SIM / "config" / "mechanics.json").read_text(encoding="utf-8"))
+        cfg["crit_stage_probabilities"] = [
+            min(1.0, p_base),
+            min(1.0, max(p_base, 0.25)),
+            min(1.0, max(p_base, 0.5)),
+            min(1.0, max(p_base, 2.0 / 3.0)),
+            1.0,
+        ]
+        TMP_VARIANTS.mkdir(parents=True, exist_ok=True)
+        TMP_CONFIG.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
+        set_mechanics_path(TMP_CONFIG)
+        get_mechanics(reload=True)
+        return
+    raise ValueError(f"Unknown crit mode: {mode}")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--team", default=str(ROOT / "team.json"))
+    ap.add_argument("--policy", default=str(ROOT / "policy.py"))
+    ap.add_argument("--no-policy", action="store_true", help="Use the built-in baseline policy")
+    ap.add_argument(
+        "--variants",
+        default="troll,public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence",
+        help="Comma-separated benchmark variant aliases",
+    )
+    ap.add_argument("--seeds", default="0-99", help="Seed spec, e.g. 0-99 or 1,3,7")
+    ap.add_argument("--crit", default="normal", help="normal, crit25, crit50, ...")
+    ap.add_argument("--out", default="", help="Write detailed JSON results here")
+    ap.add_argument("--quiet", action="store_true")
+    args = ap.parse_args()
+
+    team_path = resolve_input(args.team)
+    if not team_path.is_absolute():
+        team_path = (ROOT / team_path).resolve()
+    team = json.loads(team_path.read_text(encoding="utf-8"))
+
+    data = load_all()
+    legal, errors = validate_team(team, data=data)
+    if not legal:
+        raise SystemExit(f"Illegal team {team_path}: {errors}")
+    cost = sum(data.costs.get(p["species"], 0) for p in team["pokemon"])
+
+    policy = None
+    chk: dict = {}
+    if not args.no_policy:
+        policy_path = resolve_input(args.policy)
+        chk = check_policy_file(policy_path)
+        if not chk["valid"]:
+            raise SystemExit(f"Policy check failed: {chk['errors']}")
+        policy = load_policy_callable(policy_path, sandbox=False)
+
+    overrides = build_variant_configs()
+    _ConfiguredBot.overrides = overrides
+    runner.CynthiaBot = _ConfiguredBot
+    set_crit_mode(args.crit)
+
+    seeds = parse_seeds(args.seeds)
+    results: dict[str, dict] = {}
+    for variant in [v.strip() for v in args.variants.split(",") if v.strip()]:
+        calls = [0]
+
+        def monitored(obs):
+            calls[0] += 1
+            return policy(obs)
+
+        t0 = time.time()
+        wins = 0
+        turns_wins: list[int] = []
+        losses: list[dict] = []
+        faints: Counter[str] = Counter()
+        fallbacks: Counter[str] = Counter()
+        per_seed: list[dict] = []
+        for seed in seeds:
+            res = runner.run_battle(
+                team, seed=seed, variant=variant, policy=(monitored if policy else None)
+            )
+            if "error" in res:
+                raise SystemExit(f"Battle error in {variant} seed {seed}: {res['errors']}")
+            won = res["result"] == "win"
+            wins += int(won)
+            if won:
+                turns_wins.append(res["turns"])
+            else:
+                losses.append(
+                    {
+                        "seed": seed,
+                        "turns": res["turns"],
+                        "reason": res["end_reason"],
+                        "survivors_b": res["survivors_hp"]["b"],
+                    }
+                )
+            if res.get("first_faint_a"):
+                faints[str(res["first_faint_a"])] += 1
+            for fb in res.get("policy_fallbacks", []):
+                fallbacks[str(fb.get("reason"))] += 1
+            per_seed.append(
+                {
+                    "seed": seed,
+                    "result": res["result"],
+                    "turns": res["turns"],
+                    "reason": res["end_reason"],
+                }
+            )
+        n = len(seeds)
+        summary = {
+            "variant": variant,
+            "seeds": n,
+            "wins": wins,
+            "win_rate_pct": round(100.0 * wins / n, 2) if n else 0.0,
+            "avg_turns_in_wins": round(sum(turns_wins) / len(turns_wins), 2) if turns_wins else 0.0,
+            "first_faints_a": faints.most_common(6),
+            "policy_fallbacks": dict(fallbacks),
+            "policy_calls": calls[0],
+            "elapsed_s": round(time.time() - t0, 2),
+            "loss_seeds": [d["seed"] for d in losses],
+            "loss_reasons": dict(Counter(d["reason"] for d in losses)),
+            "per_seed": per_seed,
+        }
+        results[variant] = summary
+        if not args.quiet:
+            print(
+                f"{variant:28s} {wins:3d}/{n}  {summary['win_rate_pct']:6.2f}%  "
+                f"turns={summary['avg_turns_in_wins']:5.2f}  "
+                f"fallbacks={sum(fallbacks.values()):3d}  "
+                f"first_faint={faints.most_common(1)[0][0] if faints else '-'}  "
+                f"{summary['elapsed_s']:5.1f}s",
+                flush=True,
+            )
+
+    overall_wins = sum(r["wins"] for r in results.values())
+    overall_n = sum(r["seeds"] for r in results.values())
+    overall = {
+        "team": str(team_path),
+        "team_cost": cost,
+        "policy": None if args.no_policy else str(Path(args.policy).resolve()),
+        "policy_check": chk,
+        "crit_mode": args.crit,
+        "seed_spec": args.seeds,
+        "overall_win_rate_pct": round(100.0 * overall_wins / overall_n, 2) if overall_n else 0.0,
+        "variants": results,
+    }
+    if args.out:
+        out_path = Path(args.out)
+        if not out_path.is_absolute():
+            out_path = ROOT / out_path
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(overall, indent=2), encoding="utf-8")
+        if not args.quiet:
+            print(f"Wrote {out_path}", flush=True)
+    if not args.quiet:
+        print(
+            f"OVERALL: {overall_wins}/{overall_n} = {overall['overall_win_rate_pct']:.2f}%"
+        )
+
+
+if __name__ == "__main__":
+    main()
