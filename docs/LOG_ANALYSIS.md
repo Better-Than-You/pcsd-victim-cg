@@ -47,7 +47,9 @@ In `log792963_1_1.txt`:
 
 Root cause: the chain lost its answer to Milotic before Milotic was removed, and the two 1-point fillers have no bulk or resistance. Once a filler is forced in, the battle is effectively over.
 
-## Predicted remaining 8.2% loss modes
+## Predicted loss modes
+
+The old "remaining 8.2%" framing came from the retired 91.8% run where Cynthia's battle policy was not set. With the battle policy enabled, the real-simulator loss rate is much higher (30.8–35.8% over 500 combined public ± Giratina iterations), so the hypotheses below are still useful but no longer describe a small residual gap.
 
 These are hypotheses until real loss logs arrive:
 

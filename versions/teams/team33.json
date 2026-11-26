@@ -1,0 +1,59 @@
+{
+  "team_name": "Garchomp plus Alakazam no ice priority (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "garchomp",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "flamethrower",
+        "crunch"
+      ]
+    },
+    {
+      "species": "alakazam",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "energy-ball",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "kirlia",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

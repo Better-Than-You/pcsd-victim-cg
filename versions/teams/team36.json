@@ -1,0 +1,59 @@
+{
+  "team_name": "Metagross-Weavile Ralts/Pikachu fill (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "ice-punch",
+        "psychic"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "night-slash",
+        "brick-break",
+        "x-scissor"
+      ]
+    },
+    {
+      "species": "ralts",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pikachu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "brick-break",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

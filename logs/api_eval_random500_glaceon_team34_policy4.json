@@ -1,0 +1,8789 @@
+{
+  "win_rate": 75.0,
+  "total_battles": 500,
+  "wins": 375,
+  "losses": [
+    2239,
+    9684,
+    10149,
+    10942,
+    17768,
+    33147,
+    50493,
+    51260,
+    59966,
+    60176,
+    66420,
+    66729,
+    84943,
+    89892,
+    97424,
+    100194,
+    122307,
+    124688,
+    127667,
+    139559,
+    146659,
+    148859,
+    149145,
+    154352,
+    156881,
+    177451,
+    181060,
+    186738,
+    193272,
+    201658,
+    204707,
+    210743,
+    215751,
+    238907,
+    249377,
+    256070,
+    266345,
+    271409,
+    275771,
+    288312,
+    300862,
+    301944,
+    303524,
+    303921,
+    310305,
+    313039,
+    318416,
+    320318,
+    325026,
+    330097,
+    338947,
+    341024,
+    341793,
+    344918,
+    345005,
+    346596,
+    363405,
+    365699,
+    374654,
+    380493,
+    392531,
+    398684,
+    413306,
+    413761,
+    430592,
+    440371,
+    440622,
+    447597,
+    458650,
+    459492,
+    462009,
+    474051,
+    476499,
+    477656,
+    478990,
+    488164,
+    496809,
+    500518,
+    510355,
+    530656,
+    552465,
+    580828,
+    595990,
+    600608,
+    602293,
+    613411,
+    617418,
+    634052,
+    640771,
+    646777,
+    650082,
+    659593,
+    663657,
+    679315,
+    679333,
+    680600,
+    685911,
+    691932,
+    697930,
+    730217,
+    735253,
+    738118,
+    739388,
+    740308,
+    741218,
+    755500,
+    757542,
+    790801,
+    808704,
+    809046,
+    809621,
+    817406,
+    818887,
+    833767,
+    833856,
+    833983,
+    848492,
+    849192,
+    850257,
+    860531,
+    865296,
+    869013,
+    871806,
+    888749,
+    890823
+  ],
+  "avg_turns_in_wins": 10.52,
+  "per_seed": [
+    {
+      "seed": 1328,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 2239,
+      "result": "loss",
+      "winner": "b",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "lucario": 145,
+          "milotic": 52,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 2324,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 2466,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 2569,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 2993,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 19,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 3755,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 9519,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 9684,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 10149,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 10942,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 14338,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 15653,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 16172,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 16791,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 17768,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 107
+        }
+      }
+    },
+    {
+      "seed": 19704,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 22551,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 24836,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 26359,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 29849,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 32547,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 32702,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 33147,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 48,
+          "lucario": 93
+        }
+      }
+    },
+    {
+      "seed": 33470,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 34108,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 39034,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 42042,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 42419,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 44152,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 47730,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 49593,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 50493,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 105
+        }
+      }
+    },
+    {
+      "seed": 51260,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 48,
+          "garchomp": 98
+        }
+      }
+    },
+    {
+      "seed": 52098,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 54643,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 59966,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 60176,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 94,
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 60524,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 62427,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 66420,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 66729,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 96,
+          "glaceon": 50
+        }
+      }
+    },
+    {
+      "seed": 72370,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 73088,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 74055,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 74983,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 77774,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 79257,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 80845,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 44,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 81648,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 84943,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 48,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 86307,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 86560,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 88712,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 89892,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 50,
+          "garchomp": 101,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 92904,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 97424,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 50,
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 100194,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 98
+        }
+      }
+    },
+    {
+      "seed": 101498,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 102469,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 64,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 105308,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 61,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 107166,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 114581,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 115127,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 117756,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 4,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 122307,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 18
+        }
+      }
+    },
+    {
+      "seed": 123090,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 124598,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 124688,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 125662,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 126273,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 127667,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 133330,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 135568,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 138582,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 139559,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 140823,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 146544,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 146659,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 148859,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 149145,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 151217,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 151824,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 153781,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 154186,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 82,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 154352,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 154769,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 155039,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 18,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 156706,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 156881,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 1
+        }
+      }
+    },
+    {
+      "seed": 161293,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 163736,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 164214,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 171006,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 171038,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 177451,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 9
+        }
+      }
+    },
+    {
+      "seed": 177666,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 181060,
+      "result": "loss",
+      "winner": "b",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "gastrodon": 186,
+          "milotic": 34,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 181297,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 184311,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 184723,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 186738,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 88
+        }
+      }
+    },
+    {
+      "seed": 188240,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 190853,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 192877,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 193272,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 195212,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "slaking": 56,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 195589,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 196270,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 196991,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 64,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 201658,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 203846,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 204707,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "roserade": 3,
+          "lucario": 145,
+          "glaceon": 52
+        }
+      }
+    },
+    {
+      "seed": 210743,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 211040,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 31,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 214936,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 215751,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "lucario": 145,
+          "milotic": 54
+        }
+      }
+    },
+    {
+      "seed": 216314,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 219339,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 221412,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 224319,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 64,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 225498,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 225516,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 227326,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 228799,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 232873,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 233004,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 235605,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 236979,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 237420,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 238907,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 52,
+          "roserade": 135,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 239561,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 244348,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 249377,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 251894,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 252003,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 253791,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 256070,
+      "result": "loss",
+      "winner": "b",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "garchomp": 107
+        }
+      }
+    },
+    {
+      "seed": 256254,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 257291,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "slaking": 62,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 257607,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 257729,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 258119,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 24,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 259823,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 262397,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 265275,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 266105,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 266345,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 98
+        }
+      }
+    },
+    {
+      "seed": 268104,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 268724,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 269337,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 269895,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 271409,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 274155,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 275771,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102
+        }
+      }
+    },
+    {
+      "seed": 277757,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 278453,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 281330,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 284518,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 286700,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 288312,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 289954,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 34,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 290174,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 296056,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 300862,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 301287,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 301944,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 98
+        }
+      }
+    },
+    {
+      "seed": 302466,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 303524,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 101,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 303715,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 303921,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 306516,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 60,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 308607,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 310305,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 310811,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 312135,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 312491,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 313039,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 313065,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 315569,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 38,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 317036,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 318416,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 93,
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 318607,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 319917,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 320148,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 320318,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 145,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 320456,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 320891,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 322762,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 325026,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 327492,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 330097,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 43,
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 331302,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 338947,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3,
+          "lucario": 93
+        }
+      }
+    },
+    {
+      "seed": 341024,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 341145,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 341793,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 343487,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 344834,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 344918,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 345005,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 345316,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 346596,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102
+        }
+      }
+    },
+    {
+      "seed": 347486,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 350622,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 354622,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 63,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 356354,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 358200,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 44,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 358802,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 359922,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 363138,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 363176,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 363405,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 364884,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 365699,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 366176,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 368138,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 370107,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 374654,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 379068,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 380493,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 380838,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 383553,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 386805,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 386863,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 83,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 386876,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 63,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 387458,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 387905,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 389411,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 390978,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 392531,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 101
+        }
+      }
+    },
+    {
+      "seed": 394173,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 396600,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 19,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 397828,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 398684,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 402452,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 69,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 406501,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 408147,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410536,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410588,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 411851,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 412344,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 61,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 413073,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 413306,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 87,
+          "glaceon": 48
+        }
+      }
+    },
+    {
+      "seed": 413761,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 416813,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 418590,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 69,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 424858,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 63,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 427083,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 427854,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 429470,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 429735,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 430095,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 430592,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 433263,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 435336,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 437069,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 437551,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 440371,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 440622,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 48,
+          "garchomp": 95,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 441525,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 444412,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 446675,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 447597,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 451874,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 452993,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 453879,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "slaking": 5,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 455337,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 458650,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 93
+        }
+      }
+    },
+    {
+      "seed": 459492,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 88,
+          "roserade": 1
+        }
+      }
+    },
+    {
+      "seed": 462009,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 50,
+          "roserade": 135,
+          "garchomp": 107
+        }
+      }
+    },
+    {
+      "seed": 464081,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 472690,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 474051,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 107,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 476172,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 60,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 476499,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 48
+        }
+      }
+    },
+    {
+      "seed": 477656,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 94,
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 478990,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3,
+          "glaceon": 52
+        }
+      }
+    },
+    {
+      "seed": 479540,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 484316,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 485915,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 486325,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 488164,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 1
+        }
+      }
+    },
+    {
+      "seed": 488802,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 490483,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 492228,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 496412,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 496809,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 499694,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 500212,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 500518,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 52,
+          "lucario": 1
+        }
+      }
+    },
+    {
+      "seed": 502263,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 502647,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 504363,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 507268,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 508226,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 510355,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 1
+        }
+      }
+    },
+    {
+      "seed": 513119,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 515177,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 6,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 518647,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 520170,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 69,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 528074,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 528868,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 530656,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 90
+        }
+      }
+    },
+    {
+      "seed": 532251,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 535864,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 538317,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "slaking": 63,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 540529,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 543096,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "slaking": 68,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 543294,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 543520,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 543903,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 544899,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 547528,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 548027,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 551812,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 552465,
+      "result": "loss",
+      "winner": "b",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "glaceon": 140,
+          "roserade": 135,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 553374,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 555237,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 556639,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 560983,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 67,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 561170,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 561502,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 564446,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 566468,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 566538,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 570665,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 571437,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 577045,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 577645,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 579334,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 580828,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 583563,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 88,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 584011,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 584090,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 590013,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 594803,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 595128,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 595990,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 597455,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 64,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 598375,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 600608,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "lucario": 145,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 601590,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 63,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 602293,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3,
+          "lucario": 145,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 605660,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 607145,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 610129,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 613411,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 617418,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 87,
+          "roserade": 7
+        }
+      }
+    },
+    {
+      "seed": 622021,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 625846,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 36,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 625871,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 626168,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 631838,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 634052,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 634938,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 639680,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 640771,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 135,
+          "milotic": 58
+        }
+      }
+    },
+    {
+      "seed": 641284,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 19,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 642371,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 643244,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 644790,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 114,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 645040,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 645304,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 645307,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 646454,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 646777,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 646951,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 19,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 648104,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 85,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 650082,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 651227,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 107,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 655821,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 656879,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 659593,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 662101,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 663657,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 50,
+          "garchomp": 98,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 663692,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 44,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 664270,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 666043,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 673580,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 675748,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 675905,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 679315,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 679333,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 680600,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 135,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 681099,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 58,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 685911,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 691932,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 693770,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 694835,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 695417,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 697930,
+      "result": "loss",
+      "winner": "b",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 145,
+          "roserade": 135,
+          "glaceon": 140
+        }
+      }
+    },
+    {
+      "seed": 698730,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 698879,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 701330,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 20,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 709546,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 716677,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 717074,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 717722,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 718461,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 720105,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 63,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 720826,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 721559,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 725312,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 726701,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 727600,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 730217,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 735253,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 737356,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 32,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 737400,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 737721,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 738118,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 739388,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 3,
+          "lucario": 93
+        }
+      }
+    },
+    {
+      "seed": 740308,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 52,
+          "lucario": 90
+        }
+      }
+    },
+    {
+      "seed": 741218,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 98
+        }
+      }
+    },
+    {
+      "seed": 744435,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 746674,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 40,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 752867,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 753288,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 32,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 755500,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 756064,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 757429,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 18,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 757542,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 758497,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 759574,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 759856,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 763262,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 764464,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 768155,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 768279,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 768768,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 769413,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 771563,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 775004,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 67,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 781120,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 781336,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 789686,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 38,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 790801,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 795761,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 797441,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 798150,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 799033,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 799969,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 800544,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 806897,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 808704,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "glaceon": 46,
+          "garchomp": 105
+        }
+      }
+    },
+    {
+      "seed": 809046,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 105
+        }
+      }
+    },
+    {
+      "seed": 809621,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102
+        }
+      }
+    },
+    {
+      "seed": 810384,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 813474,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 58,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 814734,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 815965,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 817406,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "garchomp": 98,
+          "glaceon": 52
+        }
+      }
+    },
+    {
+      "seed": 818211,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 818887,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 88,
+          "roserade": 3
+        }
+      }
+    },
+    {
+      "seed": 822147,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 827419,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 830795,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 832658,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 19,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 832976,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 833731,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 833767,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 833856,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 833983,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 106
+        }
+      }
+    },
+    {
+      "seed": 834374,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 842791,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 842856,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 29,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 845521,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 845755,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 21,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 848022,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 848492,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 849192,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 850257,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 850463,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 852888,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 857390,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 80,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 860016,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 860531,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 862823,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 35,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 864761,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 25,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 865296,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 869013,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 869390,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 61,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 871147,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 871806,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 875514,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "slaking": 60,
+          "metagross": 155,
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 877063,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 46,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 879120,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 880786,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "metagross": 155,
+          "alakazam": 36,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 886626,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 888749,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 889491,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 890384,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "kirlia": 113,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 890823,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 1,
+          "lucario": 94
+        }
+      }
+    },
+    {
+      "seed": 891264,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "metagross": 17,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 891943,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 893562,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "milotic",
+      "survivors_hp": {
+        "a": {
+          "metagross": 33,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 893925,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 27,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 894082,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "gastrodon",
+      "survivors_hp": {
+        "a": {
+          "metagross": 39,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 898039,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "metagross": 23,
+          "kirlia": 113,
+          "pichu": 95,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    }
+  ],
+  "first_faint_a_summary": {
+    "species": "slaking",
+    "count": 494,
+    "percent": 98.8
+  },
+  "variant": "glaceon"
+}

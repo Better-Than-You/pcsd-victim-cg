@@ -1,0 +1,59 @@
+{
+  "team_name": "Garchomp-Sceptile grass answer (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "garchomp",
+      "moves": [
+        "earthquake",
+        "dragon-claw",
+        "flamethrower",
+        "crunch"
+      ]
+    },
+    {
+      "species": "sceptile",
+      "moves": [
+        "energy-ball",
+        "leaf-blade",
+        "earthquake",
+        "dragon-pulse"
+      ]
+    },
+    {
+      "species": "kirlia",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

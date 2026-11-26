@@ -1,0 +1,29 @@
+{
+  "team_name": "Haunter core with Thunder Punch Slaking (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": ["thunder-punch", "earthquake", "ice-punch", "fire-punch"]
+    },
+    {
+      "species": "weavile",
+      "moves": ["ice-punch", "night-slash", "brick-break", "x-scissor"]
+    },
+    {
+      "species": "alakazam",
+      "moves": ["psychic", "shadow-ball", "energy-ball", "focus-blast"]
+    },
+    {
+      "species": "haunter",
+      "moves": ["shadow-ball", "energy-ball", "psychic", "thunderbolt"]
+    },
+    {
+      "species": "ralts",
+      "moves": ["psychic", "shadow-ball", "thunderbolt", "magical-leaf"]
+    },
+    {
+      "species": "swinub",
+      "moves": ["ice-shard", "earthquake", "ice-beam", "take-down"]
+    }
+  ]
+}

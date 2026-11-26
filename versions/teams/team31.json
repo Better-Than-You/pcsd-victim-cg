@@ -1,0 +1,59 @@
+{
+  "team_name": "Metagross-Sneasel Pikachu budget core (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "ice-punch",
+        "psychic"
+      ]
+    },
+    {
+      "species": "sneasel",
+      "moves": [
+        "ice-shard",
+        "ice-punch",
+        "brick-break",
+        "shadow-claw"
+      ]
+    },
+    {
+      "species": "kirlia",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pikachu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "brick-break",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

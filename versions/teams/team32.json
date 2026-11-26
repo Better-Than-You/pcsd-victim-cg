@@ -1,0 +1,59 @@
+{
+  "team_name": "Metagross-Weavile Ralts Thunder Punch Slaking (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "thunder-punch"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "ice-punch",
+        "psychic"
+      ]
+    },
+    {
+      "species": "weavile",
+      "moves": [
+        "ice-punch",
+        "night-slash",
+        "brick-break",
+        "x-scissor"
+      ]
+    },
+    {
+      "species": "ralts",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

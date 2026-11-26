@@ -10,16 +10,16 @@
 `save_log.sh` copies a log and names it `log<seed>_<policy#>_<team#>.txt`. The seed is always parsed from the log's `Seed:` line; it cannot be passed by hand. Only the submission numbers are optional arguments:
 
 ```bash
-./save_log.sh ~/Downloads/log.txt        # policy 4 / team 5
+./save_log.sh ~/Downloads/log.txt        # policy 4 / team 6
 ./save_log.sh ~/Downloads/log.txt 3 3    # explicit older numbered submission
 ```
 
-If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 4 / team 5.
+If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 4 / team 6, matching the active submission.
 
 To classify a batch quickly:
 
 ```bash
-grep -H 'Battle Over' logs/log*_4_5.txt
+grep -H 'Battle Over' logs/log*_4_6.txt
 ```
 
 `Winner: Side A` is a win; `Winner: Side B` is a loss.
@@ -34,7 +34,7 @@ defined intel-driven what-if variants.
 ```bash
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
-python tools/official_bench.py --team team5.json --variants public_canonical,salamence --seeds 0-99 --out logs/team5_check.json
+python tools/official_bench.py --team versions/teams/team5.json --variants public_canonical,salamence --seeds 0-99 --out logs/team5_check.json
 ```
 
 Omit `troll` from `--variants` when scoring for private-style selection: the
@@ -49,6 +49,20 @@ Screen with 50 seeds, then re-run finalists at 200+ and on holdout seeds.
 - Public variants in the official engine: `public`, `policy`, `offensive`, `defensive`, `speed`, `status`.
 - `public_canonical` is generated in `/tmp` by `tools/official_bench.py` from the published canonical core; it is used for side-by-side scoring, not as hidden intel.
 - `CynthiaXCustodia/variants_private/` exists but **must not be used for tuning**. It is git-ignored in this repo.
+
+### UI `variant: "public"` is not the benchmark
+
+The browser UI hardcodes `variant: "public"` in `ui/static/js/evaluate.js`. When a participant policy is present, both `ui/server.py` and `engine/runner.py` rewrite that to `variant="policy"`. `launch_ui.py` pins CynthiaBot's roster, but the rewritten string is still passed to `Battle`, where `"policy"` enables boss mode (Cynthia damage ×1.15, player damage ×0.85 on a seed-dependent subset). That is why a UI run can be ~20 points below the headless benchmark with the same team and policy.
+
+Measured on the same 500 randomized seeds with `team5 + policy4` and `launch_ui.py --variant public_canonical`:
+
+| Payload variant | Effective `res["variant"]` | Win rate |
+|---|---|---:|
+| `"public_canonical"` | `public_canonical` | 93.0% |
+| `"public"` (browser default) | `policy` + boss mode | 70.6% |
+| `"public"` with `GAUNTLET_BOSS_FREQ=0` | `policy`, boss mode disabled | 93.0% |
+
+Use `POST /api/evaluate` with an explicit non-`public` variant (as `tools/api_random_bench.py` does), or launch the UI with `GAUNTLET_BOSS_FREQ=0` if you want the browser to match the headless benchmark. Do not treat the default UI number as comparable to `tools/official_bench.py` or §15/§16 benchmark tables.
 
 ## What to extract from a loss log
 

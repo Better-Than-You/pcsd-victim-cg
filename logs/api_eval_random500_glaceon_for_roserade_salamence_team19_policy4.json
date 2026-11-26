@@ -1,0 +1,8424 @@
+{
+  "win_rate": 65.8,
+  "total_battles": 500,
+  "wins": 329,
+  "losses": [
+    13230,
+    13885,
+    15219,
+    16647,
+    34434,
+    43175,
+    44357,
+    45162,
+    45837,
+    45929,
+    48087,
+    50394,
+    50407,
+    53468,
+    57965,
+    66493,
+    67346,
+    67997,
+    72091,
+    73058,
+    76627,
+    79018,
+    87459,
+    100394,
+    102334,
+    105616,
+    106799,
+    108272,
+    110954,
+    111976,
+    130582,
+    136396,
+    139116,
+    139439,
+    140503,
+    140523,
+    154514,
+    154525,
+    164258,
+    171488,
+    183003,
+    191048,
+    203687,
+    217349,
+    218269,
+    231203,
+    233471,
+    233610,
+    235196,
+    235583,
+    239469,
+    242135,
+    247755,
+    248145,
+    252053,
+    262395,
+    274557,
+    289699,
+    296749,
+    301704,
+    304612,
+    311099,
+    314166,
+    315864,
+    315990,
+    317783,
+    319525,
+    325578,
+    337370,
+    339423,
+    345715,
+    347155,
+    347969,
+    355323,
+    362120,
+    362222,
+    365323,
+    371264,
+    374309,
+    375708,
+    377712,
+    412335,
+    417306,
+    424048,
+    425731,
+    427012,
+    428444,
+    435283,
+    442996,
+    444804,
+    447500,
+    456932,
+    457296,
+    462604,
+    467417,
+    478001,
+    483603,
+    492135,
+    501446,
+    502925,
+    505179,
+    516907,
+    526176,
+    528886,
+    533845,
+    549003,
+    549243,
+    551818,
+    565703,
+    570350,
+    577086,
+    581329,
+    592582,
+    596637,
+    613180,
+    617680,
+    621514,
+    625390,
+    631056,
+    632132,
+    637672,
+    657492,
+    669960,
+    671398,
+    687550,
+    688376,
+    694174,
+    696633,
+    702804,
+    705085,
+    705936,
+    711636,
+    713841,
+    714360,
+    717442,
+    718444,
+    720331,
+    723471,
+    724120,
+    763786,
+    766271,
+    766972,
+    774125,
+    784341,
+    786586,
+    790063,
+    791393,
+    792280,
+    798506,
+    802369,
+    804342,
+    811101,
+    817619,
+    818264,
+    818539,
+    831873,
+    835989,
+    839036,
+    841426,
+    846813,
+    853674,
+    859054,
+    867473,
+    874353,
+    874564,
+    877295,
+    881149,
+    885198,
+    886085,
+    891575,
+    894857
+  ],
+  "avg_turns_in_wins": 13.72,
+  "per_seed": [
+    {
+      "seed": 1769,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 3210,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 11483,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 13230,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 55
+        }
+      }
+    },
+    {
+      "seed": 13885,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 98
+        }
+      }
+    },
+    {
+      "seed": 15219,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 16647,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 58,
+          "glaceon": 6
+        }
+      }
+    },
+    {
+      "seed": 18443,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 19073,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 20960,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 21590,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 30068,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 34421,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 34434,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 34648,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 43175,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 28,
+          "gastrodon": 186,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 44357,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 45162,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 1,
+          "milotic": 33
+        }
+      }
+    },
+    {
+      "seed": 45837,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 96,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 45929,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 48070,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 48087,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 50105,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 50394,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 3
+        }
+      }
+    },
+    {
+      "seed": 50407,
+      "result": "loss",
+      "winner": "b",
+      "turns": 18,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 4
+        }
+      }
+    },
+    {
+      "seed": 51382,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 53468,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 71,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 55966,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 56294,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 57961,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 10,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 57965,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 58644,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 75,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 61120,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 63111,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 65328,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 66383,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 66493,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 67346,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 58,
+          "glaceon": 4
+        }
+      }
+    },
+    {
+      "seed": 67997,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 48
+        }
+      }
+    },
+    {
+      "seed": 69620,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 71630,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 72091,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 73058,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 32,
+          "salamence": 170,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 76200,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 76627,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 79018,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 56
+        }
+      }
+    },
+    {
+      "seed": 83385,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 48,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 86647,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 6,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 87459,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 88651,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 92457,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 94503,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 96968,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 99411,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 4,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 100394,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 62,
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 102334,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 105616,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 140,
+          "milotic": 17,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 105997,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 106799,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 59
+        }
+      }
+    },
+    {
+      "seed": 107729,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 108047,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 108272,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 109962,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 37,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 110578,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 110954,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 58
+        }
+      }
+    },
+    {
+      "seed": 111976,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 22,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 113164,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 116336,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 118541,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 121221,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 125602,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 130582,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 15,
+          "gastrodon": 186,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 132258,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 135047,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 136396,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 20,
+          "salamence": 170,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 138573,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 19,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 139116,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 20,
+          "gastrodon": 186,
+          "glaceon": 140
+        }
+      }
+    },
+    {
+      "seed": 139439,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 140503,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 3,
+          "spiritomb": 75
+        }
+      }
+    },
+    {
+      "seed": 140523,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 65
+        }
+      }
+    },
+    {
+      "seed": 141064,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 143790,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 144085,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 144642,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 72,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 147006,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 82,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 147551,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 149655,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 154514,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 64
+        }
+      }
+    },
+    {
+      "seed": 154525,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 54
+        }
+      }
+    },
+    {
+      "seed": 160135,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 52,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 160786,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 14,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 161367,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 163570,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "slaking": 161,
+          "weavile": 145,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 164258,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 3,
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 164504,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 167312,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 48,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 171488,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 174490,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 176200,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 177528,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 76,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 177907,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 178339,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 49,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 181776,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 183003,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 184704,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 3,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 191048,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 200162,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 203667,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 203687,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 58
+        }
+      }
+    },
+    {
+      "seed": 209080,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 216674,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 216844,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 217349,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 66,
+          "gastrodon": 186,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 218269,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 97,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 223721,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 228670,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 12,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 230211,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 231203,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 68
+        }
+      }
+    },
+    {
+      "seed": 232334,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 58,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 233471,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 2
+        }
+      }
+    },
+    {
+      "seed": 233610,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "milotic": 25,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 235196,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 54
+        }
+      }
+    },
+    {
+      "seed": 235583,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 236914,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 239469,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 242135,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 140
+        }
+      }
+    },
+    {
+      "seed": 242881,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 246468,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 247755,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 97
+        }
+      }
+    },
+    {
+      "seed": 248145,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 248707,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 250058,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 43,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 250227,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 252053,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 92
+        }
+      }
+    },
+    {
+      "seed": 253610,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 259033,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 260283,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 262395,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 263128,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 264568,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 54,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 264583,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 266250,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 267764,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 268256,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 269571,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 272027,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 272745,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 274557,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 19,
+          "gastrodon": 186,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 277479,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 281715,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 288554,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 289699,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 294502,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 295399,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 296749,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 24,
+          "gastrodon": 186,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 297472,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 298970,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 45,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 299028,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 301704,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 57
+        }
+      }
+    },
+    {
+      "seed": 303424,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 5,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 303900,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 304612,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 27
+        }
+      }
+    },
+    {
+      "seed": 306072,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 309247,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 311099,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 314166,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 2
+        }
+      }
+    },
+    {
+      "seed": 314282,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 314825,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 21,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 315864,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 28,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 315990,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 31,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 316838,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 317783,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 65
+        }
+      }
+    },
+    {
+      "seed": 318040,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 46,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 319525,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 24
+        }
+      }
+    },
+    {
+      "seed": 319614,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 321133,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 325072,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 325578,
+      "result": "loss",
+      "winner": "b",
+      "turns": 18,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 7
+        }
+      }
+    },
+    {
+      "seed": 327504,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 328826,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 331580,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 333736,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 336318,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 58,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 337370,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "milotic": 62,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 339423,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 9
+        }
+      }
+    },
+    {
+      "seed": 340190,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 340828,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 342077,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 345715,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 20
+        }
+      }
+    },
+    {
+      "seed": 347155,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 24,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 347969,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 349248,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 350055,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 354371,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 355236,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 355323,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 99,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 362120,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 362222,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170,
+          "gastrodon": 2
+        }
+      }
+    },
+    {
+      "seed": 365323,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 365338,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 370910,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 45,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 371264,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 62
+        }
+      }
+    },
+    {
+      "seed": 374309,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 375534,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 375708,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 31,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 376729,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "slaking": 5,
+          "weavile": 145,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 377712,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 9
+        }
+      }
+    },
+    {
+      "seed": 380237,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 382205,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 57,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 383691,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 387997,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 66,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 388888,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 54,
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 389108,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 389543,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 389776,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 391408,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 392959,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 395876,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 3,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 396316,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 396624,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 397232,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 401110,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 401757,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410296,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 411202,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 411275,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 412335,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 413470,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 49,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 413942,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 416402,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 18,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 417306,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 20,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 417913,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 419519,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 419925,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 424048,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 425731,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 425923,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 425989,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 64,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 427012,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 428444,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 435042,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 435283,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 7
+        }
+      }
+    },
+    {
+      "seed": 435427,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 46,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 440668,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 442996,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 443598,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 444804,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 7,
+          "milotic": 97,
+          "spiritomb": 125
+        }
+      }
+    },
+    {
+      "seed": 445261,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 447500,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 447852,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 453723,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 453939,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 454898,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 456498,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 456932,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 457296,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 462604,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 25,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 466499,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 467417,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 1,
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 468235,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 469430,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 42,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 469652,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 472062,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 472160,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 478001,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 59
+        }
+      }
+    },
+    {
+      "seed": 481344,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 52,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 483603,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 27,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 483635,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 486437,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 490206,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 15,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 492135,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 27,
+          "glaceon": 140
+        }
+      }
+    },
+    {
+      "seed": 492816,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 45,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 495341,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 498691,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 501446,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 22,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 502246,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 502925,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 63,
+          "glaceon": 4
+        }
+      }
+    },
+    {
+      "seed": 503411,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 503538,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 505179,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 55,
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 507484,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 507871,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 511253,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 511942,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 516907,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 18,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 524334,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 525096,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 526176,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 528886,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 529665,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 530327,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 10,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 531953,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 532442,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 533845,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 54
+        }
+      }
+    },
+    {
+      "seed": 535634,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 19,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 536482,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 541140,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 544100,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 544140,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 545922,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 548695,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 549003,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 61
+        }
+      }
+    },
+    {
+      "seed": 549243,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 4,
+          "spiritomb": 40
+        }
+      }
+    },
+    {
+      "seed": 550217,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 16,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 551818,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 99
+        }
+      }
+    },
+    {
+      "seed": 552972,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 557785,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 75,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 558142,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 560001,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 40,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 561193,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 561807,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 16,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 562422,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 562895,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 563816,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 37,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 565703,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 61
+        }
+      }
+    },
+    {
+      "seed": 568267,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 570350,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 5
+        }
+      }
+    },
+    {
+      "seed": 571226,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 572014,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 572163,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 575113,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 577086,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 23,
+          "glaceon": 140,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 581329,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 581859,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 583808,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 585895,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 586012,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 586411,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 12,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 588448,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 588620,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 589687,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 40,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 591221,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 592582,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 95,
+          "glaceon": 2
+        }
+      }
+    },
+    {
+      "seed": 594717,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 595931,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 18,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 596635,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 596637,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 4
+        }
+      }
+    },
+    {
+      "seed": 597337,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 597899,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 598397,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 599664,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 52,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 604107,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 604299,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 604606,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 51,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 605715,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 610562,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 613180,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 614892,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 615961,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 615969,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 617680,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 24,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 621514,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 69
+        }
+      }
+    },
+    {
+      "seed": 623928,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 52,
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 625390,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 56,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 629553,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 629781,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 631056,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 32
+        }
+      }
+    },
+    {
+      "seed": 632132,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 54
+        }
+      }
+    },
+    {
+      "seed": 636104,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 637550,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 8,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 637672,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 641028,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 3,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 641778,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 16,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 643350,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 645492,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 652873,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 655140,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 657492,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 27,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 663017,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 51,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 663873,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 665061,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 665721,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 668000,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 669527,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 669839,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 39,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 669960,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 62
+        }
+      }
+    },
+    {
+      "seed": 671298,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 671398,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 1,
+          "spiritomb": 38
+        }
+      }
+    },
+    {
+      "seed": 673413,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 677167,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 679990,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 45,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 682113,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 683621,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 684073,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 18,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 685587,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 687550,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 688376,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 688729,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 42,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 689191,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 690127,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 691814,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 694174,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 696633,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 700944,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 43,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 702481,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 702804,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 135,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 703804,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 705085,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 33,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 705936,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 711636,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 713841,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 714360,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 63
+        }
+      }
+    },
+    {
+      "seed": 714751,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 717442,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 6,
+          "milotic": 100
+        }
+      }
+    },
+    {
+      "seed": 718444,
+      "result": "loss",
+      "winner": "b",
+      "turns": 19,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 1
+        }
+      }
+    },
+    {
+      "seed": 720331,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 26,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 722016,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 723471,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "milotic": 22,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 724120,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 725680,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 726573,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 727419,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 730127,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 731045,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 737899,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 738651,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 739617,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 751720,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 755025,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 755546,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 39,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 758811,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 763786,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 52
+        }
+      }
+    },
+    {
+      "seed": 766271,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 95
+        }
+      }
+    },
+    {
+      "seed": 766972,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 767946,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 768300,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 768711,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 772189,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 774125,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 15
+        }
+      }
+    },
+    {
+      "seed": 774626,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 778929,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 780419,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 781262,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 784049,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 784341,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 97
+        }
+      }
+    },
+    {
+      "seed": 786586,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 33,
+          "salamence": 170
+        }
+      }
+    },
+    {
+      "seed": 787229,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 788152,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 789346,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 790063,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 791393,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 100
+        }
+      }
+    },
+    {
+      "seed": 792280,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 792453,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 794319,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 794994,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 795537,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 796155,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 798506,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 799485,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 5,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 800394,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 800583,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 802369,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 65
+        }
+      }
+    },
+    {
+      "seed": 802776,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 802902,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "weavile": 13,
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 804151,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 804342,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 98
+        }
+      }
+    },
+    {
+      "seed": 807258,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 809312,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 3,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 811101,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 30
+        }
+      }
+    },
+    {
+      "seed": 817619,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 817990,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 818264,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "glaceon": 4,
+          "milotic": 100
+        }
+      }
+    },
+    {
+      "seed": 818539,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 818970,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 824239,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 826213,
+      "result": "win",
+      "winner": "a",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 51,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 826404,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 830019,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 830588,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 21,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 831873,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 834043,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 834987,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 835989,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 65
+        }
+      }
+    },
+    {
+      "seed": 839036,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 53
+        }
+      }
+    },
+    {
+      "seed": 839722,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 841426,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 61
+        }
+      }
+    },
+    {
+      "seed": 841716,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 846813,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 17,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 850595,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 853573,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 853674,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 859054,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 92,
+          "glaceon": 1
+        }
+      }
+    },
+    {
+      "seed": 861490,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 861749,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 862965,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 37,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 867473,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 135
+        }
+      }
+    },
+    {
+      "seed": 869929,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 66,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 874353,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 874564,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "lucario": 145,
+          "gastrodon": 68
+        }
+      }
+    },
+    {
+      "seed": 877295,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 877899,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 881149,
+      "result": "loss",
+      "winner": "b",
+      "turns": 17,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 2
+        }
+      }
+    },
+    {
+      "seed": 882037,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 885198,
+      "result": "loss",
+      "winner": "b",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "salamence": 170,
+          "gastrodon": 186,
+          "milotic": 42,
+          "lucario": 145
+        }
+      }
+    },
+    {
+      "seed": 886085,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "glaceon",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "milotic": 96
+        }
+      }
+    },
+    {
+      "seed": 889920,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 130,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 891575,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 38,
+          "glaceon": 1
+        }
+      }
+    },
+    {
+      "seed": 892632,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "pichu": 95
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 894857,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "milotic": 23,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 898674,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "sneasel": 49,
+          "ralts": 103,
+          "pichu": 95
+        },
+        "b": {}
+      }
+    }
+  ],
+  "first_faint_a_summary": {
+    "species": "slaking",
+    "count": 498,
+    "percent": 99.6
+  },
+  "variant": "glaceon_for_roserade_salamence"
+}

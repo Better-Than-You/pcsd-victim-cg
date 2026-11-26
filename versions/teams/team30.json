@@ -1,0 +1,59 @@
+{
+  "team_name": "Metagross-Abomasnow dual grass/ice (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "metagross",
+      "moves": [
+        "meteor-mash",
+        "earthquake",
+        "ice-punch",
+        "psychic"
+      ]
+    },
+    {
+      "species": "abomasnow",
+      "moves": [
+        "energy-ball",
+        "ice-punch",
+        "ice-shard",
+        "earthquake"
+      ]
+    },
+    {
+      "species": "kirlia",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "thunderbolt",
+        "magical-leaf"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "shock-wave",
+        "iron-tail"
+      ]
+    },
+    {
+      "species": "swinub",
+      "moves": [
+        "ice-shard",
+        "earthquake",
+        "ice-beam",
+        "take-down"
+      ]
+    }
+  ]
+}

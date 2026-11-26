@@ -6,7 +6,7 @@ This is a design note, not a submission plan. None of the ideas below work on th
 
 The four damage mons cost 38/40 points, leaving exactly two 1-point slots. In every winning real log the battle ends with Slaking, Alakazam or Starmie still standing; Ralts and Pichu are never needed. That is the healthy case, not wasted potential. In the one available loss, a forced switch sent in Ralts and then Pichu, and Milotic's Surf one-shot both. The fillers are insurance: if they appear, the chain has already broken.
 
-Leading a filler is worse. On the proxy, Slaking leads at 85% mean versus Ralts 75.3% and Pichu 67%; the real submission with Slaking lead is 91.8% over 500 runs. Both leads act on turn 1, and Ralts (60 Spe), Pichu (80) and Azurill (40) are slower than most of Cynthia's roster.
+Leading a filler is worse. On the proxy, Slaking leads at 85% mean versus Ralts 75.3% and Pichu 67%; the older 91.8% real-sim figure was from a run where Cynthia's battle policy was not set and is retired. With Cynthia's battle policy enabled, the Slaking-led teams scored 64.4% (`team2`), 69.2% (`team5`) and 64.2% (`team6`) over 500 combined public ± Giratina iterations. Both leads act on turn 1, and Ralts (60 Spe), Pichu (80) and Azurill (40) are slower than most of Cynthia's roster.
 
 ## Unsupported today
 
@@ -34,7 +34,7 @@ Verified against `references/moves.csv` and `references/learnsets.csv` with `eng
 
 - Status attaches to the individual Pokémon. If Cynthia switches it out, the paralysis/burn/sleep leaves with it; stat drops and confusion reset on switch. Most of her mons die or are replaced before status matters.
 - `policy.py` scores only damaging moves. A 0-power status move scores 0 and is never selected, so adding these moves to `team.json` alone does nothing.
-- `team3.json` + `policy3.py` put Thunder Wave / Will-O-Wisp on the fillers and deliberately suppressed them; it matched 86.8% but did not beat the damage-only baseline. Across 600 proxy battles with a status-aware variant, every deliberate status use occurred in a loss.
+- `versions/teams/team3.json` + `versions/policies/policy3.py` put Thunder Wave / Will-O-Wisp on the fillers and deliberately suppressed them; it matched 86.8% but did not beat the damage-only baseline. Across 600 proxy battles with a status-aware variant, every deliberate status use occurred in a loss.
 
 ## Parked ideas, ranked
 

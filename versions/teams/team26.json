@@ -1,5 +1,5 @@
 {
-  "team_name": "Generalized priority core (lead: slaking)",
+  "team_name": "Garchomp-Sneasel Pikachu budget core (lead: slaking)",
   "pokemon": [
     {
       "species": "slaking",
@@ -11,21 +11,12 @@
       ]
     },
     {
-      "species": "weavile",
+      "species": "garchomp",
       "moves": [
-        "ice-punch",
-        "night-slash",
-        "brick-break",
-        "x-scissor"
-      ]
-    },
-    {
-      "species": "alakazam",
-      "moves": [
-        "psychic",
-        "shadow-ball",
-        "energy-ball",
-        "focus-blast"
+        "earthquake",
+        "dragon-claw",
+        "flamethrower",
+        "crunch"
       ]
     },
     {
@@ -38,12 +29,21 @@
       ]
     },
     {
-      "species": "ralts",
+      "species": "kirlia",
       "moves": [
         "psychic",
         "shadow-ball",
         "thunderbolt",
         "magical-leaf"
+      ]
+    },
+    {
+      "species": "pikachu",
+      "moves": [
+        "thunderbolt",
+        "thunder",
+        "brick-break",
+        "iron-tail"
       ]
     },
     {

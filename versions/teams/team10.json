@@ -1,0 +1,29 @@
+{
+  "team_name": "Starmie-Sneasel insurance core (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": ["strength", "earthquake", "ice-punch", "fire-punch"]
+    },
+    {
+      "species": "starmie",
+      "moves": ["surf", "ice-beam", "thunderbolt", "psychic"]
+    },
+    {
+      "species": "alakazam",
+      "moves": ["psychic", "shadow-ball", "energy-ball", "focus-blast"]
+    },
+    {
+      "species": "sneasel",
+      "moves": ["ice-shard", "ice-punch", "brick-break", "shadow-claw"]
+    },
+    {
+      "species": "ralts",
+      "moves": ["psychic", "shadow-ball", "thunderbolt", "magical-leaf"]
+    },
+    {
+      "species": "pichu",
+      "moves": ["thunderbolt", "thunder", "shock-wave", "iron-tail"]
+    }
+  ]
+}

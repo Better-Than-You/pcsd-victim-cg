@@ -1,6 +1,6 @@
 # Benchmark results
 
-Sections 1–8 are historical results from the removed local proxy engine. That reconstruction was **not** the real competition engine and its stat scaling differed from real logs; keep these tables only for provenance. The authoritative results are the official-engine runs in §§9–11. The user-reported real-simulator result was **91.8% over 500 runs for the old `team2`**; the promoted `team5` / `policy4` pair has not yet been measured there.
+Sections 1–8 are historical results from the removed local proxy engine. That reconstruction was **not** the real competition engine and its stat scaling differed from real logs; keep these tables only for provenance. The authoritative local results are the official-engine runs in §§9–13; §14 records the real simulator with Cynthia's battle policy enabled. The older 91.8% `team2` figure came from a run where Cynthia's battle policy was not set and is retired as a performance claim.
 
 Historical proxy variants: `public_canonical`, `policy` (Giratina-Altered), `offensive`, `defensive`, `speed`, `status`. `variants_private/` was never used.
 
@@ -67,7 +67,7 @@ The `conservative` arm was interrupted before completion and is not reported. Co
 
 ## 6. Post-rewrite engine — 100 seeds × 6 variants
 
-The status/setup rewrite changed which moves are legal and added new RNG draws for secondary effects, so the tables above are stale. The current submission pair (`team2.json` + `policy2.py`) was rebenchmarked unchanged after the rewrite:
+The status/setup rewrite changed which moves are legal and added new RNG draws for secondary effects, so the tables above are stale. The current submission pair (`versions/teams/team2.json` + `versions/policies/policy2.py`) was rebenchmarked unchanged after the rewrite:
 
 | Team / policy | Public | Giratina | Offensive | Defensive | Speed | Status | Mean |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -77,7 +77,7 @@ The Giratina variant remains the main local weakness. Treat all numbers in this 
 
 ## 7. Team-specific status policy — 100 seeds × 6 variants
 
-`team3.json` / `status_insurance` keeps Slaking, Starmie, Alakazam and Staraptor exactly as in team2, so no damage coverage is lost. Ralts and Pichu carry `thunder-wave` / `will-o-wisp`.
+`versions/teams/team3.json` / `status_insurance` keeps Slaking, Starmie, Alakazam and Staraptor exactly as in team2, so no damage coverage is lost. Ralts and Pichu carry `thunder-wave` / `will-o-wisp`.
 
 | Team / policy | Public | Giratina | Offensive | Defensive | Speed | Status | Mean |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -96,7 +96,7 @@ The Giratina variant remains the main local weakness. Treat all numbers in this 
 | **team.json / team_current** | 90 | 54 | 96 | 98 | 89 | 94 | **86.8** |
 | team4 / team_i_generalist | 72 | 36 | 71 | 69 | 67 | 64 | 63.2 |
 
-A 50-seed screen found Garchomp was the best pseudo-legendary core (67.3%), ahead of Salamence (51.0%), Metagross (38.0%), Dragonite (32.7%) and Tyranitar (17.7%). A Garchomp + Metagross core scored 29.3% with a Garchomp lead and 27.3% with a Metagross lead. Leading Kirlia instead of Garchomp gave a marginal 69.3% on 50 seeds but was not adopted. Proxy numbers only; the submission's real-simulator 91.8% still stands.
+A 50-seed screen found Garchomp was the best pseudo-legendary core (67.3%), ahead of Salamence (51.0%), Metagross (38.0%), Dragonite (32.7%) and Tyranitar (17.7%). A Garchomp + Metagross core scored 29.3% with a Garchomp lead and 27.3% with a Metagross lead. Leading Kirlia instead of Garchomp gave a marginal 69.3% on 50 seeds but was not adopted. Proxy numbers only; the old 91.8% real-simulator figure was retired after it was traced to a run without Cynthia's battle policy.
 
 ## 9. Official-engine evaluation — 500 seeds
 
@@ -128,9 +128,9 @@ the Salamence rows rose to 93.5–97.0% because crits usually shorten the chain
 in our favour. Treat it as a sensitivity check, not a tuning target.
 
 Caveats: this is the published local engine, not the hidden scoring harness.
-The 74.0% troll result is below the user-reported 91.8% real-simulator figure
-and is not part of final scoring — the updated intel says the Giratina troll
-team will not appear in a private variant. The Salamence placements that keep
+The 74.0% troll result is not part of private scoring — the updated intel says
+the Giratina troll team will not appear in a private variant — and it should not
+be compared to the retired 91.8% run. The Salamence placements that keep
 Garchomp are the main observed weakness, so do not assume the proxy's 85–87%
 mean transfers to the official engine.
 
@@ -177,8 +177,9 @@ The tradeoff is real: `team5` gives up roughly 12–15 points on defensive and
 small amounts on speed/status, but gains 20+ points on the Salamence swaps that
 were the old team's worst rows. Since Salamence is rumoured and the old team's
 Giratina-specific weakness no longer matters, `team5` was promoted to
-`team.json`. The old 91.8% real-simulator result belongs to `team2` and does
-not transfer; revalidate the promoted pair on the real simulator.
+`team.json`. The old 91.8% real-simulator figure is retired; with Cynthia's
+battle policy enabled, `team2 + policy2` scored 64.4% and `team5 + policy4`
+69.2% on the real simulator (§14).
 
 ## 11. Reliability-tuned policy4 — 2026-11-26
 
@@ -200,6 +201,161 @@ The actual issue was move selection after a switch: Alakazam chose 70%-accuracy 
 | **Overall** | **91.51%** | **91.51%** | **92.44%** | **92.94%** |
 
 Across all 700 seeds the reliability fix is +9 wins (91.78% → 91.92%) with zero fallbacks. It is flat on the development half and +0.50 points on the holdout, so `policy4` was promoted with `team5` unchanged. Details: `logs/official_eval_policy4_0_499.json` and `logs/official_eval_policy4_500_699.json`.
+
+## 12. Haunter anti-Lucario build — `team6` (user-requested)
+
+A user-supplied real-simulator log (seed 91557) showed Lucario using Extreme Speed on three consecutive turns, killing Slaking and Alakazam before they could act. `team6` replaces Sneasel (7 pts) with Haunter (6 pts) and keeps Swinub as the 2-cost priority-Ice slot, for **39/40 points**. Haunter is Ghost/Poison: immune to Normal (Extreme Speed) and Fighting (Aura Sphere), and its Lv50 Speed 115 beats Lucario's 110. All four moves (shadow-ball, energy-ball, psychic, thunderbolt) are Gen-4 legal and simulator-supported; the official validator accepts the team.
+
+Local official-engine screen, 50 seeds × eight non-troll variants with `policy4`:
+
+| Variant | `team5` | `team6` |
+|---|---:|---:|
+| public_canonical | 90.0% | 82.0% |
+| offensive | 90.0% | 86.0% |
+| defensive | 82.0% | 86.0% |
+| speed | 92.0% | 80.0% |
+| status | 82.0% | 84.0% |
+| glaceon | 98.0% | 96.0% |
+| salamence | 96.0% | 76.0% |
+| glaceon_salamence | 98.0% | 98.0% |
+| **Overall** | **91.0%** | **86.0%** |
+
+On the Giratina/Lucario troll variant over the same seeds, `team5` scored 84% and `team6` 60%. Diagnostics:
+- Replacing Sneasel removes the strong priority-Ice answer to Garchomp and Salamence; Salamence drops 20 points.
+- Haunter is 2× weak to Ground (Poison typing), so Garchomp's Earthquake (122 Speed > 115) one-shots it before it can act — observed directly in seed 2 of `public_canonical`.
+- A control with Misdreavus (pure Ghost, same 7-pt cost) scored 73.8%, confirming the loss is mostly the loss of Sneasel's role, not only Haunter's Ground weakness.
+- Keeping Sneasel and dropping Weavile to fit Haunter scored 82.2%, so Haunter does not mix well with this core under the current policy.
+
+`team6` was promoted to `team.json` per the user's explicit request despite the local regression, because the real simulator does not reproduce local seeds exactly and the user's log is direct evidence of the Extreme Speed failure mode. It needs a 500-simulation real-simulator run before any performance claim. Results: `logs/official_eval_haunter_baseline50.json`, `logs/official_eval_haunter_candidate50.json`, `logs/official_eval_misdreavus50.json`, `logs/official_eval_haunter_keep_sneasel50.json`, `logs/official_eval_haunter_baseline_troll50.json`, `logs/official_eval_haunter_candidate_troll50.json`.
+
+A follow-up `versions/policies/policy5.py` made the forced-switch scorer penalize sub-85%-accuracy OHKOs (matching move selection, where `policy4` already penalizes Focus Blast). Against a Lucario that has only used Extreme Speed, this changes the forced-switch scores from Alakazam 767 / Haunter 588 to Haunter 588 / Alakazam 527, so Haunter becomes the preferred switch-in. On the 50-seed benchmark, however, `team6 + policy5` still scored 86.0% and `team5 + policy5` 90.8% versus 91.0% for `team5 + policy4`; `policy5` was not promoted. Note: Slaking is not locked out of switching in either policy or the engine — it is eligible for forced and proactive switches like every other active Pokémon.
+
+## 13. Hybrid screen, switch experiment, and `team12` — 2026-11-27
+
+Eight numbered hybrids were built by mixing the `team2` counter chain with the `team5`/`team6` priority and anti-Lucario cores. All are official-engine legal and ≤40 points. They were screened on seeds 0–49 with the nine private-style variants plus published `public_bot`; `troll` was kept only as a diagnostic row. The primary mean excludes `troll`.
+
+| Arm | Composition | Non-troll mean | `public_bot` | `troll` |
+|---|---|---:|---:|---:|
+| `team2 + policy2` | Starmie/Alakazam/Staraptor/Ralts/Pichu core | 90.22% | 84% | 72% |
+| `team5 + policy4` | Weavile/Sneasel/Swinub core | **90.44%** | **94%** | **84%** |
+| `team6 + policy4` | Haunter/Swinub core | 84.22% | 86% | 60% |
+| `team7` | `team2` core + Sneasel/Swinub | 78.89% | 82% | 70% |
+| `team8` | `team5` Weavile + Staraptor/Pichu | 79.56% | 76% | 68% |
+| `team9` | `team2` core + Haunter/Swinub | 73.11% | 66% | 46% |
+| `team10` | `team7` with Pichu instead of Swinub | 78.22% | 82% | 64% |
+| `team11` | `team9` with Kirlia instead of Ralts | 77.78% | 72% | 48% |
+| `team12` | `team5` with Pichu instead of Swinub | 89.78% | 92% | 82% |
+| `team13` | Weavile/Haunter/Kirlia, no priority Ice | 84.44% | 86% | 62% |
+| `team14` | `team9` with Pichu instead of Swinub | 72.89% | 66% | 48% |
+
+`team12` was the only hybrid within a point of `team5`, so it received a full run with `policy4` on the nine non-troll variants:
+
+| Seeds | `team5 + policy4` | `team12 + policy4` | Delta |
+|---|---:|---:|---:|
+| 0–499 | **91.51%** | 90.69% | −0.82 |
+| 500–699 | **92.94%** | 91.78% | −1.16 |
+
+Zero policy fallbacks in both runs. `team12` is slightly better than the old `team2` baseline (89.73% / 90.11%) but clearly below `team5`, so no hybrid was promoted. Screen logs are `logs/official_eval_*_screen50.json`; full logs are `logs/official_eval_team12_policy4_0_499.json` and `logs/official_eval_team12_policy4_500_699.json`.
+
+`versions/policies/policy6.py` tested the requested switching idea: exact opponent Speed from `OPP_STATS`, an outsped + predicted-lethal + best-move-under-50% trigger, and a finisher bonus for priority or guaranteed-OHKO switch-ins. On the same 50-seed screen it regressed the strong teams:
+
+| Team | Baseline policy | `policy6` | Delta |
+|---|---:|---:|---:|
+| `team2` | 90.22% (`policy2`) | 86.67% | −3.55 |
+| `team5` | 90.44% (`policy4`) | 88.22% | −2.22 |
+| `team6` | 84.22% (`policy4`) | 84.44% | +0.22 |
+| `team7` | 78.89% (`policy4`) | 79.11% | +0.22 |
+| `team12` | 89.78% (`policy4`) | 89.78% | 0.00 |
+
+It is rejected and archived at `versions/policies/policy6.py`. The exact opponent-speed lookup is a genuine fix, but the extra switching is not: like the earlier lethal-switch experiments, it gives up too much immediate damage to be worth a possible better matchup. The active `team.json` / `policy.py` pair is unchanged.
+
+## 14. Real simulator with Cynthia's battle policy enabled — 2026-11-27
+
+User-run on the real simulator with **500 combined iterations across public ± Giratina-Altered**, custom policies confirmed loaded, and the exact numbered files from the repo:
+
+| Pair | Real simulator | Local official-engine screen (50 seeds, non-troll) |
+|---|---:|---:|
+| `team2 + policy2` | **64.40%** | 90.22% |
+| `team5 + policy4` | **69.20%** | 90.44% |
+| `team6 + policy4` | **64.20%** | 84.22% |
+
+The older 91.8% `team2` figure is **retired**: it came from a run where Cynthia's battle policy was not set. The absolute gap between local and real results is large, but the ordering is consistent — `team5` is best in both. That makes `team5 + policy4` the main candidate for the hidden variants, while promoted `team6 + policy4` is no better than `team2` under the corrected real setup.
+
+Next step: randomized-seed real-sim runs of the public-derived what-if rosters (`salamence`, `glaceon_for_roserade_salamence`, `glaceon_salamence`, `glaceon`) for `team5`, `team6`, and `team2` as control. Those rosters are not private variants; they are locally generated from public data in `tools/official_bench.py`.
+
+## 15. Randomized API benchmark and moveset optimization — 2026-11-27
+
+`tools/api_random_bench.py` starts `launch_ui.py` on a spare port with Cynthia pinned to one public-derived roster and POSTs to `/api/evaluate`. The endpoint takes an explicit seed list; it does not randomize by itself. Each variant therefore uses one reproducible randomized 500-seed list (`seed_base=20261127`), and the same list is reused for every arm. Full per-seed logs are `logs/api_eval_random500_<variant>_<arm>.json`; the aggregate is `logs/api_eval_random500_summary.json`.
+
+| Arm | public_canonical | salamence | glaceon | glaceon_salamence | glaceon_for_roserade_salamence | Mean | Worst |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `team2 + policy2` | 88.0% | 71.8% | 96.8% | 95.0% | 76.4% | 85.60% | 71.8% |
+| `team5 + policy4` | **93.0%** | 92.8% | 96.8% | **99.0%** | 82.8% | **92.88%** | **82.8%** |
+| `team6 + policy4` | 87.8% | 78.0% | 94.2% | 95.8% | 75.6% | 86.28% | 75.6% |
+| `team12 + policy4` | 91.4% | 90.6% | 96.0% | 98.8% | 79.6% | 91.28% | 79.6% |
+| `team15 + policy4` | 86.8% | **98.2%** | 91.6% | 91.2% | 90.4% | 91.64% | 86.8% |
+| `team16 + policy4` | 85.6% | 95.0% | 80.4% | 74.4% | **95.8%** | 86.24% | 74.4% |
+| `team17 + policy4` | 86.4% | 98.0% | 91.2% | 91.2% | 89.0% | 91.16% | 86.4% |
+| `team18 + policy4` | 91.8% | 95.8% | 92.8% | 93.0% | 68.2% | 88.32% | 68.2% |
+| `team19 + policy4` | 91.4% | 95.2% | 93.0% | 91.8% | 65.8% | 87.44% | 65.8% |
+| `team20 + policy4` | 93.0% | 92.6% | 83.4% | 83.6% | 71.4% | 84.80% | 71.4% |
+| `team21 + policy4` | 84.4% | 83.8% | 93.8% | 98.0% | 71.4% | 86.28% | 71.4% |
+
+The exact damage checks explain why the move swaps behave this way:
+
+- Slaking's `strength` does 50–60% to Gastrodon; `earthquake` only 42–50% and `thunder-punch` does 0. Removing Strength loses the best Gastrodon answer.
+- Slaking's `thunder-punch` does 61–73% to Milotic versus 49–58% for Strength, but it is useless against Gastrodon.
+- Slaking's `fire-punch` does 56–67% to Glaceon versus 45–54% for Strength. Dropping Fire Punch collapses on `glaceon_for_roserade_salamence` (`team18` 68.2%, `team19` 65.8%, `team20` 71.4%).
+- Pichu's `thunderbolt` does only 25–29% to a full-health Milotic and 0 to Gastrodon. It can chip, not reliably finish.
+- Alakazam's `energy-ball` does 99–118% to Gastrodon; Ralts's `magical-leaf` does 32–39% to Gastrodon and 13–15% to Milotic.
+- Weavile and Sneasel have no damaging Grass or Electric moves in the Gen 4 learnset. Their `ice-punch` is 2× against Gastrodon and Dragons, but neutral against Milotic.
+
+Conclusion: `team15`/`team17` are strong Salamence specializations, and `team16` is the best on `glaceon_for_roserade_salamence`, but none generalizes. `team5 + policy4` still has the best mean and best worst-case row, so no team was promoted. Pichu over Ralts (`team21`) or over Swinub (`team12`) also failed to beat `team5`. The active `team.json` / `policy.py` pair is unchanged.
+
+## 16. Garchomp / Metagross as the dragon answer — 2026-11-27
+
+The user asked whether Alakazam should be replaced by Garchomp or Metagross and the rest rebuilt around one dedicated dragon answer. Seventeen legal teams (`team22`–`team38`) were screened on the official engine over seeds 0–49 with all nine non-troll variants (`logs/official_eval_team*_policy4_dragon_screen50.json`). The five strongest or most diagnostic arms then received a randomized 500-seed API run on the same seed lists used in §15.
+
+The budget makes the idea structurally expensive:
+
+- Slaking (13) + Garchomp/Metagross (11) + Alakazam (8) + the cheapest Ice hitter, Sneasel (7) + two 1-point fillers = **41**. Alakazam and a real Ice hitter cannot coexist with an 11-point dragon answer.
+- Slaking (13) + Garchomp/Metagross (11) + Weavile (9) + Sneasel (7) + two 1-point fillers = **42**. Both Ice hitters cannot coexist either.
+- A direct Alakazam replacement therefore has to choose between keeping Alakazam or keeping the Ice priority core. `team33`/`team34` keep Alakazam and drop both Ice hitters; `team23`/`team37` keep Weavile and drop Alakazam.
+
+Official-engine screen (50 seeds × nine non-troll variants; abbreviated columns, full logs in `logs/`):
+
+| Team | Cost | Overall | public | defensive | salamence | glaceon_for_roserade_salamence |
+|---|---:|---:|---:|---:|---:|---:|
+| `team5 + policy4` (control) | 40 | **90.44%** | 90.0% | 82.0% | 96.0% | 86.0% |
+| `team23` Garchomp + Weavile + Kirlia/Pichu/Swinub | 39 | 73.56% | 66.0% | 48.0% | 70.0% | 68.0% |
+| `team37` Garchomp + Weavile + Kirlia/Pichu/Ralts | 38 | **74.22%** | 66.0% | 48.0% | 72.0% | 72.0% |
+| `team33` Garchomp + Alakazam, no Ice hitter | 38 | 74.00% | 56.0% | 68.0% | 86.0% | 68.0% |
+| `team26` Garchomp + Sneasel + Kirlia/Pikachu/Swinub | 40 | 71.33% | 62.0% | 54.0% | 72.0% | 60.0% |
+| `team27` Metagross + Weavile + Kirlia/Pichu/Swinub | 39 | 58.22% | 54.0% | 42.0% | 54.0% | 42.0% |
+| `team34` Metagross + Alakazam, no Ice hitter | 38 | 50.22% | 32.0% | 32.0% | 58.0% | 44.0% |
+
+The remaining candidate archetypes were worse: Garchomp/Metagross with Sceptile or Abomasnow (`team24`, `team25`, `team29`, `team30`) collapsed on public/defensive/status rows, and Metagross with Thunder Punch Slaking (`team28`, `team32`) was the worst of the Weavile arms. `policy5` did not rescue the best arms: `team23` stayed at 73.56% and `team27` moved only 58.22% → 59.11%.
+
+Randomized 500-seed API confirmation:
+
+| Arm | public_canonical | salamence | glaceon | glaceon_salamence | glaceon_for_roserade_salamence | Mean | Worst |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `team5 + policy4` | **93.0%** | **92.8%** | 96.8% | **99.0%** | **82.8%** | **92.88%** | **82.8%** |
+| `team37 + policy4` | 65.6% | 75.6% | **93.4%** | 90.6% | 68.6% | 78.76% | 65.6% |
+| `team23 + policy4` | 66.0% | 74.6% | 93.0% | 90.6% | 69.0% | 78.64% | 66.0% |
+| `team33 + policy4` | 63.4% | 87.4% | 89.0% | 93.4% | 59.8% | 78.60% | 59.8% |
+| `team26 + policy4` | 62.2% | 70.4% | 87.6% | 91.6% | 45.6% | 71.48% | 45.6% |
+| `team34 + policy4` | 42.4% | 59.8% | 75.0% | 82.4% | 34.4% | 58.80% | 34.4% |
+
+Why this happens:
+
+- Alakazam's Energy Ball does **99–118%** to Gastrodon; Kirlia's Magical Leaf does only **43–52%**, Ralts's **32–39%**, and Pichu/Pikachu's Thunderbolt does **0%**.
+- Alakazam's Psychic does **60.7–72.4%** to Lucario. Metagross covers Lucario with Earthquake, but Garchomp's best answer is Earthquake too; neither replaces Alakazam's special pressure.
+- Pichu Thunderbolt is only **25–29%** to Milotic, Pikachu **32–39%**, while Slaking Strength is **49–58%**. Neither cheap Electric slot closes kills reliably.
+- Weavile and Sneasel remain the best dragon hitters: Weavile Ice Punch is **141–169%** vs Salamence and **114–138%** vs Garchomp; Sneasel Ice Punch is **115–136%** / **94–114%**. Dropping either for a 1-point filler loses more than Garchomp/Metagross gains.
+- Garchomp and Metagross can hurt dragons, but they cannot cover Grass/Electric roles at the same time. Metagross Ice Punch is **106–125%** vs Salamence and **85–101%** vs Garchomp, yet Metagross has no Grass/Electric move.
+
+Conclusion: the best direct replacement, `team37 + policy4`, is still about **14 points worse** on the screen and **14 points worse** on randomized API mean than `team5 + policy4`. Keeping Alakazam and adding Garchomp (`team33`) is also about 14 points worse because it loses both Ice hitters. No team was promoted; `team.json` and `policy.py` remain `team6` and `policy4`.
 
 ## Reproducing
 

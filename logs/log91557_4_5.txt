@@ -1,0 +1,113 @@
+=== Cynthia's Gauntlet Battle Log ===
+Seed: 91557 | Variant: public
+Total Events: 102
+--------------------------------------------------
+
+--- Turn 1 ---
+[Player (A)] SLAKING used STRENGTH (PP: 14)
+[Cynthia (B)] MILOTIC took 76 dmg (HP: 94/170)
+[Cynthia (B)] MILOTIC used SURF (PP: 14)
+[Player (A)] SLAKING took 101 dmg (HP: 124/225)
+
+--- Turn 2 ---
+[Player (A)] SLAKING used STRENGTH (PP: 13)
+[Cynthia (B)] MILOTIC took 77 dmg (HP: 17/170)
+[Cynthia (B)] MILOTIC used SURF (PP: 13)
+[Player (A)] SLAKING took 97 dmg (HP: 27/225)
+
+--- Turn 3 ---
+[Player (A)] SLAKING used STRENGTH (PP: 12)
+[Cynthia (B)] MILOTIC took 79 dmg (HP: 0/170)
+[Cynthia (B)] MILOTIC fainted!
+[Cynthia (B)] Sent out LUCARIO!
+
+--- Turn 4 ---
+[Cynthia (B)] LUCARIO used EXTREME-SPEED (PP: 4)
+[Player (A)] SLAKING took 39 dmg (HP: 0/225)
+[Player (A)] SLAKING fainted!
+[Player (A)] Sent out ALAKAZAM!
+
+--- Turn 5 ---
+[Cynthia (B)] LUCARIO used EXTREME-SPEED (PP: 3)
+[Player (A)] ALAKAZAM took 72 dmg (HP: 58/130)
+[Player (A)] ALAKAZAM used PSYCHIC (PP: 9)
+[Cynthia (B)] LUCARIO took 82 dmg (HP: 63/145)
+
+--- Turn 6 ---
+[Cynthia (B)] LUCARIO used EXTREME-SPEED (PP: 2)
+[Player (A)] ALAKAZAM took 82 dmg (HP: 0/130)
+[Player (A)] ALAKAZAM fainted!
+[Player (A)] Sent out WEAVILE!
+
+--- Turn 7 ---
+[Player (A)] WEAVILE used BRICK-BREAK (PP: 14)
+[Cynthia (B)] LUCARIO took 159 dmg [CRITICAL HIT!] (2x) (HP: 0/145)
+[Cynthia (B)] LUCARIO fainted!
+[Cynthia (B)] Sent out SALAMENCE!
+
+--- Turn 8 ---
+[Player (A)] WEAVILE used ICE-PUNCH (PP: 14)
+[Cynthia (B)] SALAMENCE took 217 dmg (4x) (HP: 0/170)
+[Cynthia (B)] SALAMENCE fainted!
+[Cynthia (B)] Sent out GASTRODON!
+
+--- Turn 9 ---
+[Player (A)] WEAVILE used ICE-PUNCH (PP: 13)
+[Cynthia (B)] GASTRODON took 66 dmg (HP: 120/186)
+[Cynthia (B)] GASTRODON used EARTHQUAKE (PP: 9)
+[Player (A)] WEAVILE took 80 dmg (HP: 65/145)
+
+--- Turn 10 ---
+[Player (A)] WEAVILE used ICE-PUNCH (PP: 12)
+[Cynthia (B)] GASTRODON took 61 dmg (HP: 59/186)
+[Cynthia (B)] GASTRODON used EARTHQUAKE (PP: 8)
+[Player (A)] WEAVILE took 82 dmg (HP: 0/145)
+[Player (A)] WEAVILE fainted!
+[Player (A)] Sent out RALTS!
+
+--- Turn 11 ---
+[Player (A)] RALTS used MAGICAL-LEAF (PP: 19)
+[Cynthia (B)] GASTRODON took 51 dmg (4x) (HP: 8/186)
+[Cynthia (B)] GASTRODON used EARTHQUAKE (PP: 7)
+[Player (A)] RALTS took 169 dmg (HP: 0/103)
+[Player (A)] RALTS fainted!
+[Player (A)] Sent out SNEASEL!
+
+--- Turn 12 ---
+[Player (A)] SNEASEL used ICE-PUNCH (PP: 14)
+[Cynthia (B)] GASTRODON took 49 dmg (HP: 0/186)
+[Cynthia (B)] GASTRODON fainted!
+[Cynthia (B)] Sent out GLACEON!
+
+--- Turn 13 ---
+[Player (A)] SNEASEL used BRICK-BREAK (PP: 14)
+[Cynthia (B)] GLACEON took 45 dmg (2x) (HP: 95/140)
+[Cynthia (B)] GLACEON used ICE-BEAM (PP: 9)
+[Player (A)] SNEASEL took 50 dmg (0.5x) (HP: 80/130)
+
+--- Turn 14 ---
+[Player (A)] SNEASEL used BRICK-BREAK (PP: 13)
+[Cynthia (B)] GLACEON took 49 dmg (2x) (HP: 46/140)
+[Cynthia (B)] GLACEON used ICE-BEAM (PP: 8)
+[Player (A)] SNEASEL took 49 dmg (0.5x) (HP: 31/130)
+
+--- Turn 15 ---
+[Player (A)] SNEASEL used BRICK-BREAK (PP: 12)
+[Cynthia (B)] GLACEON took 51 dmg (2x) (HP: 0/140)
+[Cynthia (B)] GLACEON fainted!
+[Cynthia (B)] Sent out ROSERADE!
+
+--- Turn 16 ---
+[Player (A)] SNEASEL used ICE-PUNCH (PP: 13)
+[Cynthia (B)] ROSERADE took 113 dmg (2x) (HP: 22/135)
+[Cynthia (B)] ROSERADE used SLUDGE-BOMB (PP: 9)
+[Player (A)] SNEASEL took 96 dmg (HP: 0/130)
+[Player (A)] SNEASEL fainted!
+[Player (A)] Sent out SWINUB!
+
+--- Turn 17 ---
+[Cynthia (B)] ROSERADE used ENERGY-BALL (PP: 9)
+[Player (A)] SWINUB took 333 dmg (2x) (HP: 0/125)
+[Player (A)] SWINUB fainted!
+
+[Battle Over] Winner: Side B via all_opponents_fainted

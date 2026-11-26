@@ -1,0 +1,5 @@
+label,file,members,cost,se_types,neutral_types,opp_se_count,opp_se_frac,avg_weak_types,score,unsupported_or_weak_moves_skipped,se_vs_defensive,se_vs_glaceon,se_vs_glaceon_for_roserade_salamence,se_vs_glaceon_salamence,se_vs_offensive,se_vs_policy,se_vs_public,se_vs_public_canonical,se_vs_salamence,se_vs_speed,se_vs_status
+team.json,team.json,"slaking, weavile, alakazam, haunter, ralts, swinub",39,17,17,8,0.8889,2.83,5.055,1,6,6,6,6,6,6,6,6,6,6,6
+team5.json,versions/teams/team5.json,"slaking, weavile, alakazam, sneasel, ralts, swinub",40,17,17,8,0.8889,2.83,5.05,1,6,6,6,6,6,6,6,6,6,6,6
+team6.json,team6.json,"slaking, weavile, alakazam, haunter, ralts, swinub",39,17,17,8,0.8889,2.83,5.055,1,6,6,6,6,6,6,6,6,6,6,6
+team2.json,versions/teams/team2.json,"slaking, starmie, alakazam, staraptor, ralts, pichu",40,15,17,8,0.8889,2.83,4.6971,3,6,6,5,6,6,6,6,6,6,6,6

@@ -1,0 +1,29 @@
+{
+  "team_name": "Starmie-Haunter anti-Lucario core (lead: slaking)",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": ["strength", "earthquake", "ice-punch", "fire-punch"]
+    },
+    {
+      "species": "starmie",
+      "moves": ["surf", "ice-beam", "thunderbolt", "psychic"]
+    },
+    {
+      "species": "alakazam",
+      "moves": ["psychic", "shadow-ball", "energy-ball", "focus-blast"]
+    },
+    {
+      "species": "haunter",
+      "moves": ["shadow-ball", "energy-ball", "psychic", "thunderbolt"]
+    },
+    {
+      "species": "ralts",
+      "moves": ["psychic", "shadow-ball", "thunderbolt", "magical-leaf"]
+    },
+    {
+      "species": "swinub",
+      "moves": ["ice-shard", "earthquake", "ice-beam", "take-down"]
+    }
+  ]
+}

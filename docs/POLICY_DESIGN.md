@@ -1,6 +1,6 @@
 # Policy design
 
-Submission: `policy.py` at the repo root; `versions/policies/policy4.py` is the identical numbered archive. `policy2.py` is the former active version. It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes both the proxy and official `python -m engine.policy --check`.
+Submission: `policy.py` at the repo root; `versions/policies/policy4.py` is the identical numbered archive. `versions/policies/policy2.py` is the former active version. It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes both the proxy and official `python -m engine.policy --check`.
 
 ## Observation contract
 
@@ -50,9 +50,11 @@ Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, co
 
 Proactive switching out of predicted super-effective hits was revisited on the official engine in 2026-11-26 after a user log highlighted Weavile vs Lucario. Broad lethal-threat switching dropped to 74.2–74.4% on seeds 0–49 (baseline 90.0%); a narrow 4×-only rule with a safe-switch filter reached 89.3% on the screen and 91.31% over seeds 0–499 (baseline 91.51%). In almost every changed battle, Weavile switches away from Lucario instead of landing Brick Break, then Alakazam/Ralts/Sneasel are stranded without chip damage. Adding the accuracy penalty recovers some of that, but still trails the reliability-only policy. Do not add these switches without new evidence. Status/support ideas that would require a policy change are parked in `docs/STATUS_TECH.md`.
 
+`versions/policies/policy6.py` (2026-11-27) tested the "outsped and about to be KO'd" version of that idea. It also fixes a quiet weakness in the active policy: `_speed(opp)` used the opponent observation's missing `stats` field and defaulted to 100, so `policy6` looks up exact species Speed from `OPP_STATS` and applies stages/paralysis. It then adds an outsped + predicted-lethal + best-move-under-50% trigger and rewards bench mons that can finish with priority or a guaranteed OHKO. The 50-seed screen was a regression on the strong teams: `team2` 90.22% → 86.67%, `team5` 90.44% → 88.22%, with only +1 win on `team6`/`team7` and no change on `team12`. It is rejected and archived, but the exact opponent-speed lookup is worth carrying into any future switch experiment.
+
 ## Team-3 specialization
 
-`versions/policies/policy3.py` is the same AST-safe damage engine as `policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `versions/teams/team3.json` preserves proxy legality only — the official engine rejects that team — and the measured best play is still to spend the turn on damage.
+`versions/policies/policy3.py` is the same AST-safe damage engine as `versions/policies/policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `versions/teams/team3.json` preserves proxy legality only — the official engine rejects that team — and the measured best play is still to spend the turn on damage.
 
 ## Validation checklist after any edit
 

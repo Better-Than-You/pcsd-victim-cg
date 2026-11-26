@@ -1,0 +1,8865 @@
+{
+  "win_rate": 87.8,
+  "total_battles": 500,
+  "wins": 439,
+  "losses": [
+    5345,
+    24542,
+    29078,
+    37225,
+    47425,
+    74154,
+    82239,
+    84193,
+    103439,
+    122325,
+    142431,
+    146227,
+    168325,
+    179115,
+    181610,
+    201978,
+    210217,
+    222941,
+    223047,
+    226643,
+    254719,
+    269873,
+    274490,
+    280654,
+    292900,
+    307769,
+    345312,
+    355820,
+    358957,
+    361611,
+    372477,
+    372726,
+    381419,
+    385991,
+    403282,
+    414898,
+    425523,
+    439242,
+    455781,
+    464907,
+    498269,
+    566470,
+    570959,
+    573489,
+    636098,
+    638053,
+    644746,
+    645308,
+    669964,
+    684437,
+    688390,
+    711974,
+    742706,
+    749430,
+    793680,
+    805451,
+    814578,
+    817296,
+    824445,
+    841642,
+    867856
+  ],
+  "avg_turns_in_wins": 11.81,
+  "per_seed": [
+    {
+      "seed": 1634,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 2864,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 5345,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 5854,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 7960,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 11312,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 17226,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 18022,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 18810,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 20526,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 20988,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 22067,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 61,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 22951,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 24542,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102
+        }
+      }
+    },
+    {
+      "seed": 25100,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 29078,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 29518,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 31510,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 32936,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 33323,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 36671,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 37140,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 37225,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 38013,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 5,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 38127,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 45961,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 47425,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 49
+        }
+      }
+    },
+    {
+      "seed": 50272,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 54916,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 58,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 55420,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 57641,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 60977,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 64,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 65061,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 34,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 65381,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 68738,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 69993,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 71547,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 74154,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 98
+        }
+      }
+    },
+    {
+      "seed": 82239,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 61
+        }
+      }
+    },
+    {
+      "seed": 82316,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 84193,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 18
+        }
+      }
+    },
+    {
+      "seed": 85264,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 85469,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 87384,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 91160,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 94409,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 98280,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 101651,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 103380,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 103439,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 106082,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 106956,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 66,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 107132,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 108411,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 115537,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 117403,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 119742,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 120888,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 121203,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 122325,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 35
+        }
+      }
+    },
+    {
+      "seed": 123710,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 123866,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 128919,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 129105,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 129258,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 130716,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 139654,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 140923,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 142431,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 145308,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 40,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 145675,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 146227,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 101
+        }
+      }
+    },
+    {
+      "seed": 148926,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 150302,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 156606,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 160168,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 160250,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 59,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 164690,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 167794,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 168325,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 168706,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 169038,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 169610,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 170877,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 174980,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 176195,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 176500,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 177908,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 178713,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 62,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 179115,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 181610,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 183024,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 185777,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 4,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 187030,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "slaking": 4,
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 188341,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 196414,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 201978,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 202296,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 202449,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 203918,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 206131,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 73,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 206998,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 208122,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 67,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 210217,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 93
+        }
+      }
+    },
+    {
+      "seed": 215447,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 217121,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 218025,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 219094,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 222148,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 222941,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 95
+        }
+      }
+    },
+    {
+      "seed": 223047,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "milotic": 170
+        }
+      }
+    },
+    {
+      "seed": 223797,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 224557,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 225460,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 226643,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 234151,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 236713,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 245092,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 245186,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 245552,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 246702,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 248971,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 249206,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 254719,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 255607,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 257503,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 258327,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 262632,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 264105,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 66,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 267932,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 268087,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 268590,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 268790,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 269701,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 269873,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 269880,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 34,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 270050,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 272639,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 274490,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 280000,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 280654,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 104
+        }
+      }
+    },
+    {
+      "seed": 281253,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 282747,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 36,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 283359,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 40,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 284043,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 4,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 284731,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 285437,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 287864,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 288452,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 289163,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 5,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 289224,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 291889,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 292900,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 294351,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 69,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 298031,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 298768,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 299165,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 305270,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 306954,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 307769,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 308857,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 7,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 309167,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 310529,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 311767,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 313331,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 314691,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 314747,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 315446,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 316273,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 321230,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 17,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 321860,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 325745,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 326440,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 333614,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 336475,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 338368,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 344719,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 345312,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "roserade": 135,
+          "lucario": 45
+        }
+      }
+    },
+    {
+      "seed": 346108,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 346668,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 346838,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 15,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 355820,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 358396,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 358957,
+      "result": "loss",
+      "winner": "b",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "roserade": 135,
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 359779,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 361611,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 364999,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 366106,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 366526,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 367179,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 368983,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 369698,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 370707,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 371063,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 372477,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 107
+        }
+      }
+    },
+    {
+      "seed": 372726,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 373619,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 5,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 373778,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 378490,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 379944,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 380452,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 380933,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 381419,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 383008,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 385991,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 388608,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 390807,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 393005,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 393862,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 396238,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 396436,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 401531,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 403282,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 405286,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 406471,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410280,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410499,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 410546,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 29,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 411449,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 414824,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 414898,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "spiritomb": 36
+        }
+      }
+    },
+    {
+      "seed": 418011,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 422612,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 40,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 424644,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 425523,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 426329,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 428015,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 429625,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 433128,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 435858,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 439242,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 102
+        }
+      }
+    },
+    {
+      "seed": 440034,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 442021,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 42,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 443678,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 61,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 443867,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 444106,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 446463,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 448631,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 449121,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 85,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 449804,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 449840,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 450332,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 70,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 450438,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 451397,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 455617,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 455781,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 457024,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 462067,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 464039,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 464210,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 464907,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 465327,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 466095,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 466121,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 466160,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 32,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 468543,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 471522,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 473949,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 476030,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 3,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 481246,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 482647,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 486724,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 487316,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 43,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 493318,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 494202,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 495595,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 496161,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 496242,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 498269,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 498485,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 500782,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 85,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 501872,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 501884,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 501960,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 502433,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 504024,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 504128,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 64,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 505200,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 508294,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 509009,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 510724,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 514537,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 1,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 515622,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 518619,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 521087,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 522738,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 526174,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 527049,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 529047,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 530350,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 36,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 530436,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 532095,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 533041,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 533618,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 535157,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 538321,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 538861,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 539351,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 540118,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 543050,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 544787,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 546836,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 46,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 548555,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 549453,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 550257,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "slaking": 4,
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 554192,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 554406,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 555103,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 60,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 555320,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 85,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 557152,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 1,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 557176,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 557625,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 560950,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 560955,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 566470,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 568954,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 570229,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 570959,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 573489,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 577889,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 578428,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 581890,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 582190,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 583981,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 584301,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 585504,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 69,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 586147,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 587936,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 588898,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 591072,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 593167,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 598486,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 599605,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 85,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 602506,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 605479,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 607242,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 607328,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 613158,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 613302,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 613413,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 615536,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 617806,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 64,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 619072,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 621529,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 626322,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 626400,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 627107,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 629229,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 630155,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 632641,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 635653,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 635938,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 636098,
+      "result": "loss",
+      "winner": "b",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 2
+        }
+      }
+    },
+    {
+      "seed": 637942,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 638053,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "spiritomb": 13
+        }
+      }
+    },
+    {
+      "seed": 638326,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 1,
+          "alakazam": 130,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 638653,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 639604,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 641027,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 642335,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 642620,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 644746,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 645308,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 645336,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 645857,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 647335,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 652743,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 656380,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 95,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 658072,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 43,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 659052,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 659085,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 661204,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 663827,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 664255,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 666528,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 668386,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 669964,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 670120,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 671598,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 673065,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 673822,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 674112,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 675308,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 676024,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 683020,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 684038,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 684437,
+      "result": "loss",
+      "winner": "b",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 96
+        }
+      }
+    },
+    {
+      "seed": 686460,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 686725,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 688373,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 688390,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 691430,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 694808,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 697162,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 36,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 697778,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 42,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 699962,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 700376,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 705385,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 711974,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 98
+        }
+      }
+    },
+    {
+      "seed": 717390,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 719947,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 725838,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 727947,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 728424,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 732669,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 733101,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 733963,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 734413,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 734757,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 737231,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 3,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 738564,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 738929,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 740851,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 742706,
+      "result": "loss",
+      "winner": "b",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 49,
+          "roserade": 135
+        }
+      }
+    },
+    {
+      "seed": 743590,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 744657,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 746045,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 746596,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 749430,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "lucario": 29
+        }
+      }
+    },
+    {
+      "seed": 753741,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 758144,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 758996,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 758998,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 759863,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 759990,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 760378,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 761847,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 64,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 763036,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 763949,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 38,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 764417,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 764709,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 770496,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 771506,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 772715,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 776262,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 778818,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 780654,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 781232,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 782298,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 782637,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 783654,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 787271,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 789836,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 791095,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 10,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 793541,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 46,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 793680,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 793690,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 798400,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 798562,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 799617,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 799649,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 1,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 802950,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 804856,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 804967,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 805451,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 806969,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 807451,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 808872,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 91,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 814578,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 815551,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 3,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 817296,
+      "result": "loss",
+      "winner": "b",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 99
+        }
+      }
+    },
+    {
+      "seed": 817466,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 819351,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 824445,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 105
+        }
+      }
+    },
+    {
+      "seed": 827340,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "weavile": 25,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 828603,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 836072,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 66,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 839262,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 840943,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 841642,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "gastrodon": 186,
+          "garchomp": 183
+        }
+      }
+    },
+    {
+      "seed": 842440,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 842830,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 845450,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 848794,
+      "result": "win",
+      "winner": "a",
+      "turns": 13,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 849629,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 850079,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 850872,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 851247,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 854547,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 854973,
+      "result": "win",
+      "winner": "a",
+      "turns": 7,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "slaking": 69,
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 860291,
+      "result": "win",
+      "winner": "a",
+      "turns": 9,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 861858,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 5,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 865754,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 89,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 866898,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 867856,
+      "result": "loss",
+      "winner": "b",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {},
+        "b": {
+          "garchomp": 183,
+          "gastrodon": 186
+        }
+      }
+    },
+    {
+      "seed": 868181,
+      "result": "win",
+      "winner": "a",
+      "turns": 16,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 868374,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 871327,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "garchomp",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 873561,
+      "result": "win",
+      "winner": "a",
+      "turns": 14,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 874477,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 874805,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 874986,
+      "result": "win",
+      "winner": "a",
+      "turns": 8,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": null,
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "slaking": 8,
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 876191,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 877734,
+      "result": "win",
+      "winner": "a",
+      "turns": 15,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 877985,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 885086,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 145,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 885170,
+      "result": "win",
+      "winner": "a",
+      "turns": 12,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 887931,
+      "result": "win",
+      "winner": "a",
+      "turns": 11,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "spiritomb",
+      "survivors_hp": {
+        "a": {
+          "alakazam": 69,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 888885,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "roserade",
+      "survivors_hp": {
+        "a": {
+          "weavile": 93,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    },
+    {
+      "seed": 899605,
+      "result": "win",
+      "winner": "a",
+      "turns": 10,
+      "end_reason": "all_opponents_fainted",
+      "first_faint_a": "slaking",
+      "first_faint_b": "lucario",
+      "survivors_hp": {
+        "a": {
+          "weavile": 87,
+          "alakazam": 130,
+          "haunter": 120,
+          "ralts": 103,
+          "swinub": 125
+        },
+        "b": {}
+      }
+    }
+  ],
+  "first_faint_a_summary": {
+    "species": "slaking",
+    "count": 496,
+    "percent": 99.2
+  },
+  "variant": "public_canonical"
+}

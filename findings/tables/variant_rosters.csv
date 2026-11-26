@@ -1,0 +1,12 @@
+roster,n_species,species,distinct_types
+defensive,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+offensive,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+policy,6,"giratina-altered, roserade, gastrodon, lucario, milotic, garchomp",8
+public,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+speed,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+status,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+public_canonical,6,"spiritomb, roserade, gastrodon, lucario, milotic, garchomp",9
+glaceon,6,"glaceon, roserade, gastrodon, lucario, milotic, garchomp",8
+salamence,6,"spiritomb, roserade, gastrodon, lucario, milotic, salamence",10
+glaceon_salamence,6,"glaceon, roserade, gastrodon, lucario, milotic, salamence",9
+glaceon_for_roserade_salamence,6,"spiritomb, glaceon, gastrodon, lucario, milotic, salamence",9

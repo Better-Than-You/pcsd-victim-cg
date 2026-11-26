@@ -51,4 +51,4 @@ The former local simulator was a reconstruction, not the real competition engine
 | Ralts | 28 | 103 |
 | Pichu | 20 | 95 |
 
-Damage numbers are correspondingly larger in real logs, so the old proxy rates were only relative signals and are no longer produced. The user-reported real-simulator result of 91.8% over 500 runs belongs to the old `team2` + `policy2`; the promoted `team5` + `policy4` pair is validated only on the official local engine (`BENCHMARKS.md` §§9–11).
+Damage numbers are correspondingly larger in real logs, so the old proxy rates were only relative signals and are no longer produced. With Cynthia's battle policy enabled, the real simulator gave `team2 + policy2` 64.4%, `team5 + policy4` 69.2%, and `team6 + policy4` 64.2% over 500 combined public ± Giratina iterations. The older 91.8% `team2` figure came from a run where Cynthia's battle policy was not set and is retired. Official local-engine results remain in `BENCHMARKS.md` §§9–14.
