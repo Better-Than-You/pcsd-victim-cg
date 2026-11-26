@@ -37,7 +37,43 @@ Slot order matters. Slaking must lead; all other permutations tested worse (`BEN
 
 - `night-slash` is **not** Gen-4-learnable by Sneasel in this dataset (Weavile can). Use `x-scissor`, `shadow-claw`, `iron-tail`, or `brick-break`.
 - `air-slash` is **not** Gen-4-learnable by Rotom.
-- Unsupported/setup moves are rejected globally; see `simulator/config/unsupported_moves.json`.
+- Pure setup/status moves are now legal if their `moves.csv` fields map to modelled effects; support is derived by `engine.data.is_move_supported()` and cached in `simulator/config/unsupported_moves.json`. Complex unmodelled effects are still rejected globally.
+
+## Post-rewrite status/setup screens
+
+All teams below were validated under the rewritten CSV-derived support rule. `status-policy` is an experimental, import-free variant of `policy2` that scores ailment/setup/healing moves; it was kept in `/tmp` and is **not** a submission artifact. Means are 100 seeds × six public variants unless noted.
+
+| Plan | Cost | Composition / key moves | `policy2` | `status-policy` | Verdict |
+|---|---:|---|---:|---:|---|
+| **team2 (unchanged)** | 40 | Slaking / Starmie / Alakazam / Staraptor / Ralts / Pichu | **86.8%** | 86.8% | Recommended; also 91.8% on the real sim |
+| **team3 / status_insurance** | 40 | Core four unchanged; Ralts `thunder-wave`+`will-o-wisp`, Pichu `thunder-wave` | **86.8%** | 86.8% | Legal status-labelled alternative; matches team2 but no measured gain. `policy3.py` deliberately suppresses status turns |
+| status_lite | 40 | Same core; Starmie `recover`, Alakazam `calm-mind`, Ralts `thunder-wave`+`will-o-wisp`, Pichu `thunder-wave` | 83.7% | 82.8% | Closest drop-in status tech; still worse than team2 |
+| ns_weavile | 40 | Weavile / Starmie / Alakazam / Gengar / Duskull / Pichu; `swords-dance`, `calm-mind`, `will-o-wisp`, `thunder-wave`, `recover` | 58.7% | 55.0% | Best non-Slaking status team; clearly worse |
+| spore_setup | 40 | Slaking / Starmie / Alakazam / Parasect / Riolu / Pichu; `spore`, `swords-dance`, `calm-mind` | — | 65.3% | Legal and works, but too frail |
+| burn_wave | 39 | Slaking / Starmie / Gengar / Duskull / Riolu / Pichu; `will-o-wisp`+`thunder-wave` | — | 50.0% | Rejected |
+| core_status | 37 | Slaking / Starmie / Gengar / Duskull / Ralts / Pichu; burn + paralysis | — | 48.3% | Rejected |
+| bulk_burn | 40 | Slaking / Milotic / Gengar / Duskull / Riolu / Pichu; `bulk-up`, `toxic`, burn | — | 32.2% | Rejected |
+| dragon_wisp | 39 | Slaking / Starmie / Altaria / Staryu / Riolu / Ralts; `dragon-dance`, `roost`, burn | — | 29.3% | Rejected |
+| toxic_wall | 39 | Slaking / Milotic / Skarmory / Duskull / Riolu / Pichu; `toxic`, `roost`, `iron-defense` | — | 26.2% | Rejected |
+
+Non-Slaking lead screen for `ns_weavile` (50 seeds × six variants): Weavile is the best lead at 61.7% with `policy2` and 54.3% with `status-policy`; every other lead is ≥10 points worse. Even with the best lead, the non-Slaking teams are far below the current submission.
+
+Parked support/status ideas for the 1-point slots, including the exact gating rules to try if simulator support changes, are in `docs/STATUS_TECH.md`.
+
+## Generalist experiment (new)
+
+`team4.json` / `teams/team_i_generalist.json` — **cost 40/40, legal, experimental only**.
+
+| Slot | Species | Cost | Moves | Role |
+|---:|---|---:|---|---|
+| 0 | Garchomp | 11 | earthquake, dragon-claw, stone-edge, fire-fang | Fast physical lead |
+| 1 | Starmie | 9 | surf, ice-beam, thunderbolt, psychic | Special coverage; 4× Ice Beam on Garchomp |
+| 2 | Alakazam | 8 | psychic, shadow-ball, energy-ball, focus-blast | 4× Energy Ball on Gastrodon |
+| 3 | Staraptor | 8 | brave-bird, close-combat, aerial-ace, quick-attack | Flying/Fighting pressure |
+| 4 | Kirlia | 3 | psychic, shadow-ball, thunderbolt, magical-leaf | Upgraded insurance slot |
+| 5 | Pichu | 1 | thunderbolt, thunder, shock-wave, iron-tail | Insurance |
+
+This replaces Slaking with Garchomp and upgrades Ralts to Kirlia. It is the strongest "general Pokémon" build found: **63.2%** mean over 100 seeds × six public variants, versus **86.8%** for `team.json`. The main failure mode is Garchomp being 4× weak to Ice Beam: Gastrodon and Milotic both carry it, so the lead often faints before trading. A Garchomp + Metagross core is worse still (~29%): the two 11-point mons force three frail slots. Do not promote this team over `team.json` without a real-simulator run.
 
 ## If a private variant breaks the chain
 

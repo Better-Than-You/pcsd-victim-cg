@@ -326,6 +326,122 @@ class TestBattleEffects(unittest.TestCase):
         self.assertEqual(len(b.log), len(b_clone.log))
         self.assertEqual(b.log, b_clone.log)
 
+    def test_setup_move_applies_csv_stat_changes(self):
+        """Pure setup moves apply stat_changes from moves.csv."""
+        team_a = [{"species": "garchomp", "moves": ["swords-dance", "earthquake", "dragon-claw", "stone-edge"]}] * 6
+        team_b = [{"species": "blissey", "moves": ["tackle", "shadow-ball", "ice-beam", "flamethrower"]}] * 6
+
+        b = Battle(team_a, team_b, seed=1, data=self.data)
+        b.step({"action": "move", "index": 0}, {"action": "move", "index": 0})
+
+        garchomp = b.active_mon("a")
+        self.assertEqual(garchomp.stat_stages["attack"], 2)
+        changes = [e for e in b.log if e["type"] == "stat_change" and e["side"] == "a"]
+        self.assertTrue(any(e["stat"] == "attack" and e["new"] == 2 for e in changes))
+
+    def test_will_o_wisp_burns_and_ticks_at_end_of_turn(self):
+        """Will-O-Wisp inflicts burn from the CSV ailment field; burn ticks after the turn."""
+        team_a = [{"species": "gengar", "moves": ["will-o-wisp", "shadow-ball", "sludge-bomb", "thunderbolt"]}] * 6
+        team_b = [{"species": "blissey", "moves": ["tackle", "shadow-ball", "ice-beam", "flamethrower"]}] * 6
+
+        b = Battle(team_a, team_b, seed=42, data=self.data)
+        b.active_mon("a").stat_stages["accuracy"] = 6  # guarantee the 75% accuracy move
+        b.step({"action": "move", "index": 0}, {"action": "move", "index": 0})
+
+        blissey = b.active_mon("b")
+        self.assertEqual(blissey.status, "burn")
+        applied = [e for e in b.log if e["type"] == "status_applied" and e["status"] == "burn"]
+        self.assertEqual(len(applied), 1)
+        ticks = [e for e in b.log if e["type"] == "status_damage" and e["status"] == "burn"]
+        self.assertEqual(len(ticks), 1)
+        self.assertEqual(ticks[0]["amount"], max(1, math.floor(blissey.max_hp * self.config.burn_damage_fraction)))
+
+    def test_toxic_counter_scales_end_of_turn_damage(self):
+        """Bad poison uses N/16 max HP and increments its counter each turn."""
+        team_a = [{"species": "snorlax", "moves": ["tackle", "strength", "earthquake", "crunch"]}] * 6
+        team_b = [{"species": "blissey", "moves": ["tackle", "shadow-ball", "ice-beam", "flamethrower"]}] * 6
+
+        b = Battle(team_a, team_b, seed=5, data=self.data)
+        blissey = b.active_mon("b")
+        blissey.status = "poison"
+        blissey.toxic_counter = 1
+
+        b.step({"action": "move", "index": 0}, {"action": "move", "index": 0})
+        first = [e for e in b.log if e["type"] == "status_damage" and e["status"] == "poison"]
+        self.assertEqual(len(first), 1)
+        expected_first = max(1, math.floor(blissey.max_hp * self.config.toxic_damage_base_fraction * 1))
+        self.assertEqual(first[0]["amount"], expected_first)
+        self.assertEqual(blissey.toxic_counter, 2)
+
+        b.step({"action": "move", "index": 0}, {"action": "move", "index": 0})
+        second = [e for e in b.log if e["type"] == "status_damage" and e["status"] == "poison"]
+        self.assertEqual(len(second), 2)
+        expected_second = max(1, math.floor(blissey.max_hp * self.config.toxic_damage_base_fraction * 2))
+        self.assertEqual(second[1]["amount"], expected_second)
+
+    def test_recovery_move_uses_csv_healing_percent(self):
+        """Recover restores healing% of max HP from moves.csv."""
+        team_a = [{"species": "blissey", "moves": ["recover", "tackle", "ice-beam", "flamethrower"]}] * 6
+        team_b = [{"species": "snorlax", "moves": ["tackle", "earthquake", "crunch", "fire-punch"]}] * 6
+
+        b = Battle(team_a, team_b, seed=7, data=self.data)
+        blissey = b.active_mon("a")
+        blissey.current_hp = blissey.max_hp // 2
+        hp_before = blissey.current_hp
+
+        b.step({"action": "move", "index": 0}, {"action": "move", "index": 0})
+        heals = [e for e in b.log if e["type"] == "heal" and e["side"] == "a"]
+        self.assertEqual(len(heals), 1)
+        self.assertEqual(heals[0]["amount"], math.floor(blissey.max_hp * 50 / 100))
+        self.assertGreater(blissey.current_hp, hp_before)
+
+    def test_status_immunities_from_types(self):
+        """Fire/Electric/Poison/Steel immunities block modelable ailments."""
+        team_a = [{"species": "snorlax", "moves": ["tackle", "strength", "earthquake", "crunch"]}] * 6
+        team_b = [{"species": "blissey", "moves": ["tackle", "shadow-ball", "ice-beam", "flamethrower"]}] * 6
+        b = Battle(team_a, team_b, seed=9, data=self.data)
+
+        cases = [
+            ("arcanine", "will-o-wisp", "burn", "immune_fire"),
+            ("jolteon", "thunder-wave", "paralysis", "immune_electric"),
+            ("weezing", "toxic", "poison", "immune_poison"),
+            ("metagross", "sludge-bomb", "poison", "immune_poison"),
+        ]
+        for species, move_id, ailment, reason in cases:
+            mon = self.data.pokemon[species]
+            battle_mon = BattlePokemon(mon, [self.data.moves[move_id]], self.config)
+            move = BattleMove(self.data.moves[move_id])
+            applied = b._apply_ailment("b", battle_mon, move, ailment, 100)
+            self.assertFalse(applied, f"{species} should be immune to {ailment}")
+            fails = [e for e in b.log if e["type"] == "status_fail" and e["pokemon"] == species]
+            self.assertTrue(any(e["reason"] == reason for e in fails))
+
+    def test_flinch_flag_skips_turn(self):
+        """A Pokémon flagged by an earlier flinch cannot act that turn."""
+        team_a = [{"species": "garchomp", "moves": ["rock-slide", "earthquake", "dragon-claw", "stone-edge"]}] * 6
+        team_b = [{"species": "blissey", "moves": ["tackle", "shadow-ball", "ice-beam", "flamethrower"]}] * 6
+        b = Battle(team_a, team_b, seed=11, data=self.data)
+
+        can_move = b._resolve_pre_move_status("b", {"a": False, "b": True})
+        self.assertFalse(can_move)
+        skips = [e for e in b.log if e["type"] == "status_skip" and e["reason"] == "flinched"]
+        self.assertEqual(len(skips), 1)
+
+    def test_format_text_log_status_events(self):
+        """Text logs explain status application, ticks, stat changes, and flinches."""
+        from engine.runner import format_text_log
+        log = [
+            {"turn": 1, "type": "status_applied", "side": "b", "pokemon": "blissey", "status": "burn"},
+            {"turn": 1, "type": "status_damage", "side": "b", "pokemon": "blissey", "status": "burn", "amount": 31, "hp_after": 224, "hp_max": 255},
+            {"turn": 1, "type": "stat_change", "side": "a", "pokemon": "garchomp", "stat": "attack", "new": 2, "delta": 2},
+            {"turn": 1, "type": "flinch", "side": "b", "pokemon": "blissey"},
+        ]
+        text = format_text_log(log)
+        self.assertIn("inflicted with BURN", text)
+        self.assertIn("lost 31 HP to BURN", text)
+        self.assertIn("ATTACK rose to 2", text)
+        self.assertIn("BLISSEY flinched!", text)
+
 
 if __name__ == "__main__":
     unittest.main()

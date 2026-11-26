@@ -30,6 +30,14 @@ def _get_data() -> GameData:
     return _DATA
 
 
+def _stage_value(stages: Dict[str, Any], *keys: str) -> int:
+    """Read a stat stage from either CSV-style or short observation keys."""
+    for key in keys:
+        if key in stages:
+            return int(stages[key])
+    return 0
+
+
 class DummyMove:
     """Lightweight fallback container for moves not in datasets."""
 
@@ -575,69 +583,89 @@ def score_legal_move(
     elif m_obj.category == "status":
         score = 0.0
         eff_acc = (m_obj.accuracy or 100) / 100.0
-
-        # Status ailment infliction (burn, paralysis, sleep, poison, toxic)
         ident = m_obj.identifier.strip().lower()
-        is_ailment = any(w in ident for w in ("wave", "spore", "powder", "hypnosis", "toxic", "wisp", "glare", "stun"))
-        
+
+        ailment = getattr(m_obj, "ailment", None)
+        ailment_chance = int(getattr(m_obj, "ailment_chance", 0) or 0)
+        is_ailment = bool(ailment) or any(
+            w in ident for w in ("wave", "spore", "powder", "hypnosis", "toxic", "wisp", "glare", "stun")
+        )
+
         if is_ailment:
             if opp_status is not None:
-                # Pointless to apply status if opponent already has one
+                # Pointless to apply a major status if the opponent already has one.
                 return -10.0
 
-            # Check immunities
-            if "wisp" in ident and "fire" in def_pkmn.types:
+            # Type immunities from the simplified Gen 4 status model.
+            if ailment == "burn" and "fire" in def_pkmn.types:
                 return -10.0
-            if "wave" in ident and "ground" in def_pkmn.types:
+            if ailment == "paralysis" and "electric" in def_pkmn.types:
                 return -10.0
-            if ("toxic" in ident or "poison" in ident) and ("poison" in def_pkmn.types or "steel" in def_pkmn.types):
+            if ailment in ("poison", "bad-poison") and ("poison" in def_pkmn.types or "steel" in def_pkmn.types):
                 return -10.0
+            if ailment == "freeze" and "ice" in def_pkmn.types:
+                return -10.0
+            if not ailment:
+                if "wisp" in ident and "fire" in def_pkmn.types:
+                    return -10.0
+                if "wave" in ident and "electric" in def_pkmn.types:
+                    return -10.0
+                if ("toxic" in ident or "poison" in ident) and ("poison" in def_pkmn.types or "steel" in def_pkmn.types):
+                    return -10.0
 
-            # Status is worth more when target is healthy and has high HP
             target_health_factor = opp_current_hp / max(1, opp_max_hp)
             ailment_base = 0.60
-            if "sleep" in ident or "spore" in ident or "hypnosis" in ident:
+            if ailment == "sleep" or "sleep" in ident or "spore" in ident or "hypnosis" in ident:
                 ailment_base = 0.75
-            elif "wave" in ident or "glare" in ident:
+            elif ailment == "paralysis" or "wave" in ident or "glare" in ident:
                 ailment_base = 0.65
+            chance_factor = (ailment_chance or 100) / 100.0
+            score = eff_acc * chance_factor * ailment_base * target_health_factor * ai_config.status_weight
 
-            score = eff_acc * ailment_base * target_health_factor * ai_config.status_weight
-
-        # Healing moves (Recover, Roost, Softboiled, Slack Off, Milk Drink, Wish, Synthesis)
-        elif any(w in ident for w in ("recover", "roost", "softboiled", "slack-off", "heal-order", "milk-drink", "synthesis", "rest")):
+        elif int(getattr(m_obj, "healing", 0) or 0) > 0 or any(
+            w in ident for w in ("recover", "roost", "softboiled", "slack-off", "heal-order", "milk-drink", "synthesis")
+        ):
             if is_slower and self_in_lethal_danger:
-                # Do not heal when slower and facing guaranteed lethal damage
                 return -10.0
             health_pct = own_current_hp / max(1, own_max_hp)
             if health_pct >= 0.75:
-                # Pointless to heal when healthy
                 return -5.0
             missing_frac = (own_max_hp - own_current_hp) / max(1, own_max_hp)
             heal_val = min(0.50, missing_frac)
             score = heal_val * 1.25 * (1.0 / max(0.4, ai_config.aggression))
 
-        # Stat-boosting moves (Swords Dance, Dragon Dance, Nasty Plot, Calm Mind, Bulk Up)
-        elif any(w in ident for w in ("dance", "plot", "calm-mind", "bulk-up", "agility", "curse")):
+        elif getattr(m_obj, "stat_changes", ()) or any(
+            w in ident for w in ("dance", "plot", "calm-mind", "bulk-up", "agility", "screech", "fake-tears", "metal-sound", "charm")
+        ):
             if is_slower and self_in_lethal_danger:
-                # Do not set up when slower and facing guaranteed lethal damage
                 return -10.0
             health_pct = own_current_hp / max(1, own_max_hp)
             if health_pct < 0.40:
-                # Too low HP to safely set up
                 return -2.0
-            # Check current stages
-            atk_stage = own_stages.get("atk", 0)
-            spa_stage = own_stages.get("spa", 0)
-            if atk_stage >= 4 or spa_stage >= 4:
-                return -5.0
-            score = 0.40 * health_pct * ai_config.aggression
 
-        # Stat debuffs on opponent (Screech, Fake Tears, Metal Sound)
-        elif any(w in ident for w in ("screech", "fake-tears", "metal-sound", "charm")):
-            if opp_current_hp < (opp_max_hp * 0.35):
-                # Target about to faint; just finish it off
-                return -2.0
-            score = 0.20 * (opp_current_hp / max(1, opp_max_hp))
+            changes = tuple(getattr(m_obj, "stat_changes", ()) or ())
+            target = getattr(m_obj, "target", "user")
+            helps_self = target == "user" and any(
+                change.stages > 0
+                and change.stat in ("attack", "defense", "sp_atk", "sp_def", "speed", "accuracy", "evasion")
+                for change in changes
+            )
+            weakens_opponent = target != "user" and any(change.stages < 0 for change in changes)
+            if changes and not (helps_self or weakens_opponent):
+                return 0.10
+
+            if helps_self:
+                atk_stage = _stage_value(own_stages, "attack", "atk")
+                spa_stage = _stage_value(own_stages, "sp_atk", "spa")
+                spe_stage = _stage_value(own_stages, "speed", "spe")
+                if max(atk_stage, spa_stage, spe_stage) >= 4:
+                    return -5.0
+                score = 0.40 * health_pct * ai_config.aggression
+            else:
+                if opp_current_hp < (opp_max_hp * 0.35):
+                    return -2.0
+                score = 0.20 * (opp_current_hp / max(1, opp_max_hp))
+
         else:
             score = 0.10
     else:

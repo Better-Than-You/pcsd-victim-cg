@@ -300,7 +300,36 @@ def format_text_log(res: Any, seed: int = 0, variant: str = "default") -> str:
             lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} took {ev.get('amount')} dmg{crit_str}{eff_str}{hit_str}{note_str} (HP: {ev.get('hp_after')}/{ev.get('hp_max')})")
         elif etype == "heal":
             side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
-            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} restored {ev.get('amount')} HP! (HP: {ev.get('hp_after')}/{ev.get('hp_max')})")
+            reason = f" [{ev.get('reason')}]" if ev.get("reason") else ""
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} restored {ev.get('amount')} HP!{reason} (HP: {ev.get('hp_after')}/{ev.get('hp_max')})")
+        elif etype == "status_applied":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            turns = f" for {ev.get('turns')} turns" if ev.get("turns") else ""
+            toxic = " (badly poisoned)" if ev.get("toxic") else ""
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} was inflicted with {str(ev.get('status', '')).upper()}{toxic}{turns}!")
+        elif etype == "status_fail":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            reason = str(ev.get("reason", "")).replace("_", " ")
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} could not be {str(ev.get('status', '')).upper()} ({reason})")
+        elif etype == "status_skip":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            reason = str(ev.get("reason", "")).replace("_", " ")
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} cannot move ({reason})")
+        elif etype == "status_cure":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            reason = str(ev.get("reason", "")).replace("_", " ")
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} recovered from {str(ev.get('status', '')).upper()} ({reason})")
+        elif etype == "status_damage":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} lost {ev.get('amount')} HP to {str(ev.get('status', '')).upper()} (HP: {ev.get('hp_after')}/{ev.get('hp_max')})")
+        elif etype == "stat_change":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            delta = int(ev.get("delta", 0))
+            direction = "rose" if delta > 0 else "fell"
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()}'s {str(ev.get('stat', '')).upper()} {direction} to {ev.get('new')} ({delta:+d})")
+        elif etype == "flinch":
+            side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
+            lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} flinched!")
         elif etype == "faint":
             side_str = "Player (A)" if ev.get("side") == "a" else "Cynthia (B)"
             lines.append(f"[{side_str}] {str(ev.get('pokemon', '')).upper()} fainted!")

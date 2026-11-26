@@ -52,47 +52,41 @@ python tools/benchmark_levels.py --all
 
 ---
 
-## ⚔️ Move Support & Legality Rules (Relaxed Engine Policy)
+## ⚔️ Move Support & Legality Rules (CSV-derived Engine Policy)
 
-In accordance with the engine's battle simulation model (damage, accuracy, critical hits, PP, drain, recoil, and multi-hit):
-- **Single Source of Truth**: All unsupported moves are strictly declared in [`config/unsupported_moves.json`](config/unsupported_moves.json) (266 moves) and enforced via `engine.data.is_move_supported()`.
-- **Relaxed Ban Principle**: Moves are only banned if omitting their secondary effects would grant an unfair advantage to the user or involve unmodelled complex mechanics.
-  - **Allowed & Implemented Effects**: Damaging moves with chance-based ailments (burn, paralysis, freeze, poison), flinch rate < 100%, target stat drops < 100%, user stat raises, HP drain, HP recoil, and multi-hit moves are **SUPPORTED** (e.g. `giga-drain`, `brave-bird`, `flare-blitz`, `bullet-seed`, `shadow-ball`, `psychic`, `rock-slide`, `flamethrower`, `thunderbolt`, `ice-beam`, `ancient-power`).
-  - **Banned Moves (266 total)**:
-    - Pure status category moves (`category == "status"`).
-    - User stat penalties / self-debuffs (`close-combat`, `superpower`, `overheat`, `draco-meteor`, `leaf-storm`, `psycho-boost`, `hammer-arm`) where ignoring the penalty unfairly advantages the user.
-    - 100% flinch moves (`fake-out`) and 100% target stat drops (`mud-slap`, `icy-wind`, `rock-tomb`, `mud-shot`).
-    - Pure healing moves (`healing > 0`), crash recoil (`high-jump-kick`), and non-lethal moves (`false-swipe`).
-    - 2-turn / charge / delayed / conditional moves (`future-sight`, `doom-desire`, `solar-beam`, `fly`, `dig`, `sucker-punch`, etc.).
-    - Special unmodelled mechanics (`struggle`, `hidden-power`, `dream-eater`, `beat-up`, `triple-kick`).
+`cynthia_data/moves.csv` is the source of truth. `engine.data.is_move_supported()` derives support from each move's fields, and [`config/unsupported_moves.json`](config/unsupported_moves.json) is a generated cache of that rule (183 moves) for tools and the published list.
 
-### Supported Moves by Type (201 Total)
-Every Gen 4 type has at least 5 supported moves available:
+- **Supported categories**: `damage`, `damage-ailment`, `ailment`, `net-good-stats`, `damage-lower`, `damage-raise`, `heal`, `damage-heal`, and `ohko`.
+- **Modelled effects**: burn, confusion, freeze, paralysis, poison, Toxic, sleep, stat stages, flinch, drain, recoil, healing, multi-hit, fixed damage, and OHKO. Pure setup/status moves such as `swords-dance`, `dragon-dance`, `calm-mind`, `thunder-wave`, `will-o-wisp`, `toxic`, `spore`, `recover`, and `roost` are legal and actually resolve in battle.
+- **Still unsupported**: categories with effects the engine does not model, moves needing special handling outside the whitelist (`sonic-boom`, `dragon-rage`, `seismic-toss`, `night-shade`, the four OHKOs, and `hidden-power`), and conditional moves whose CSV fields hide their real behaviour (charge/semi-invulnerable turns, forced switches, item removal, HP/PP scaling, guaranteed flinch, etc.). Examples: `protect`, `substitute`, `baton-pass`, `curse`, `fake-out`, `hyper-beam`, `dream-eater`, `tri-attack`.
+
+### Supported Moves by Type (284 Total)
+Every Gen 4 type has at least 9 supported moves available:
 
 | Type | Supported Moves |
 |:---|:---:|
-| Normal | 43 |
-| Fighting | 17 |
-| Grass | 14 |
-| Water | 12 |
-| Bug | 11 |
-| Electric | 11 |
-| Fire | 11 |
-| Flying | 11 |
-| Poison | 10 |
-| Ice | 9 |
-| Steel | 9 |
-| Ghost | 8 |
-| Psychic | 8 |
-| Dragon | 7 |
-| Ground | 7 |
-| Rock | 7 |
-| Dark | 6 |
+| Normal | 76 |
+| Fighting | 21 |
+| Grass | 21 |
+| Psychic | 17 |
+| Bug | 15 |
+| Poison | 14 |
+| Electric | 13 |
+| Fire | 13 |
+| Flying | 13 |
+| Water | 13 |
+| Steel | 11 |
+| Dark | 10 |
+| Ground | 10 |
+| Ice | 10 |
+| Dragon | 9 |
+| Ghost | 9 |
+| Rock | 9 |
 
 ### Non-Legendary Team Building Feasibility
 - **Total Base Non-Legendary Pokémon**: 458.
-- **Base Non-Legendary Pokémon with $\ge 4$ Supported Moves**: **443 / 458 (96.7%)**.
-- The only 15 Pokémon unable to form a 4-move set are early-stage cocoon/gimmick species with restricted natural movepools (Caterpie, Metapod, Weedle, Kakuna, Magikarp, Ditto, Unown, Wynaut, Wobbuffet, Smeargle, Wurmple, Silcoon, Cascoon, Kricketot, Burmy).
+- **Base Non-Legendary Pokémon with $\ge 4$ Supported Moves**: **450 / 458 (98.3%)**.
+- The remaining 8 species have too few modelled moves to fill four slots (Caterpie, Weedle, Magikarp, Ditto, Unown, Wynaut, Wobbuffet, Smeargle).
 
 ---
 

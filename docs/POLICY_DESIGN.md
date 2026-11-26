@@ -46,7 +46,11 @@ These tables were generated from the CSVs in `simulator/cynthia_data`; the gener
 
 ## Tuning status
 
-Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, cooldowns 1/2/3, and walled threshold 0.20 all held at 85.0%; more aggressive danger threshold dropped to 83.3%. Do not change these without real loss logs.
+Threshold sweeps on the proxy showed no improvement: switch margins 15/35/55, cooldowns 1/2/3, and walled threshold 0.20 all held at 85.0%; more aggressive danger threshold dropped to 83.3%. Do not change these without real loss logs. Status/support ideas that would require a policy change are parked in `docs/STATUS_TECH.md`.
+
+## Team-3 specialization
+
+`policy3.py` is the same AST-safe damage engine as `policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `team3.json` preserves legality and flexibility, but the measured best play is still to spend the turn on damage.
 
 ## Validation checklist after any edit
 

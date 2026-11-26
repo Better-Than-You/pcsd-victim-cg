@@ -56,7 +56,7 @@ Built from PokéAPI CSVs with Gen 4 values recovered from its "past" tables. Not
 - `force-switch`: 2 moves
 - `swagger`: 2 moves
 
-**Recommended v1 supported set:** categories `damage`, `damage-ailment`, `ailment`, `net-good-stats`, `damage-lower`, `damage-raise`, `heal`, `damage-heal`, `ohko`. **Unsupported in v1:** `unique`, `field-effect`, `whole-field-effect`, `force-switch`, `swagger`, and every move with `needs_special_handling = 1` except those listed in section 6. Put the unsupported moves in `config/unsupported_moves.json`; the validator must reject teams that use them, and the final supported list gets published in the rulebook.
+**v1 supported set:** categories `damage`, `damage-ailment`, `ailment`, `net-good-stats`, `damage-lower`, `damage-raise`, `heal`, `damage-heal`, `ohko`. Pure status/setup and healing moves are supported when their `moves.csv` fields map to modelled effects. **Unsupported in v1:** `unique`, `field-effect`, `whole-field-effect`, `force-switch`, `swagger`, every move with `needs_special_handling = 1` except those listed in section 6, and moves whose real behaviour depends on conditions the CSV columns do not encode (charge turns, semi-invulnerability, item removal, HP/PP scaling, forced 100% flinch, etc.). `engine.data.is_move_supported()` derives support from `moves.csv`; `config/unsupported_moves.json` is a generated cache of that rule for tools and the published list. The validator rejects any team that uses a move the rule marks unsupported.
 
 ## 5. Core mechanics (Gen 4)
 Implement these, put every constant in `config/mechanics.json`, and **verify damage numbers against a known Gen 4 damage calculator** with tests.
@@ -88,9 +88,11 @@ Physical uses Attack/Defense, special uses Sp. Atk/Sp. Def, from the move's `cat
 - Sleep: random duration, cannot move. Freeze: 20% thaw chance each turn, fire moves thaw.
 - Confusion: 2-5 turns, 50% chance to hit self with a 40-power typeless physical hit.
 - Flinch: only if the target has not moved yet this turn.
-- One major status at a time. Fire/Electric/Poison/Steel etc. immunities where the move data says so (document each).
+- One major status at a time. Fire is immune to burn, Electric to paralysis, Poison/Steel to poison, and Ice to freeze. A second major status or an existing confusion fails.
 - Stat changes, drain (`drain` percent of damage, negative = recoil), healing (`healing` percent of max HP), multi-hit (`min_hits`..`max_hits`), crit rate (`crit_rate` stage boost).
-- Ailment moves: apply `ailment` with `ailment_chance` (0 on pure status moves with the ailment means 100%).
+- Ailment moves: apply `ailment` with `ailment_chance` (0 on pure status moves with the ailment means 100%). Sleep and confusion durations are drawn from `mechanics.json` only when the ailment lands.
+- Pure status moves with no accuracy value never miss. Sleep skips turns and decreases its counter; freeze and paralysis roll at the start of the turn; confusion rolls self-hit then decreases its counter. Burn/poison/Toxic damage resolves after both combatants act.
+- Observations expose `sleep_turns`, `confusion_turns`, and `toxic_counter` alongside the existing `status` field so policies can reason about durations.
 
 ## 6. Moves needing special handling (v1 minimum)
 - Fixed damage: Sonic Boom (20), Dragon Rage (40), Seismic Toss and Night Shade (damage = level = 50).

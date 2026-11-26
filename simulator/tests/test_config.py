@@ -10,6 +10,7 @@ from engine.config import (
     get_mechanics,
     load_mechanics_config,
 )
+from engine.data import is_move_supported, load_all
 
 
 class TestConfig(unittest.TestCase):
@@ -82,38 +83,27 @@ class TestConfig(unittest.TestCase):
             Path(tmp_path).unlink(missing_ok=True)
 
     def test_unsupported_moves_list(self):
-        """config/unsupported_moves.json should contain the 266 banned moves."""
+        """config/unsupported_moves.json should mirror the moves.csv-derived support rule."""
         self.assertTrue(self.unsupported_path.is_file())
         with open(self.unsupported_path, "r", encoding="utf-8") as f:
             data = json.load(f)
 
-        unsupported = data.get("unsupported_moves") if isinstance(data, dict) else data
-        self.assertIsInstance(unsupported, list)
-        self.assertEqual(len(unsupported), 266)
-        # Sample check of expected banned moves across all categories under relaxed rule
-        expected_banned = [
-            # Original banned / unmodelled moves
-            "counter", "mirror-coat", "bide", "flail", "reversal",
-            "return", "frustration", "low-kick", "magnitude", "present",
-            "curse", "protect", "substitute", "struggle",
-            # Status moves
-            "swords-dance", "thunder-wave", "toxic", "yawn", "hypnosis",
-            # User stat penalty moves (benefit user if ignored)
-            "close-combat", "superpower", "overheat", "draco-meteor", "leaf-storm",
-            # Healing moves (healing > 0)
-            "roost", "recover", "soft-boiled", "synthesis",
-            # 100% target stat drop moves
-            "icy-wind", "mud-slap", "rock-tomb", "mud-shot",
-            # Conditional moves (including dream-eater, triple-kick, beat-up which remain banned)
-            "fake-out", "sucker-punch", "hyper-beam", "explosion", "solar-beam",
-            "dream-eater", "triple-kick", "beat-up",
-            # Newly banned conditional / delayed / special moves
-            "high-jump-kick", "false-swipe", "future-sight", "doom-desire",
-            # Special typing
-            "hidden-power",
-        ]
-        for m in expected_banned:
-            self.assertIn(m, unsupported)
+        unsupported = set(data.get("unsupported_moves") if isinstance(data, dict) else data)
+        data_all = load_all()
+        expected_unsupported = {
+            m.identifier for m in data_all.moves.values() if not is_move_supported(m)
+        }
+        self.assertEqual(unsupported, expected_unsupported)
+
+        # Sample checks: modelled status/setup is allowed; unmodelled mechanics are not.
+        for move in ("swords-dance", "thunder-wave", "toxic", "recover", "hidden-power", "icy-wind"):
+            self.assertNotIn(move, unsupported)
+        for move in (
+            "counter", "mirror-coat", "curse", "protect", "substitute", "struggle",
+            "yawn", "leech-seed", "fake-out", "hyper-beam", "explosion", "tri-attack",
+            "future-sight", "doom-desire",
+        ):
+            self.assertIn(move, unsupported)
 
 
 if __name__ == "__main__":

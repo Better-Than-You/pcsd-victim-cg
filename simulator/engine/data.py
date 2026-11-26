@@ -19,7 +19,8 @@ from typing import Dict, List, Optional, Sequence, Set, Tuple, Union
 # Categories that the simulator models (damage, status conditions, stat stages,
 # recovery, multi-hit, draining, OHKO).
 # Complex unmodelled categories (field-effect, whole-field-effect, force-switch,
-# unique, swagger) are unsupported in v1.
+# unique, swagger) are unsupported in v1. Pure status/setup moves are supported
+# when their CSV fields map to effects the battle engine actually models.
 SUPPORTED_EFFECT_CATEGORIES: Set[str] = {
     "damage",
     "damage-ailment",
@@ -32,7 +33,20 @@ SUPPORTED_EFFECT_CATEGORIES: Set[str] = {
     "ohko",
 }
 
-# Moves with needs_special_handling == 1 that ARE supported in v1 (per spec §6)
+# Status conditions the battle engine can resolve from moves.csv fields.
+# Leech Seed, Ingrain, Perish Song, Yawn, Attraction, Torment, Foresight etc.
+# need additional turn-state that is not described by the CSV columns.
+MODELLED_AILMENTS: Set[str] = {
+    "burn",
+    "confusion",
+    "freeze",
+    "paralysis",
+    "poison",
+    "sleep",
+}
+
+# Moves with needs_special_handling == 1 that ARE supported in v1 (per spec §6).
+# Hidden Power is already Dark / 70 BP in the dataset, so it needs no special case.
 SPECIAL_HANDLING_WHITELIST: Set[str] = {
     "sonic-boom",
     "dragon-rage",
@@ -43,6 +57,69 @@ SPECIAL_HANDLING_WHITELIST: Set[str] = {
     "fissure",
     "sheer-cold",
     "hidden-power",
+}
+
+# These moves would otherwise look like ordinary damage moves in moves.csv, but
+# their real Gen 4 behaviour depends on conditions the CSV does not encode
+# (charge turns, semi-invulnerability, item removal, HP/PP scaling, etc.).
+CONDITIONAL_UNMODELLED_MOVES: Set[str] = {
+    "assurance",
+    "avalanche",
+    "beat-up",
+    "bind",
+    "blast-burn",
+    "bounce",
+    "brine",
+    "clamp",
+    "covet",
+    "dig",
+    "dive",
+    "dream-eater",
+    "eruption",
+    "facade",
+    "false-swipe",
+    "frenzy-plant",
+    "fury-cutter",
+    "giga-impact",
+    "high-jump-kick",
+    "hydro-cannon",
+    "hyper-beam",
+    "ice-ball",
+    "jump-kick",
+    "knock-off",
+    "last-resort",
+    "magma-storm",
+    "outrage",
+    "payback",
+    "petal-dance",
+    "pursuit",
+    "razor-wind",
+    "revenge",
+    "rock-wrecker",
+    "roar-of-time",
+    "rollout",
+    "sand-tomb",
+    "self-destruct",
+    "shadow-force",
+    "skull-bash",
+    "sky-attack",
+    "smelling-salts",
+    "snore",
+    "solar-beam",
+    "thief",
+    "triple-kick",
+    "uproar",
+    "vital-throw",
+    "wake-up-slap",
+    "water-spout",
+    "weather-ball",
+    "whirlpool",
+    "wrap",
+    "explosion",
+    "fly",
+    "focus-punch",
+    "sucker-punch",
+    "fake-out",
 }
 
 
@@ -225,16 +302,16 @@ class GameData:
 
 
 # ---------------------------------------------------------------------------
-# Move Support Rule (SINGLE SOURCE OF TRUTH: config/unsupported_moves.json)
+# Move support rule (derived from moves.csv)
 # ---------------------------------------------------------------------------
+# config/unsupported_moves.json is a generated cache of this rule for tools that
+# still expect a JSON list. It is NOT the source of truth: is_move_supported()
+# reads the Move fields loaded from moves.csv directly.
 _UNSUPPORTED_MOVES: Optional[Set[str]] = None
 
 
 def load_unsupported_moves(config_path: Optional[Union[str, Path]] = None) -> Set[str]:
-    """Load unsupported moves from config/unsupported_moves.json.
-    
-    config/unsupported_moves.json is the SINGLE source of truth for unsupported moves.
-    """
+    """Load the generated unsupported-move cache from disk (backward compatibility)."""
     global _UNSUPPORTED_MOVES
     if config_path is not None:
         p = Path(config_path)
@@ -251,25 +328,49 @@ def load_unsupported_moves(config_path: Optional[Union[str, Path]] = None) -> Se
 
 
 def get_unsupported_moves() -> Set[str]:
-    """Return the cached set of unsupported move identifiers."""
+    """Return the cached set of unsupported move identifiers from the generated JSON."""
     global _UNSUPPORTED_MOVES
     if _UNSUPPORTED_MOVES is None:
         _UNSUPPORTED_MOVES = load_unsupported_moves()
     return _UNSUPPORTED_MOVES
 
 
-def is_move_supported(move: Union[Move, str]) -> bool:
-    """Check whether a move is supported in the simulator.
-    
-    Reads directly from config/unsupported_moves.json, which is the SINGLE source of truth.
+def unsupported_reason(move: Union[Move, str]) -> Optional[str]:
+    """Return why a move is unsupported, or None when the engine models it.
+
+    The rule is driven entirely by moves.csv fields plus two small explicit
+    lists for effects that cannot be inferred from those columns.
     """
-    ident = move.identifier if isinstance(move, Move) else move
-    ident = ident.strip().lower()
-    if ident in get_unsupported_moves():
-        return False
-    if isinstance(move, Move) and not move.learnable_in_gen4:
-        return False
-    return True
+    if isinstance(move, str):
+        global _GLOBAL_DATA
+        if _GLOBAL_DATA is None:
+            _GLOBAL_DATA = load_all()
+        move_obj = _GLOBAL_DATA.moves.get(move.strip().lower())
+        if move_obj is None:
+            return "unknown move"
+    else:
+        move_obj = move
+
+    ident = move_obj.identifier.strip().lower()
+    if not move_obj.learnable_in_gen4:
+        return "not learnable in Gen 4"
+    if move_obj.effect_category not in SUPPORTED_EFFECT_CATEGORIES:
+        return f"unmodelled effect category '{move_obj.effect_category}'"
+    if move_obj.needs_special_handling and ident not in SPECIAL_HANDLING_WHITELIST:
+        return "requires unmodelled special handling"
+    if ident in CONDITIONAL_UNMODELLED_MOVES:
+        return "conditional effect not encoded in moves.csv"
+    if move_obj.effect_category in ("ailment", "damage-ailment"):
+        if not move_obj.ailment or move_obj.ailment not in MODELLED_AILMENTS:
+            return f"unmodelled ailment '{move_obj.ailment or ''}'"
+    if move_obj.flinch_chance >= 100:
+        return "conditional 100% flinch"
+    return None
+
+
+def is_move_supported(move: Union[Move, str]) -> bool:
+    """Check whether a move is supported using moves.csv fields as the rule."""
+    return unsupported_reason(move) is None
 
 
 # Global cached game data instance for standalone convenience functions

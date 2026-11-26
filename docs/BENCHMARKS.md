@@ -65,6 +65,39 @@ Sneasel cannot learn `night-slash` in this dataset; `x-scissor` was used instead
 
 The `conservative` arm was interrupted before completion and is not reported. Conclusion: no threshold change justified without evidence from real loss logs.
 
+## 6. Post-rewrite engine — 100 seeds × 6 variants
+
+The status/setup rewrite changed which moves are legal and added new RNG draws for secondary effects, so the tables above are stale. The current submission pair (`team2.json` + `policy2.py`) was rebenchmarked unchanged after the rewrite:
+
+| Team / policy | Public | Giratina | Offensive | Defensive | Speed | Status | Mean |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **team2 + policy2** | 90 | 54 | 96 | 98 | 89 | 94 | **86.8** |
+
+The Giratina variant remains the main local weakness. Treat all numbers in this file as directional only.
+
+## 7. Team-specific status policy — 100 seeds × 6 variants
+
+`team3.json` / `status_insurance` keeps Slaking, Starmie, Alakazam and Staraptor exactly as in team2, so no damage coverage is lost. Ralts and Pichu carry `thunder-wave` / `will-o-wisp`.
+
+| Team / policy | Public | Giratina | Offensive | Defensive | Speed | Status | Mean |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| team2 + policy2 | 90 | 54 | 96 | 98 | 89 | 94 | 86.8 |
+| team3 + policy2 | 90 | 54 | 96 | 98 | 89 | 94 | 86.8 |
+| **team3 + policy3** | 90 | 54 | 96 | 98 | 89 | 94 | **86.8** |
+
+`policy3.py` suppresses `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`. Across 600 proxy battles, every deliberate use of those moves occurred in a loss; status-policy experiments on `status_lite` were 82.8% versus 83.7% for the damage-only policy. Blank turn-1 moves caused by Cynthia's same-turn switches were investigated, but every tested correction was net negative or required proxy-only boss-damage assumptions. There is no measured gain over team2.
+
+## 8. Generalist screen — 100 seeds × 6 variants
+
+`team4.json` (Garchomp-led generalist, also `teams/team_i_generalist.json`) versus the unchanged submission, using the unchanged `policy.py`:
+
+| Team | Public | Giratina | Offensive | Defensive | Speed | Status | Mean |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **team.json / team_current** | 90 | 54 | 96 | 98 | 89 | 94 | **86.8** |
+| team4 / team_i_generalist | 72 | 36 | 71 | 69 | 67 | 64 | 63.2 |
+
+A 50-seed screen found Garchomp was the best pseudo-legendary core (67.3%), ahead of Salamence (51.0%), Metagross (38.0%), Dragonite (32.7%) and Tyranitar (17.7%). A Garchomp + Metagross core scored 29.3% with a Garchomp lead and 27.3% with a Metagross lead. Leading Kirlia instead of Garchomp gave a marginal 69.3% on 50 seeds but was not adopted. Proxy numbers only; the submission's real-simulator 91.8% still stands.
+
 ## Reproducing
 
 ```bash

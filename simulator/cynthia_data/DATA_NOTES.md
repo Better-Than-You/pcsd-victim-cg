@@ -27,7 +27,7 @@ Spot checks: Pikachu BST 300, Clefairy Normal, Gardevoir Psychic, Thunderbolt po
 - **Hidden Power** is set to Dark type, base power 70 (all IVs are 31 in Gen 4).
 - **Struggle** is in `moves.csv` (typeless, base power 50, 25% max HP recoil) and triggers automatically when all moves are out of PP.
 - **Physical/Special split**: Gen 4 category per move (`physical`, `special`, `status`).
-- Unsupported moves (unmodelled complex effects like Protect, Substitute, Baton Pass) are defined in `config/unsupported_moves.json`.
+- Move support is derived from `moves.csv` fields by `engine.data.is_move_supported()`; `config/unsupported_moves.json` is a generated cache of that rule. Complex effects such as Protect, Substitute, and Baton Pass remain unsupported.
 
 ## Licence
 PokeAPI is under the BSD-3-Clause licence: Copyright (c) 2013-2023 Paul Hallett and PokéAPI contributors. Keep this notice when redistributing. Pokémon and Pokémon character names are trademarks of Nintendo.

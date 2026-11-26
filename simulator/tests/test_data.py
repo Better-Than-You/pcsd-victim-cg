@@ -13,6 +13,7 @@ from engine.data import (
     is_move_supported,
     load_all,
     supported_moves,
+    unsupported_reason,
     type_effectiveness,
 )
 from engine.validator import validate_team
@@ -71,154 +72,90 @@ class TestDataLayer(unittest.TestCase):
         self.assertIn("machine", methods)
 
     def test_supported_moves(self):
-        """Check supported_moves returns exactly 205 moves under the relaxed support rule with drain, recoil, and multi-hit."""
+        """Support is derived from moves.csv fields, including modelled status/setup effects."""
         supp = supported_moves(self.data)
-        # Standard pure damage moves should be supported
-        self.assertIn("earthquake", supp)
-        self.assertIn("surf", supp)
-        self.assertIn("brick-break", supp)
-        self.assertIn("extreme-speed", supp)
-        self.assertIn("stone-edge", supp)
 
-        # Implemented fixed-damage and OHKO moves must be supported
-        implemented_special = [
+        # Standard pure damage moves should be supported.
+        for move in ("earthquake", "surf", "brick-break", "extreme-speed", "stone-edge"):
+            self.assertIn(move, supp)
+
+        # Implemented fixed-damage and OHKO moves must be supported.
+        for move in (
             "sonic-boom", "dragon-rage", "seismic-toss", "night-shade",
-            "guillotine", "horn-drill", "fissure", "sheer-cold"
-        ]
-        for m in implemented_special:
-            self.assertIn(m, supp, f"Implemented special move '{m}' should be supported")
+            "guillotine", "horn-drill", "fissure", "sheer-cold",
+        ):
+            self.assertIn(move, supp, f"Implemented special move '{move}' should be supported")
 
-        # Chance-based secondary effects on target are NOT banned under relaxed rule
-        self.assertIn("thunderbolt", supp)  # 10% paralysis
-        self.assertIn("ice-beam", supp)  # 10% freeze
-        self.assertIn("flamethrower", supp)  # 10% burn
-        self.assertIn("sludge-bomb", supp)  # 30% poison
-        self.assertIn("shadow-ball", supp)  # 20% sp_def -1 (< 100%)
-        self.assertIn("psychic", supp)  # 10% sp_def -1 (< 100%)
-        self.assertIn("rock-slide", supp)  # 30% flinch (< 100%)
-        self.assertIn("ancient-power", supp)  # 10% user stat boosts
-        self.assertIn("silver-wind", supp)  # 10% user stat boosts
+        # Secondary effects are modelled from CSV fields now.
+        for move in (
+            "thunderbolt", "ice-beam", "flamethrower", "sludge-bomb",
+            "shadow-ball", "psychic", "rock-slide", "ancient-power", "silver-wind",
+        ):
+            self.assertIn(move, supp)
 
-        # Drain, recoil, and multi-hit moves are now SUPPORTED
-        self.assertIn("giga-drain", supp)
-        self.assertIn("absorb", supp)
-        self.assertIn("mega-drain", supp)
-        self.assertIn("leech-life", supp)
-        self.assertIn("drain-punch", supp)
-        self.assertIn("brave-bird", supp)
-        self.assertIn("double-edge", supp)
-        self.assertIn("flare-blitz", supp)
-        self.assertIn("take-down", supp)
-        self.assertIn("wood-hammer", supp)
-        self.assertIn("head-smash", supp)
-        self.assertIn("bullet-seed", supp)
-        self.assertIn("icicle-spear", supp)
-        self.assertIn("double-kick", supp)
-        self.assertIn("bonemerang", supp)
-        self.assertIn("fury-swipes", supp)
-        self.assertIn("rock-blast", supp)
+        # Drain, recoil, and multi-hit moves are supported.
+        for move in (
+            "giga-drain", "absorb", "mega-drain", "leech-life", "drain-punch",
+            "brave-bird", "double-edge", "flare-blitz", "take-down", "wood-hammer",
+            "head-smash", "bullet-seed", "icicle-spear", "double-kick", "bonemerang",
+            "fury-swipes", "rock-blast",
+        ):
+            self.assertIn(move, supp)
 
-        # Explicitly banned moves (dream-eater, triple-kick, beat-up stay banned)
-        self.assertNotIn("dream-eater", supp)
-        self.assertNotIn("triple-kick", supp)
-        self.assertNotIn("beat-up", supp)
+        # Pure status/setup/healing moves with modelled effects are supported.
+        for move in (
+            "swords-dance", "dragon-dance", "calm-mind", "nasty-plot", "bulk-up",
+            "thunder-wave", "will-o-wisp", "toxic", "spore", "sleep-powder",
+            "confuse-ray", "recover", "roost", "soft-boiled", "icy-wind",
+            "mud-slap", "rock-tomb", "mud-shot", "close-combat", "superpower",
+            "overheat", "draco-meteor", "leaf-storm", "hidden-power",
+        ):
+            self.assertIn(move, supp, f"Modelled move '{move}' should be supported")
 
-        # Moves with unmodelled effects, user benefits when ignored, healing must be unsupported
-        self.assertNotIn("counter", supp)
-        self.assertNotIn("swords-dance", supp)  # status category
-        self.assertNotIn("close-combat", supp)  # user stat penalties (benefit if ignored)
-        self.assertNotIn("superpower", supp)  # user stat penalties
-        self.assertNotIn("overheat", supp)  # user stat penalties
-        self.assertNotIn("draco-meteor", supp)  # user stat penalties
-        self.assertNotIn("leaf-storm", supp)  # user stat penalties
-        self.assertNotIn("roost", supp)  # healing > 0
-        self.assertNotIn("fake-out", supp)  # conditional / 100% flinch
-        self.assertNotIn("icy-wind", supp)  # 100% target stat drop
-        self.assertNotIn("mud-slap", supp)  # 100% target stat drop
-        self.assertNotIn("rock-tomb", supp)  # 100% target stat drop
-        self.assertNotIn("mud-shot", supp)  # 100% target stat drop
-        self.assertNotIn("hidden-power", supp)  # special typing unmodelled
-        self.assertNotIn("struggle", supp)  # learnable_in_gen4 == 0
+        # Effects that cannot be represented by the CSV columns stay banned.
+        for move in (
+            "counter", "mirror-coat", "curse", "protect", "substitute",
+            "baton-pass", "destiny-bond", "leech-seed", "perish-song", "yawn",
+            "dream-eater", "triple-kick", "beat-up", "fake-out", "tri-attack",
+            "hyper-beam", "explosion", "struggle",
+        ):
+            self.assertNotIn(move, supp, f"Unmodelled move '{move}' should be unsupported")
 
-        # Exact supported count: 467 total - 266 unsupported = 201 supported
-        self.assertEqual(len(supp), 201, "Expected exactly 201 supported moves")
+        expected_count = len(self.data.moves) - len(get_unsupported_moves())
+        self.assertEqual(len(supp), expected_count)
 
     def test_supported_moves_effect_categories_and_special_handling_whitelist(self):
-        """Every supported move's effect_category must be in {damage, damage-ailment, damage-lower,
-        damage-raise, damage-heal, ohko} and no supported move may have needs_special_handling outside the whitelist."""
-        allowed_categories = {"damage", "damage-ailment", "damage-lower", "damage-raise", "damage-heal", "ohko"}
-        whitelisted_special = {
-            "sonic-boom", "dragon-rage", "seismic-toss", "night-shade",
-            "guillotine", "horn-drill", "fissure", "sheer-cold"
-        }
+        """Supported moves only use categories and special handling the engine models."""
+        from engine.data import SPECIAL_HANDLING_WHITELIST, SUPPORTED_EFFECT_CATEGORIES
+
         supp = supported_moves(self.data)
-        self.assertEqual(len(supp), 201)
+        self.assertEqual(len(supp), len(self.data.moves) - len(get_unsupported_moves()))
         for m_id in supp:
             m = self.data.moves[m_id]
-            self.assertIn(
-                m.effect_category,
-                allowed_categories,
-                f"Supported move '{m_id}' has unexpected effect_category '{m.effect_category}'"
-            )
+            self.assertIn(m.effect_category, SUPPORTED_EFFECT_CATEGORIES)
             if m.needs_special_handling:
-                self.assertIn(
-                    m_id,
-                    whitelisted_special,
-                    f"Supported move '{m_id}' has needs_special_handling=True but is not whitelisted"
-                )
+                self.assertIn(m_id, SPECIAL_HANDLING_WHITELIST)
 
     def test_unsupported_json_agrees_with_rule(self):
-        """Verify that config/unsupported_moves.json exactly agrees with the programmatic relaxed rule criteria."""
-        conditional_moves = {
-            "fake-out", "sucker-punch", "focus-punch", "dream-eater", "snore", "last-resort",
-            "explosion", "self-destruct", "eruption", "water-spout", "hyper-beam", "giga-impact",
-            "blast-burn", "hydro-cannon", "frenzy-plant", "roar-of-time", "rock-wrecker",
-            "solar-beam", "sky-attack", "razor-wind", "skull-bash", "fly", "dig", "dive",
-            "bounce", "shadow-force", "outrage", "thrash", "petal-dance", "uproar", "rollout",
-            "ice-ball", "fury-cutter", "facade", "pursuit", "avalanche", "revenge", "payback",
-            "assurance", "brine", "knock-off", "thief", "covet", "weather-ball", "beat-up",
-            "triple-kick", "jump-kick", "wake-up-slap", "smelling-salts", "vital-throw",
-            "magma-storm", "bind", "wrap", "clamp", "fire-spin", "sand-tomb", "whirlpool",
-            "high-jump-kick", "false-swipe"
+        """Verify that the generated JSON cache exactly agrees with the CSV-derived rule."""
+        rule_unsupported = {
+            m.identifier for m in self.data.moves.values()
+            if unsupported_reason(m) is not None
         }
-        implemented_special_moves = {
-            "sonic-boom", "dragon-rage", "seismic-toss", "night-shade",
-            "guillotine", "horn-drill", "fissure", "sheer-cold"
-        }
-        allowed_categories = {"damage", "damage-ailment", "damage-lower", "damage-raise", "damage-heal", "ohko"}
-
-        rule_unsupported = set()
-        for m in self.data.moves.values():
-            ident = m.identifier.strip().lower()
-            if m.category == "status":
-                rule_unsupported.add(ident)
-            elif m.effect_category not in allowed_categories:
-                rule_unsupported.add(ident)
-            elif m.healing > 0:
-                rule_unsupported.add(ident)
-            elif ident in conditional_moves:
-                rule_unsupported.add(ident)
-            elif ident == "hidden-power":
-                rule_unsupported.add(ident)
-            elif not m.learnable_in_gen4:
-                rule_unsupported.add(ident)
-            elif m.needs_special_handling and ident not in implemented_special_moves:
-                rule_unsupported.add(ident)
-            elif m.effect_category == "damage-raise" and any(sc.stages < 0 for sc in m.stat_changes):
-                rule_unsupported.add(ident)
-            elif m.flinch_chance >= 100:
-                rule_unsupported.add(ident)
-            elif m.effect_category == "damage-lower" and m.stat_chance >= 100:
-                rule_unsupported.add(ident)
-
         json_unsupported = get_unsupported_moves()
-
         self.assertEqual(
             json_unsupported,
             rule_unsupported,
             f"Mismatch between config/unsupported_moves.json and rule: "
             f"diff={json_unsupported ^ rule_unsupported}"
         )
+
+    def test_unsupported_reason_accepts_identifiers(self):
+        """The rule can be queried by identifier as well as by Move object."""
+        self.assertIsNone(unsupported_reason("swords-dance"))
+        self.assertIsNone(unsupported_reason("thunder-wave"))
+        self.assertIsNotNone(unsupported_reason("protect"))
+        self.assertIn("unknown", unsupported_reason("not-a-real-move"))
 
     def test_every_type_has_at_least_five_supported_moves(self):
         """Every Gen 4 type must have at least 5 supported moves."""
@@ -382,7 +319,7 @@ class TestTeamValidator(unittest.TestCase):
     def test_validator_rejects_each_banned_move(self):
         """Validator must reject each banned move from config/unsupported_moves.json."""
         banned_moves = get_unsupported_moves()
-        self.assertEqual(len(banned_moves), 266)
+        self.assertEqual(len(banned_moves), len(self.data.moves) - len(supported_moves(self.data)))
 
         for banned_move in banned_moves:
             bad_team = [dict(p) for p in self.known_good_team]

@@ -1,25 +1,24 @@
 #!/usr/bin/env bash
 # File a battle log from the actual simulator into logs/ with the expected name.
+# The seed is always read from the log's "Seed:" line; it is never passed by hand.
 #
 # Usage:
-#   ./save_log.sh <logfile> [seed] [policy_num] [team_num]
+#   ./save_log.sh <logfile> [policy_num] [team_num]
 #
-#   seed        defaults to the "Seed:" line in the log
 #   policy_num  defaults to 2  (policy2.py)
 #   team_num    defaults to 2  (team2.json)
 #
 # Examples:
 #   ./save_log.sh ~/Downloads/log.txt
-#   ./save_log.sh ~/Downloads/log.txt 792963
-#   ./save_log.sh ~/Downloads/log.txt 792963 2 2
+#   ./save_log.sh ~/Downloads/log.txt 3 3
 
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 LOG_DIR="$SCRIPT_DIR/logs"
 
-if [[ $# -lt 1 ]]; then
-    echo "Usage: $0 <logfile> [seed] [policy_num] [team_num]" >&2
+if [[ $# -lt 1 || $# -gt 3 ]]; then
+    echo "Usage: $0 <logfile> [policy_num] [team_num]" >&2
     exit 1
 fi
 
@@ -29,17 +28,18 @@ if [[ ! -f "$src" ]]; then
     exit 1
 fi
 
-seed="${2:-}"
+seed="$(grep -m1 -Eio 'seed[[:space:]]*[:=][[:space:]]*[0-9]+' "$src" | grep -Eo '[0-9]+' | tail -n1 || true)"
 if [[ -z "$seed" ]]; then
-    seed="$(grep -m1 -Eo 'Seed:[[:space:]]*[0-9]+' "$src" | grep -Eo '[0-9]+' || true)"
-fi
-if [[ -z "$seed" ]]; then
-    echo "Error: no seed given and none found in the log. Pass it as the second argument." >&2
+    echo "Error: no Seed line found in $src" >&2
     exit 1
 fi
 
-policy_num="${3:-2}"
-team_num="${4:-2}"
+policy_num="${2:-2}"
+team_num="${3:-2}"
+if [[ ! "$policy_num" =~ ^[0-9]+$ || ! "$team_num" =~ ^[0-9]+$ ]]; then
+    echo "Error: policy_num and team_num must be integers" >&2
+    exit 1
+fi
 
 mkdir -p "$LOG_DIR"
 dest="$LOG_DIR/log${seed}_${policy_num}_${team_num}.txt"

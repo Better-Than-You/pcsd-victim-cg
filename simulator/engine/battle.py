@@ -7,7 +7,12 @@ All randomness flows strictly through the single `BattleRNG` instance in this ex
    If both combatants select a move with identical priority and have equal effective speed:
    - Draw: `rng.chance(50)` -> True: side 'a' moves first; False: side 'b' moves first.
 
-2. Move Execution (for the first attacker, then for the second attacker if not fainted):
+2. Pre-Move Status Checks (immediately before each attacker's action, interleaved with move execution):
+   - Sleep skips the turn and decrements its duration. Freeze rolls thaw chance.
+   - Paralysis rolls full-paralysis chance. Confusion rolls self-hit chance and damage roll.
+   - Flinch skips the turn if an earlier attacker flinched this Pokémon.
+
+3. Move Execution (for the first attacker, then for the second attacker if not fainted):
    a. Accuracy Check (rolled ONCE for the whole move, if move.accuracy is not None):
       - If move is an OHKO move (guillotine, horn-drill, fissure, sheer-cold):
         eff_acc = ohko_accuracy (30), ignoring accuracy and evasion stages.
@@ -31,12 +36,21 @@ All randomness flows strictly through the single `BattleRNG` instance in this ex
           - Draw: `rng.random() < crit_prob` -> True: critical hit; False: normal hit.
       ii. Damage Roll:
           - Draw: `rng.randint(damage_roll_min, damage_roll_max)` -> integer roll in [85..100].
-   d. Post-Damage Drain / Recoil Resolution (applies to total HP removed across all hits):
+   d. Secondary Effects (once per move, after all hits and before drain/recoil):
+      - Ailment: `rng.chance(ailment_chance)` (0 on pure status moves means 100).
+        Sleep/confusion durations use `rng.randint()` only when the ailment lands.
+      - Stat changes: `rng.chance(stat_chance)` (0 on pure status moves means 100),
+        then stages are clamped to -6..+6 with no RNG.
+      - Flinch: `rng.chance(flinch_chance)`, only when the target has not moved yet.
+   e. Post-Damage Drain / Recoil Resolution (applies to total HP removed across all hits):
       - If move.drain > 0: Attacker heals floor(total_hp_removed * drain / 100), min 1, capped at max HP. No RNG draw.
       - If move.drain < 0: Attacker loses floor(total_hp_removed * abs(drain) / 100), min 1. No RNG draw.
         Attacker may faint; if so, faint event is logged and battle-end check is performed.
 
-3. Struggle Execution (when active Pokémon has 0 PP across all moves):
+4. End-of-Turn Status Damage:
+   - Burn / poison / toxic damage is deterministic from max HP and the toxic counter.
+
+5. Struggle Execution (when active Pokémon has 0 PP across all moves):
    - Always hits (never misses; no accuracy roll).
    - Draw: `rng.random() < crit_stage_probabilities[0]` -> critical hit check.
    - Draw: `rng.randint(damage_roll_min, damage_roll_max)` -> damage roll [85..100].
@@ -58,6 +72,9 @@ from engine.stats import (
     calc_stats,
     stage_multiplier,
 )
+
+
+MAJOR_STATUSES = {"burn", "freeze", "paralysis", "poison", "sleep"}
 
 
 class BattleMove:
@@ -132,6 +149,9 @@ class BattlePokemon:
         "max_hp",
         "status",
         "stat_stages",
+        "sleep_turns",
+        "confusion_turns",
+        "toxic_counter",
         "moves",
         "fainted",
         "known_moves",
@@ -158,14 +178,21 @@ class BattlePokemon:
             "accuracy": 0,
             "evasion": 0,
         }
+        # Transient status counters. Sleep persists across switches in Gen 4;
+        # confusion and Toxic's counter reset when the Pokémon leaves the field.
+        self.sleep_turns = 0
+        self.confusion_turns = 0
+        self.toxic_counter = 0
         self.moves = [BattleMove(m) for m in moves_data]
         self.fainted = False
         self.known_moves: Set[str] = set()
 
     def reset_stages(self) -> None:
-        """Reset stat stages upon switching in."""
+        """Reset switch-scoped state: stat stages, confusion and Toxic counter."""
         for k in self.stat_stages:
             self.stat_stages[k] = 0
+        self.confusion_turns = 0
+        self.toxic_counter = 0
 
     def clone(self) -> BattlePokemon:
         bp = BattlePokemon.__new__(BattlePokemon)
@@ -179,6 +206,9 @@ class BattlePokemon:
         bp.max_hp = self.max_hp
         bp.status = self.status
         bp.stat_stages = self.stat_stages.copy()
+        bp.sleep_turns = self.sleep_turns
+        bp.confusion_turns = self.confusion_turns
+        bp.toxic_counter = self.toxic_counter
         bp.moves = [m.clone() for m in self.moves]
         bp.fainted = self.fainted
         bp.known_moves = self.known_moves.copy()
@@ -482,6 +512,8 @@ class Battle:
                         order_reasons["a"] = "speed tie lost by RNG"
 
         # PHASE 3: Execute Moves in determined order
+        moved_this_turn = {"a": False, "b": False}
+        flinched = {"a": False, "b": False}
         for attacker_side in turn_order:
             if self.is_over:
                 break
@@ -493,6 +525,10 @@ class Battle:
             if attacker.fainted or defender.fainted:
                 continue
 
+            if not self._resolve_pre_move_status(attacker_side, flinched):
+                continue
+            moved_this_turn[attacker_side] = True
+
             reason = order_reasons.get(attacker_side, "faster")
             act = actions[attacker_side]
             if act.get("action") == "struggle":
@@ -500,10 +536,17 @@ class Battle:
             elif act.get("action") == "move":
                 move_idx = int(act["index"])
                 move = attacker.moves[move_idx]
-                self._execute_move(attacker_side, defender_side, move, order_reason=reason)
+                self._execute_move(
+                    attacker_side,
+                    defender_side,
+                    move,
+                    order_reason=reason,
+                    moved_this_turn=moved_this_turn,
+                    flinched=flinched,
+                )
 
-        # PHASE 4: End-of-turn check & turn increment
-        self._check_battle_end()
+        # PHASE 4: End-of-turn status damage, battle check & turn increment
+        self._apply_end_of_turn_status()
 
         if not self.is_over:
             # Check for forced switches on active faints
@@ -544,9 +587,330 @@ class Battle:
             eff = math.floor(eff * self.config.paralysis_speed_multiplier)
         return max(1, eff)
 
-    def _execute_move(self, attacker_side: str, defender_side: str, move: BattleMove, order_reason: str = "faster") -> None:
+    def _status_log(self, event_type: str, side: str, mon: BattlePokemon, **details: Any) -> None:
+        event = {
+            "turn": self.turn,
+            "type": event_type,
+            "side": side,
+            "pokemon": mon.species,
+        }
+        event.update(details)
+        if self.debug:
+            event["pokemon_name"] = mon.name
+        self.log.append(event)
+
+    def _resolve_pre_move_status(self, side: str, flinched: Dict[str, bool]) -> bool:
+        """Apply sleep/freeze/paralysis/confusion/flinch checks before an action.
+
+        Returns True when the Pokémon may use its selected action.
+        """
+        mon = self.active_mon(side)
+        if mon.fainted:
+            return False
+
+        status = mon.status
+        if status == "sleep":
+            if mon.sleep_turns <= 0:
+                mon.status = None
+                self._status_log("status_cure", side, mon, status="sleep", reason="woke_up")
+            else:
+                mon.sleep_turns -= 1
+                self._status_log("status_skip", side, mon, status="sleep", reason="asleep", turns_left=mon.sleep_turns)
+                if mon.sleep_turns == 0:
+                    mon.status = None
+                    self._status_log("status_cure", side, mon, status="sleep", reason="woke_up")
+                return False
+
+        if status == "freeze":
+            if self.rng.chance(self.config.freeze_thaw_chance):
+                mon.status = None
+                self._status_log("status_cure", side, mon, status="freeze", reason="thawed")
+            else:
+                self._status_log("status_skip", side, mon, status="freeze", reason="frozen")
+                return False
+
+        if status == "paralysis" and self.rng.chance(self.config.paralysis_fully_paralyzed_chance):
+            self._status_log("status_skip", side, mon, status="paralysis", reason="fully_paralyzed")
+            return False
+
+        if mon.confusion_turns > 0:
+            mon.confusion_turns -= 1
+            if self.rng.chance(self.config.confusion_self_hit_chance):
+                self._confusion_self_hit(side, mon)
+                if mon.confusion_turns == 0:
+                    self._status_log("status_cure", side, mon, status="confusion", reason="recovered")
+                return False
+            self._status_log("status_skip", side, mon, status="confusion", reason="confused", turns_left=mon.confusion_turns)
+            if mon.confusion_turns == 0:
+                self._status_log("status_cure", side, mon, status="confusion", reason="recovered")
+
+        if flinched.get(side):
+            flinched[side] = False
+            self._status_log("status_skip", side, mon, status="flinch", reason="flinched")
+            return False
+
+        return True
+
+    def _confusion_self_hit(self, side: str, mon: BattlePokemon) -> None:
+        """Resolve the 40 BP typeless physical hit from confusion."""
+        roll = self.rng.randint(self.config.damage_roll_min, self.config.damage_roll_max)
+        power = self.config.confusion_self_hit_power
+
+        atk_stage = mon.stat_stages.get(STAT_TO_STAGE["atk"], 0)
+        def_stage = mon.stat_stages.get(STAT_TO_STAGE["def"], 0)
+        a = max(1, math.floor(mon.stats["atk"] * stage_multiplier(atk_stage)))
+        d = max(1, math.floor(mon.stats["def"] * stage_multiplier(def_stage)))
+
+        level_term = math.floor(2 * self.config.level / 5 + 2)
+        step1 = math.floor(math.floor(level_term * power * a / d) / 50)
+        if mon.status == "burn":
+            step1 = math.floor(step1 * self.config.burn_physical_attack_multiplier)
+        damage = max(1, math.floor((step1 + 2) * roll / 100))
+
+        hp_before = mon.current_hp
+        mon.current_hp = max(0, mon.current_hp - damage)
+        event = {
+            "turn": self.turn,
+            "type": "damage",
+            "side": side,
+            "pokemon": mon.species,
+            "amount": damage,
+            "hp_after": mon.current_hp,
+            "hp_max": mon.max_hp,
+            "crit": False,
+            "effectiveness": 1.0,
+            "note": "Confusion self-hit",
+        }
+        if self.debug:
+            event.update({"hp_before": hp_before, "damage_roll": roll, "power": power})
+        self.log.append(event)
+
+        if mon.current_hp <= 0:
+            mon.fainted = True
+            if self.first_faint.get(side) is None:
+                self.first_faint[side] = mon.species
+            self.log.append({
+                "turn": self.turn,
+                "type": "faint",
+                "side": side,
+                "pokemon": mon.species,
+                "pokemon_id": mon.pokemon_id,
+            })
+            self._check_battle_end()
+
+    def _status_immunity(self, mon: BattlePokemon, ailment: str, move: BattleMove) -> Optional[str]:
+        if ailment in MAJOR_STATUSES and mon.status is not None:
+            return "already_has_status"
+        if ailment == "confusion" and mon.confusion_turns > 0:
+            return "already_confused"
+        if ailment == "burn" and "fire" in mon.types:
+            return "immune_fire"
+        if ailment == "paralysis" and "electric" in mon.types:
+            return "immune_electric"
+        if ailment in ("poison", "bad-poison") and ("poison" in mon.types or "steel" in mon.types):
+            return "immune_poison"
+        if ailment == "freeze" and "ice" in mon.types:
+            return "immune_ice"
+        return None
+
+    def _apply_ailment(self, side: str, mon: BattlePokemon, move: BattleMove, ailment: str, chance: int) -> bool:
+        """Attempt to inflict an ailment. Chance 0 means guaranteed (pure status moves)."""
+        immunity = self._status_immunity(mon, ailment, move)
+        if immunity is not None:
+            self._status_log("status_fail", side, mon, status=ailment, reason=immunity)
+            return False
+        if not self.rng.chance(chance if chance > 0 else 100):
+            self._status_log("status_fail", side, mon, status=ailment, reason="chance")
+            return False
+
+        details: Dict[str, Any] = {"status": ailment}
+        if ailment == "sleep":
+            duration = self.rng.randint(self.config.sleep_min_turns, self.config.sleep_max_turns)
+            mon.status = "sleep"
+            mon.sleep_turns = duration
+            details["turns"] = duration
+        elif ailment == "confusion":
+            duration = self.rng.randint(self.config.confusion_min_turns, self.config.confusion_max_turns)
+            mon.confusion_turns = duration
+            details["turns"] = duration
+        elif ailment == "poison":
+            mon.status = "poison"
+            mon.toxic_counter = 1 if move.identifier == "toxic" else 0
+            details["toxic"] = move.identifier == "toxic"
+        else:
+            mon.status = ailment
+        self._status_log("status_applied", side, mon, **details)
+        return True
+
+    def _apply_stat_changes(self, side: str, mon: BattlePokemon, changes: Any, chance: int) -> None:
+        """Apply semicolon-parsed stat changes, clamped to -6..+6."""
+        if not changes:
+            return
+        if not self.rng.chance(chance if chance > 0 else 100):
+            return
+        for change in changes:
+            stat = change.stat.strip().lower()
+            if stat not in mon.stat_stages:
+                continue
+            old = mon.stat_stages[stat]
+            new = max(-6, min(6, old + change.stages))
+            mon.stat_stages[stat] = new
+            self._status_log(
+                "stat_change",
+                side,
+                mon,
+                stat=stat,
+                old=old,
+                new=new,
+                delta=new - old,
+            )
+
+    def _heal_mon(self, side: str, mon: BattlePokemon, amount: int, reason: str) -> None:
+        amount = max(1, int(amount))
+        hp_before = mon.current_hp
+        mon.current_hp = min(mon.max_hp, mon.current_hp + amount)
+        event = {
+            "turn": self.turn,
+            "type": "heal",
+            "side": side,
+            "pokemon": mon.species,
+            "amount": amount,
+            "hp_after": mon.current_hp,
+            "hp_max": mon.max_hp,
+            "reason": reason,
+        }
+        if self.debug:
+            event["hp_before"] = hp_before
+        self.log.append(event)
+
+    def _execute_status_move(self, attacker_side: str, defender_side: str, move: BattleMove) -> None:
+        """Resolve a pure status/setup/healing move from moves.csv fields."""
         attacker = self.active_mon(attacker_side)
         defender = self.active_mon(defender_side)
+
+        if move.data.healing > 0:
+            self._heal_mon(
+                attacker_side,
+                attacker,
+                math.floor(attacker.max_hp * move.data.healing / 100),
+                move.identifier,
+            )
+
+        ailment = move.data.ailment
+        if ailment:
+            target_side = attacker_side if move.data.target == "user" else defender_side
+            target = self.active_mon(target_side)
+            self._apply_ailment(target_side, target, move, ailment, move.data.ailment_chance)
+
+        if move.data.stat_changes:
+            target_side = attacker_side if move.data.target == "user" else defender_side
+            target = self.active_mon(target_side)
+            self._apply_stat_changes(target_side, target, move.data.stat_changes, move.data.stat_chance)
+
+    def _apply_secondary_effects(
+        self,
+        attacker_side: str,
+        defender_side: str,
+        move: BattleMove,
+        effectiveness: float,
+        moved_this_turn: Dict[str, bool],
+        flinched: Dict[str, bool],
+    ) -> None:
+        """Apply ailment / stat / flinch effects from a damaging move."""
+        if effectiveness <= 0.0:
+            return
+        attacker = self.active_mon(attacker_side)
+        defender = self.active_mon(defender_side)
+
+        if move.data.ailment and move.data.ailment_chance > 0 and not defender.fainted:
+            self._apply_ailment(defender_side, defender, move, move.data.ailment, move.data.ailment_chance)
+
+        if move.data.stat_changes:
+            if move.data.effect_category == "damage-raise":
+                target_side, target = attacker_side, attacker
+            elif move.data.effect_category == "damage-lower":
+                target_side, target = defender_side, defender
+            else:
+                target_side = attacker_side if move.data.target == "user" else defender_side
+                target = self.active_mon(target_side)
+            if not target.fainted:
+                self._apply_stat_changes(target_side, target, move.data.stat_changes, move.data.stat_chance)
+
+        if (
+            move.data.flinch_chance > 0
+            and not moved_this_turn.get(defender_side, False)
+            and not defender.fainted
+            and self.rng.chance(move.data.flinch_chance)
+        ):
+            flinched[defender_side] = True
+            self._status_log("flinch", defender_side, defender, move=move.identifier)
+
+    def _apply_end_of_turn_status(self) -> None:
+        """Apply burn / poison / Toxic damage after both actions resolve."""
+        if self.is_over:
+            return
+        for side in ("a", "b"):
+            mon = self.active_mon(side)
+            if mon.fainted or mon.current_hp <= 0:
+                continue
+
+            status = mon.status
+            if status == "burn":
+                amount = max(1, math.floor(mon.max_hp * self.config.burn_damage_fraction))
+            elif status == "poison":
+                if mon.toxic_counter > 0:
+                    amount = max(
+                        1,
+                        math.floor(mon.max_hp * self.config.toxic_damage_base_fraction * mon.toxic_counter),
+                    )
+                    mon.toxic_counter += 1
+                else:
+                    amount = max(1, math.floor(mon.max_hp * self.config.poison_damage_fraction))
+            else:
+                continue
+
+            hp_before = mon.current_hp
+            mon.current_hp = max(0, mon.current_hp - amount)
+            event = {
+                "turn": self.turn,
+                "type": "status_damage",
+                "side": side,
+                "pokemon": mon.species,
+                "status": status,
+                "amount": amount,
+                "hp_after": mon.current_hp,
+                "hp_max": mon.max_hp,
+            }
+            if self.debug:
+                event["hp_before"] = hp_before
+            self.log.append(event)
+
+            if mon.current_hp <= 0:
+                mon.fainted = True
+                if self.first_faint.get(side) is None:
+                    self.first_faint[side] = mon.species
+                self.log.append({
+                    "turn": self.turn,
+                    "type": "faint",
+                    "side": side,
+                    "pokemon": mon.species,
+                    "pokemon_id": mon.pokemon_id,
+                })
+        self._check_battle_end()
+
+    def _execute_move(
+        self,
+        attacker_side: str,
+        defender_side: str,
+        move: BattleMove,
+        order_reason: str = "faster",
+        moved_this_turn: Optional[Dict[str, bool]] = None,
+        flinched: Optional[Dict[str, bool]] = None,
+    ) -> None:
+        attacker = self.active_mon(attacker_side)
+        defender = self.active_mon(defender_side)
+        moved_this_turn = moved_this_turn if moved_this_turn is not None else {"a": False, "b": False}
+        flinched = flinched if flinched is not None else {"a": False, "b": False}
 
         # Deduct 1 PP
         move.pp = max(0, move.pp - 1)
@@ -634,6 +998,10 @@ class Battle:
                     })
                 self.log.append(miss_event)
                 return
+
+        if move.category == "status":
+            self._execute_status_move(attacker_side, defender_side, move)
+            return
 
         eff = self.data.type_chart.type_effectiveness(move.type, defender.types)
 
@@ -780,6 +1148,20 @@ class Battle:
                     "pokemon_id": defender.pokemon_id,
                 })
                 break
+
+        # Fire-type moves thaw a frozen defender before secondary effects.
+        if move.type == "fire" and defender.status == "freeze" and eff > 0.0:
+            defender.status = None
+            self._status_log("status_cure", defender_side, defender, status="freeze", reason="thawed_by_fire")
+
+        self._apply_secondary_effects(
+            attacker_side,
+            defender_side,
+            move,
+            eff,
+            moved_this_turn,
+            flinched,
+        )
 
         # Post-Damage Drain / Recoil Resolution (applies to total damage across all hits)
         if total_hp_removed > 0:
@@ -1074,6 +1456,9 @@ class Battle:
             "hp_percent": round((own_active.current_hp / own_active.max_hp) * 100.0, 1),
             "status": own_active.status,
             "stat_stages": own_active.stat_stages.copy(),
+            "sleep_turns": own_active.sleep_turns,
+            "confusion_turns": own_active.confusion_turns,
+            "toxic_counter": own_active.toxic_counter,
             "moves": [
                 {
                     "identifier": m.identifier,
@@ -1103,6 +1488,9 @@ class Battle:
                     "status": mon.status,
                     "fainted": mon.fainted,
                     "stat_stages": mon.stat_stages.copy(),
+                    "sleep_turns": mon.sleep_turns,
+                    "confusion_turns": mon.confusion_turns,
+                    "toxic_counter": mon.toxic_counter,
                     "moves": [
                         {
                             "identifier": m.identifier,
@@ -1124,6 +1512,8 @@ class Battle:
             "hp_percent": round((opp_active.current_hp / opp_active.max_hp) * 100.0, 1),
             "status": opp_active.status,
             "stat_stages": opp_active.stat_stages.copy(),
+            "sleep_turns": opp_active.sleep_turns,
+            "confusion_turns": opp_active.confusion_turns,
             "known_moves": sorted(list(opp_active.known_moves)),
         }
 

@@ -2,20 +2,19 @@
 
 ## Two evaluation environments
 
-1. **Real simulator** (not on this machine). Submissions are `team2.json` and `policy2.py`. Logs come back as text files and go into `logs/`.
+1. **Real simulator** (not on this machine). Active files are `team.json` and `policy.py`; copy them into the numbered submission slots when filing results. Logs come back as text files and go into `logs/`.
 2. **Local proxy simulator** (`simulator/`), moved here from `/tmp/opencode/gauntlet-official`. Useful for relative comparisons only; its stats do not match the real engine (see `PROJECT_OVERVIEW.md`).
 
 ## Filing real logs
 
-`save_log.sh` copies a log and names it `log<seed>_<policy#>_<team#>.txt`:
+`save_log.sh` copies a log and names it `log<seed>_<policy#>_<team#>.txt`. The seed is always parsed from the log's `Seed:` line; it cannot be passed by hand. Only the submission numbers are optional arguments:
 
 ```bash
-./save_log.sh ~/Downloads/log.txt              # seed parsed from "Seed:" line
-./save_log.sh ~/Downloads/log.txt 622413       # explicit seed
-./save_log.sh ~/Downloads/log.txt 622413 2 2   # explicit numbers
+./save_log.sh ~/Downloads/log.txt        # policy 2 / team 2
+./save_log.sh ~/Downloads/log.txt 3 3    # new numbered submission
 ```
 
-Defaults are policy 2 / team 2. If a new numbered submission is created, pass its numbers explicitly.
+If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 2 / team 2.
 
 To classify a batch quickly:
 

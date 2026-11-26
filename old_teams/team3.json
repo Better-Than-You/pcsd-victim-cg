@@ -1,0 +1,59 @@
+{
+  "team_name": "status_insurance",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": [
+        "strength",
+        "earthquake",
+        "ice-punch",
+        "fire-punch"
+      ]
+    },
+    {
+      "species": "starmie",
+      "moves": [
+        "surf",
+        "ice-beam",
+        "thunderbolt",
+        "psychic"
+      ]
+    },
+    {
+      "species": "alakazam",
+      "moves": [
+        "psychic",
+        "shadow-ball",
+        "energy-ball",
+        "focus-blast"
+      ]
+    },
+    {
+      "species": "staraptor",
+      "moves": [
+        "brave-bird",
+        "take-down",
+        "aerial-ace",
+        "quick-attack"
+      ]
+    },
+    {
+      "species": "ralts",
+      "moves": [
+        "thunder-wave",
+        "will-o-wisp",
+        "psychic",
+        "shadow-ball"
+      ]
+    },
+    {
+      "species": "pichu",
+      "moves": [
+        "thunder-wave",
+        "thunderbolt",
+        "thunder",
+        "iron-tail"
+      ]
+    }
+  ]
+}

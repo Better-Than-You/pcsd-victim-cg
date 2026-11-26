@@ -93,3 +93,28 @@ Artifacts were numbered `team2.json` / `policy2.py`, and `save_log.sh` was added
 ## 9. Log analysis follow-up
 
 Six logs were supplied as "3 wins, 3 losses", but all six are wins; `temp` is a duplicate of one of them. Analysis of the six wins and the single older loss is in `docs/LOG_ANALYSIS.md`. The immediate blocker is obtaining genuine losing logs before attempting to close the remaining 8.2%.
+
+## 10. CSV-driven status/setup engine rewrite
+
+The old local engine treated every pure status move as unsupported. That contradicted the rulebook, which lists status conditions, stat changes, flinching, and healing as supported. The support rule was rewritten to derive from `moves.csv` fields (`effect_category`, `ailment`, `ailment_chance`, `stat_changes`, `stat_chance`, `healing`, `flinch_chance`, etc.) rather than the stale JSON ban list.
+
+- `engine.data.is_move_supported()` now checks the CSV-derived rule; `config/unsupported_moves.json` is regenerated as a cache: 284 supported / 183 unsupported.
+- Setup/status/healing moves (`swords-dance`, `dragon-dance`, `calm-mind`, `nasty-plot`, `bulk-up`, `thunder-wave`, `will-o-wisp`, `toxic`, `spore`, `recover`, `roost`, stat-drop moves) are legal and now resolve in battle.
+- Complex effects that need state not present in the CSV (`substitute`, `protect`, `baton-pass`, `destiny-bond`, `curse`, `fake-out`, `leech-seed`, `perish-song`, `yawn`, conditional charge/semi-invulnerability moves, etc.) stay unsupported.
+- Battle now models sleep/freeze/paralysis/confusion/flinch pre-move checks, secondary ailments/stat drops/flinch on damaging moves, end-of-turn burn/poison/Toxic damage, and CSV-driven healing. New log events and observation counters were added.
+- `engine.ai_core` status scoring was corrected to use CSV fields and the right Electric immunity check.
+- All 106 runnable unittest tests pass; four pytest-dependent modules could not be run because `pytest` is not installed in this environment.
+
+Because RNG draw order and support changed, all older proxy numbers are stale. `team2.json` + `policy2.py` rebenchmarked unchanged at **86.8% mean** over 100 seeds × six public variants (90 / 54 / 96 / 98 / 89 / 94). See `docs/BENCHMARKS.md` §6.
+
+## 11. Team-specific status policy experiment
+
+A status-aware policy was written specifically for `status_lite`: it treated status/setup/healing as intentional turns, added safe Recover/Calm Mind windows, added Ground immunity for Thunder Wave, and penalised voluntary Ralts/Pichu switches. It did not improve the mean (83.7% versus 82.8% for the earlier status policy and 83.7% for `policy2`).
+
+Loss diagnosis showed why: every deliberate Recover/Calm Mind/Thunder Wave/Will-O-Wisp use occurred in a loss, while `status_lite` also dropped Starmie Psychic (183 observed uses), Alakazam Focus Blast (178) and Ralts Magical Leaf (13). A tighter team, `team3.json` / `status_insurance`, keeps all four core damage sets intact and puts status only on the 1-point insurance slots. It scores the same 86.8% as team2. `policy3.py` is team-specific but deliberately suppresses those support turns; no tested status rule beat the damage-only baseline. See `docs/BENCHMARKS.md` §7.
+
+## 12. Archive and generalist build
+
+`team2.json`/`team3.json` moved to `old_teams/`, `policy2.py`/`policy3.py` to `old_policies/`; `team.json` + `policy.py` remain the active submission.
+
+A user request for "general Pokémon like Garchomp or Metagross" led to a screen of pseudo-legendary cores with the existing damage policy. Garchomp + Starmie + Alakazam + Staraptor + Kirlia + Pichu (`team4.json`) was the best generalist at 63.2% mean over 100 seeds × six variants, versus 86.8% for the submission. Garchomp + Metagross cores collapsed to ~29% because two 11-point mons force three frail slots. Loss logs show why: Garchomp is 4× weak to Ice Beam and Cynthia's Gastrodon/Milotic both carry it, so the lead is often one-shot before trading. Slaking's 225 HP / 180 Atk has no legal general-team replacement under the 40-point cap. See `docs/BENCHMARKS.md` §8.
