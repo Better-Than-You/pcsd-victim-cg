@@ -149,4 +149,25 @@ Seven more teams (`team15`–`team21`) tested Slaking Thunder Punch and cheap El
 
 The user asked whether Alakazam should be replaced by Garchomp or Metagross and the rest rebuilt around one dragon answer. Seventeen legal teams (`team22`–`team38`) were screened; the strongest were confirmed with randomized 500-seed API runs. The best direct replacement, `team37` (Slaking/Garchomp/Weavile/Kirlia/Pichu/Ralts), scored 74.22% on the 50-seed screen and 78.76% API mean, roughly 14 points below `team5 + policy4` on both measures. `team23` was nearly identical, and the diagnostic `team33`, which keeps Alakazam but drops both Ice hitters, was also ~14 points worse.
 
-The reason is the 40-point cap. Slaking (13) + Garchomp/Metagross (11) + Alakazam (8) + the cheapest real Ice hitter (7) + two 1-point slots costs 41; Slaking + Garchomp/Metagross + Weavile + Sneasel + two 1-point slots costs 42. A team can keep Alakazam or the Ice core, but not both. Alakazam's Energy Ball is an effective OHKO on Gastrodon and its Psychic pressures Lucario; Kirlia's Magical Leaf and Pichu/Pikachu's Thunderbolt are much weaker substitutes. `policy5` did not rescue the best arms. No team was promoted and `team.json` / `policy.py` remain unchanged (`team6` + `policy4`). See `docs/BENCHMARKS.md` §16.
+The reason is the 40-point cap. Slaking (13) + Garchomp/Metagross (11) + Alakazam (8) + the cheapest real Ice hitter (7) + two 1-point slots costs 41; Slaking + Garchomp/Metagross + Weavile + Sneasel + two 1-point slots costs 42. A team can keep Alakazam or the Ice core, but not both. Alakazam's Energy Ball is an effective OHKO on Gastrodon and its Psychic pressures Lucario; Kirlia's Magical Leaf and Pichu/Pikachu's Thunderbolt are much weaker substitutes. `policy5` did not rescue the best arms. No team was promoted during that experiment and `team.json` / `policy.py` remained `team6` + `policy4` at the time. See `docs/BENCHMARKS.md` §16.
+
+## 18. Finalized `team5 + policy4` and swap predictions
+
+After the corrected real-simulator comparison, the user finalized `team5 +
+policy4`: Slaking / Weavile / Alakazam / Sneasel / Ralts / Swinub, 40 points.
+`versions/teams/team5.json` was copied back to `team.json` and mirrored as
+`team5.json`; `versions/teams/team_current.json` was also refreshed. `team6`
+remains archived at `versions/teams/team6.json` and `team6.json`, with its
+local regression and 64.2% corrected real-simulator result preserved in the
+record. `save_log.sh` now defaults new logs to policy 4 / team 5.
+
+The user also supplied a swap-prediction CSV, moved unchanged to
+`data/swap_predictions.csv`. It is explicitly prediction-only. I added
+`tools/swap_predictions.py`, 18 `pred_*` benchmark aliases, a `predictions`
+group in `tools/official_bench.py`, and a 100-seed screen on two disjoint seed
+halves. The `public_canonical` control scored 91% overall. Predicted high rows
+included Togekiss-for-Milotic (99%), Umbreon-for-Spiritomb (99%), and
+Tentacruel-for-Milotic (98%); low rows included Espeon-for-Roserade (53%) and
+Infernape-for-Lucario (52%). Nothing here is confirmed hidden intel and no
+submission change followed. See `docs/SWAP_PREDICTIONS.md` and
+`docs/BENCHMARKS.md` §17.

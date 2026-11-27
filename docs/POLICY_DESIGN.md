@@ -56,6 +56,28 @@ Proactive switching out of predicted super-effective hits was revisited on the o
 
 `versions/policies/policy3.py` is the same AST-safe damage engine as `versions/policies/policy2.py`, with one team-specific addition: `TEAM3_SUPPORT_MOVES` contains `thunder-wave`, `will-o-wisp`, `recover`, and `calm-mind`, and `_move_value` scores them at zero. That is intentional. Across 600 proxy battles with a status-aware variant, every deliberate use of those moves occurred in a loss. Keeping the support moves on `versions/teams/team3.json` preserves proxy legality only — the official engine rejects that team — and the measured best play is still to spend the turn on damage.
 
+## policy7 candidate — not promoted
+
+`policy7.py` is `policy4` plus two very narrow switches aimed only at the weak
+prediction rows. It is archived as a candidate; `policy.py` remains `policy4`.
+
+- If the opponent is Espeon and Slaking is active, switch to Weavile (or the
+  next available Dark/Ice option). Espeon's Psychic does 90–106 damage, or
+  180–212 on the engine's 2× crit, so it can end the Slaking chain after chip;
+  Weavile is immune to Psychic and Night Slash does 138–164 to Espeon.
+- If the opponent is Garchomp and Alakazam is active below 60% HP with at least
+  three Cynthia Pokémon still unaccounted for, switch to Weavile. Garchomp's
+  Earthquake does 130–154 to Alakazam, an OHKO, while Weavile's Ice Punch does
+  208–252 to Garchomp. Keeping Alakazam alive matters because Psychic does
+  174–206 to Infernape, an OHKO.
+
+The `opponent_remaining_count >= 3` guard is what prevents collateral damage in
+variant rows where Garchomp appears late; switching on HP alone hurt rows such
+as Lapras-for-Milotic and Togekiss-for-Milotic. Over 200 seeds, the candidate
+moves prediction-only Espeon from 47.5% to 77.0%, Infernape from 49.0% to 63.5%,
+and the all-swap `pred_alt_core` from 54.0% to 69.5%; `public_canonical` stays
+at 90.0%. A 100-seed full sweep showed no regression outside those three rows.
+
 ## Validation checklist after any edit
 
 ```bash

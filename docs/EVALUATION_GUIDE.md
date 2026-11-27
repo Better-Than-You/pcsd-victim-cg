@@ -10,11 +10,11 @@
 `save_log.sh` copies a log and names it `log<seed>_<policy#>_<team#>.txt`. The seed is always parsed from the log's `Seed:` line; it cannot be passed by hand. Only the submission numbers are optional arguments:
 
 ```bash
-./save_log.sh ~/Downloads/log.txt        # policy 4 / team 6
+./save_log.sh ~/Downloads/log.txt        # policy 4 / team 5
 ./save_log.sh ~/Downloads/log.txt 3 3    # explicit older numbered submission
 ```
 
-If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 4 / team 6, matching the active submission.
+If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 4 / team 5, matching the active submission.
 
 To classify a batch quickly:
 
@@ -35,10 +35,15 @@ defined intel-driven what-if variants.
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 python tools/official_bench.py --team versions/teams/team5.json --variants public_canonical,salamence --seeds 0-99 --out logs/team5_check.json
+python tools/official_bench.py --list-variants
+python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99 --out logs/official_eval_predictions_100.json
 ```
 
-Omit `troll` from `--variants` when scoring for private-style selection: the
-Giratina team is not in private scoring per the updated intel.
+The `predictions` group expands the speculative `pred_*` aliases generated from
+`data/swap_predictions.csv`. It is not confirmed hidden intel; see
+`docs/SWAP_PREDICTIONS.md`. Omit `troll` from `--variants` when scoring for
+private-style selection: the Giratina team is not in private scoring per the
+updated intel.
 
 `docs/BENCHMARKS.md` §§1–8 records removed-proxy results for provenance only;
 §§9–11 and `logs/official_eval_*.json` hold the authoritative official results.
@@ -48,6 +53,8 @@ Screen with 50 seeds, then re-run finalists at 200+ and on holdout seeds.
 
 - Public variants in the official engine: `public`, `policy`, `offensive`, `defensive`, `speed`, `status`.
 - `public_canonical` is generated in `/tmp` by `tools/official_bench.py` from the published canonical core; it is used for side-by-side scoring, not as hidden intel.
+- `pred_*` variants are locally generated from the speculative
+  `data/swap_predictions.csv`; they are robustness checks, not hidden intel.
 - `CynthiaXCustodia/variants_private/` exists but **must not be used for tuning**. It is git-ignored in this repo.
 
 ### UI `variant: "public"` is not the benchmark

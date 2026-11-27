@@ -1,27 +1,31 @@
 # Consolidated findings — 2026-11-27
 
-This is the single index of what the project has learned. It does not change the
-submission: `team.json` is still `team6` and `policy.py` is still `policy4`.
-Detailed tables stay in `BENCHMARKS.md`, `TEAM_LIBRARY.md`, `PROGRESSION.md`,
-`LOG_ANALYSIS.md`, `POLICY_DESIGN.md`, and `EVALUATION_GUIDE.md`.
+This is the single index of what the project has learned. The finalized
+submission is now `team.json` = `team5` and `policy.py` = `policy4`. Detailed
+tables stay in `BENCHMARKS.md`, `TEAM_LIBRARY.md`, `PROGRESSION.md`,
+`LOG_ANALYSIS.md`, `POLICY_DESIGN.md`, `EVALUATION_GUIDE.md`, and the speculative
+`SWAP_PREDICTIONS.md`.
 
 ## 1. Bottom line
 
-- The active pair is **`team6 + policy4`**: Slaking / Weavile / Alakazam /
-  Haunter / Ralts / Swinub, 39 points. It was promoted after a real loss log
-  showed Lucario's Extreme Speed sweeping frail teammates.
+- The active pair is **`team5 + policy4`**: Slaking / Weavile / Alakazam /
+  Sneasel / Ralts / Swinub, 40 points. The user finalized this pair after the
+  real-simulator comparison and prediction screen; `team6` remains archived as
+  the Haunter anti-Lucario experiment.
 - On the real simulator **with Cynthia's battle policy enabled** over 500
   combined public ± Giratina-Altered iterations: `team2 + policy2` **64.4%**,
-  `team5 + policy4` **69.2%**, promoted `team6 + policy4` **64.2%**.
+  `team5 + policy4` **69.2%**, `team6 + policy4` **64.2%**.
 - The older **91.8%** figure for `team2` came from a run where Cynthia's battle
   policy was not set. It is retired as a performance claim.
 - Locally, on the official engine and randomized API with boss mode off,
   `team5 + policy4` is the strongest generalized pair: **92.88%** mean across
   five public-derived rosters, worst row **82.8%**. `team6 + policy4` is
-  **86.28%** mean there. `team5` is kept archived at
-  `versions/teams/team5.json`; it was not re-promoted without user approval.
+  **86.28%** mean there.
 - No policy after `policy4` improved results. `policy5` and `policy6` are
   rejected and archived.
+- The user-supplied swap CSV is stored at `data/swap_predictions.csv` and is
+  **prediction-only**. Generated `pred_*` variants scored 52–99% over 100 seeds;
+  none justifies changing the finalized pair without real-simulator evidence.
 
 ## 2. The UI/API discrepancy is a variant-string trap
 
@@ -237,12 +241,30 @@ Validate any team with `tools/official_bench.py` before considering it.
 - Do not rely on removed-proxy damage or move support. `thunder-wave`,
   `will-o-wisp`, and `close-combat` are rejected by the official validator.
 - Do not edit `CynthiaXCustodia/`.
+- Do not treat `data/swap_predictions.csv` or `pred_*` results as confirmed
+  hidden-variant intel.
 
-## 11. Reproduce
+## 11. Swap predictions
+
+- `data/swap_predictions.csv` is a user-supplied prediction file, not evidence.
+- `tools/swap_predictions.py` generates 18 `pred_*` official-bench variants;
+  `tools/official_bench.py --variants predictions` runs them.
+- On 100 seeds with the finalized `team5 + policy4` pair, the `public_canonical`
+  control scored 91%. The strongest predicted single swaps were Togekiss for
+  Milotic (99%), Umbreon for Spiritomb (99%), Tentacruel for Milotic (98%),
+  Dragonite for Garchomp (97%), and Lapras for Milotic (97%). The weakest were
+  Espeon for Roserade (53%) and Infernape for Lucario (52%).
+- Full alias list, movesets, split tables, and caveats are in
+  `docs/SWAP_PREDICTIONS.md`; logs are
+  `logs/official_eval_predictions_50.json` and
+  `logs/official_eval_predictions_holdout50.json`.
+
+## 12. Reproduce
 
 ```bash
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --variants public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence --seeds 0-49
+python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99
 python tools/api_random_bench.py --seeds 500 --seed-base 20261127
 ```
 

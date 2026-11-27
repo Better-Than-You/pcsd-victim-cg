@@ -1,8 +1,8 @@
 # Benchmark results
 
-Sections 1–8 are historical results from the removed local proxy engine. That reconstruction was **not** the real competition engine and its stat scaling differed from real logs; keep these tables only for provenance. The authoritative local results are the official-engine runs in §§9–13; §14 records the real simulator with Cynthia's battle policy enabled. The older 91.8% `team2` figure came from a run where Cynthia's battle policy was not set and is retired as a performance claim.
+Sections 1–8 are historical results from the removed local proxy engine. That reconstruction was **not** the real competition engine and its stat scaling differed from real logs; keep these tables only for provenance. The authoritative local results are the official-engine runs in §§9–13 and the speculative prediction screen in §17; §14 records the real simulator with Cynthia's battle policy enabled. The older 91.8% `team2` figure came from a run where Cynthia's battle policy was not set and is retired as a performance claim.
 
-Historical proxy variants: `public_canonical`, `policy` (Giratina-Altered), `offensive`, `defensive`, `speed`, `status`. `variants_private/` was never used.
+Historical proxy variants: `public_canonical`, `policy` (Giratina-Altered), `offensive`, `defensive`, `speed`, `status`. `variants_private/` was never used. §17 adds speculative, user-predicted swap variants; they are robustness checks only.
 
 ## 1. Team screening — 50 seeds × 6 variants, curated policy
 
@@ -355,7 +355,63 @@ Why this happens:
 - Weavile and Sneasel remain the best dragon hitters: Weavile Ice Punch is **141–169%** vs Salamence and **114–138%** vs Garchomp; Sneasel Ice Punch is **115–136%** / **94–114%**. Dropping either for a 1-point filler loses more than Garchomp/Metagross gains.
 - Garchomp and Metagross can hurt dragons, but they cannot cover Grass/Electric roles at the same time. Metagross Ice Punch is **106–125%** vs Salamence and **85–101%** vs Garchomp, yet Metagross has no Grass/Electric move.
 
-Conclusion: the best direct replacement, `team37 + policy4`, is still about **14 points worse** on the screen and **14 points worse** on randomized API mean than `team5 + policy4`. Keeping Alakazam and adding Garchomp (`team33`) is also about 14 points worse because it loses both Ice hitters. No team was promoted; `team.json` and `policy.py` remain `team6` and `policy4`.
+Conclusion: the best direct replacement, `team37 + policy4`, is still about **14 points worse** on the screen and **14 points worse** on randomized API mean than `team5 + policy4`. Keeping Alakazam and adding Garchomp (`team33`) is also about 14 points worse because it loses both Ice hitters. No team was promoted during that experiment. The active submission was later finalized as `team5 + policy4`; see §17.
+
+## 17. Speculative swap-prediction variants — 100 seeds
+
+`data/swap_predictions.csv` is a user-supplied prediction, not confirmed hidden
+intel. `tools/swap_predictions.py` turns it into 18 `pred_*` variants; see
+`docs/SWAP_PREDICTIONS.md` for construction, aliases, and full split tables.
+These runs use the finalized `team5 + policy4` pair, exclude `troll`, and do
+not read `variants_private/`.
+
+| Variant | Combined 100-seed win rate |
+|---|---:|
+| `public_canonical` control | 91% |
+| `pred_togekiss_for_milotic` | 99% |
+| `pred_umbreon_for_spiritomb` | 99% |
+| `pred_tentacruel_for_milotic` | 98% |
+| `pred_dragonite_for_garchomp` | 97% |
+| `pred_lapras_for_milotic` | 97% |
+| `pred_bronzong_for_spiritomb` | 96% |
+| `pred_dusknoir_for_spiritomb` | 96% |
+| `pred_gallade_for_lucario` | 96% |
+| `pred_vaporeon_for_milotic` | 93% |
+| `pred_salamence_for_garchomp` | 91% |
+| `pred_electivire_for_lucario` | 86% |
+| `pred_togekiss_for_gastrodon` | 75% |
+| `pred_gengar_for_roserade` | 74% |
+| `pred_alakazam_for_roserade` | 71% |
+| `pred_first_choice_core` | 60% |
+| `pred_alt_core` | 58% |
+| `pred_espeon_for_roserade` | 53% |
+| `pred_infernape_for_lucario` | 52% |
+
+Logs: `logs/official_eval_predictions_50.json` (seeds 0–49) and
+`logs/official_eval_predictions_holdout50.json` (seeds 50–99). The high and low
+rows were stable across both halves. These are local what-if results only; no
+submission change is justified until the real simulator confirms it.
+
+## 18. policy7 candidate — narrow Espeon/Infernape fix
+
+`policy7.py` is a non-promoted candidate: `policy4` plus two observation-only
+switches described in `docs/POLICY_DESIGN.md`. Team stays `team5` and the active
+`policy.py` stays `policy4`. These are local official-engine runs; the rows are
+still prediction-only.
+
+| Variant | policy4, 100 seeds | policy7, 100 seeds | policy4, 200 seeds | policy7, 200 seeds |
+|---|---:|---:|---:|---:|
+| `public_canonical` | 91% | 91% | 90.0% | 90.0% |
+| `pred_espeon_for_roserade` | 53% | **77%** | 47.5% | **77.0%** |
+| `pred_infernape_for_lucario` | 52% | **66%** | 49.0% | **63.5%** |
+| `pred_alt_core` | 58% | **70%** | 54.0% | **69.5%** |
+
+The 100-seed full sweep across nine public/custom variants and all 18
+`pred_*` variants showed no other changed row. Logs:
+`logs/official_eval_policy7_predictions_50.json`,
+`logs/official_eval_policy7_predictions_holdout50.json`, and
+`logs/official_eval_policy7_focus_200.json`. Do not read this as confirmed
+hidden-variant intel; promote only with real-simulator evidence.
 
 ## Reproducing
 
@@ -363,4 +419,5 @@ Conclusion: the best direct replacement, `team37 + policy4`, is still about **14
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 python tools/official_bench.py --variants public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence --seeds 0-499 --out logs/official_eval_team5_policy4_0_499.json
+python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99 --out logs/official_eval_predictions_100.json
 ```

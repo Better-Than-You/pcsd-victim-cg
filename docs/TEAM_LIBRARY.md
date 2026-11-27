@@ -4,22 +4,22 @@ All archived files in `versions/teams/` were validated with the local proxy vali
 
 ## Submission team
 
-`team6.json` / `team.json` / `versions/teams/team6.json` / `versions/teams/team_current.json` — **cost 39/40, official-engine legal, promoted per user request**. Swaps Sneasel for Haunter to counter Lucario's Extreme Speed.
+`team5.json` / `team.json` / `versions/teams/team5.json` / `versions/teams/team_current.json` — **cost 40/40, official-engine legal, finalized by the user**. Generalized priority core (Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub).
 
 | Slot | Species | Cost | Moves | Role |
 |---:|---|---:|---|---|
 | 0 | Slaking | 13 | strength, earthquake, ice-punch, fire-punch | Lead; removes Roserade/Lucario, trades into Milotic |
 | 1 | Weavile | 9 | ice-punch, night-slash, brick-break, x-scissor | Fast Ice/Fighting answer to Salamence, Garchomp and Lucario |
 | 2 | Alakazam | 8 | psychic, shadow-ball, energy-ball, focus-blast | 4× Energy Ball on Gastrodon; Psychic on Roserade |
-| 3 | Haunter | 6 | shadow-ball, energy-ball, psychic, thunderbolt | Ghost immunity to Normal/Fighting (Lucario's Extreme Speed and Aura Sphere); Speed 115 beats Lucario's 110; 4× Energy Ball on Gastrodon |
+| 3 | Sneasel | 7 | ice-shard, ice-punch, brick-break, shadow-claw | Priority Ice answer to dragons and Lucario chip |
 | 4 | Ralts | 1 | psychic, shadow-ball, thunderbolt, magical-leaf | Cheap insurance; should not be sent into a lethal matchup |
 | 5 | Swinub | 2 | ice-shard, earthquake, ice-beam, take-down | 2-cost priority Ice plus Ground coverage |
 
-Slot 0 is fixed as Slaking, but Slaking is not locked out of in-battle switching. Local official-engine screen with the troll variant excluded: **86.0%** over 50 seeds × eight variants versus 91.0% for `team5`; Salamence 76% vs 96% and troll 60% vs 84%. Promoted despite the regression on the user's real-simulator log evidence (seed 91557); a 500-run real-simulator revalidation is required. See `BENCHMARKS.md` §12.
+Slot 0 is fixed as Slaking, but Slaking is not locked out of in-battle switching. Official-engine record with `policy4` and the troll variant excluded: 91.51% on seeds 0–499 and 92.94% on holdout 500–699, zero fallbacks. Randomized API mean across five public-derived rosters: 92.88%. Real simulator with Cynthia's battle policy enabled: 69.2% over 500 combined public ± Giratina iterations, the best measured pair. See `BENCHMARKS.md` §§9–11, 14, and 17.
 
 ### Previous submission
 
-`versions/teams/team5.json` / `versions/teams/team5.json` — **cost 40/40, official-engine legal, archived**. Generalized priority core (Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub) built after the Giratina troll variant was ruled out. Official-engine record: 91.51% on seeds 0–499 and 92.44% on holdout 500–699, zero fallbacks.
+`team6.json` / `versions/teams/team6.json` — **cost 39/40, official-engine legal, archived**. Haunter anti-Lucario core (Slaking/Weavile/Alakazam/Haunter/Ralts/Swinub) promoted earlier after the seed 91557 loss log. Local screen regressed to 86.0% over 50 seeds × eight variants (Salamence 76% vs 96%; troll 60% vs 84%), and the corrected real-simulator run scored 64.2%. Superseded when the user finalized `team5`.
 
 ### Earlier submission
 
@@ -29,7 +29,7 @@ Slot 0 is fixed as Slaking, but Slaking is not locked out of in-battle switching
 
 | File | Cost | Composition | Verdict |
 |---|---:|---|---|
-| `versions/teams/team_current.json` | 40 | Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub | Now mirrors active `team6`; the old counter-chain copy is preserved as `versions/teams/team2.json` |
+| `versions/teams/team_current.json` | 40 | Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub | Mirrors finalized active `team5`; the old counter-chain copy is preserved as `versions/teams/team2.json` |
 | `versions/teams/team_official_best.json` | 40 | Roserade/Weavile/Flygon/Sceptile/Swinub/Pichu | 36.0% — strong on paper, poor with this policy |
 | `versions/teams/team_eval_default.json` | 40 | Weavile/Starmie/Gengar/Gyarados/Swinub/Pichu | 34.7% |
 | `versions/teams/team_a_generalist.json` | 39 | Weavile/Starmie/Roserade/Gengar/Swinub/Pichu | 11.3% |

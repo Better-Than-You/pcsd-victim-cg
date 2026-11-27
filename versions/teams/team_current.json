@@ -1,5 +1,5 @@
 {
-  "team_name": "Haunter anti-Lucario core (lead: slaking)",
+  "team_name": "Generalized priority core (lead: slaking)",
   "pokemon": [
     {
       "species": "slaking",
@@ -29,12 +29,12 @@
       ]
     },
     {
-      "species": "haunter",
+      "species": "sneasel",
       "moves": [
-        "shadow-ball",
-        "energy-ball",
-        "psychic",
-        "thunderbolt"
+        "ice-shard",
+        "ice-punch",
+        "brick-break",
+        "shadow-claw"
       ]
     },
     {

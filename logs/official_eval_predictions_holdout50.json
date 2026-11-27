@@ -1,0 +1,6335 @@
+{
+  "team": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/team.json",
+  "team_cost": 40,
+  "policy": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/policy.py",
+  "policy_check": {
+    "valid": true,
+    "errors": [],
+    "latencies_ms": [
+      68.39,
+      1.11,
+      0.66
+    ],
+    "max_latency_ms": 68.39
+  },
+  "crit_mode": "normal",
+  "seed_spec": "50-99",
+  "prediction_source": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/data/swap_predictions.csv",
+  "prediction_note": "Speculative user-provided swap predictions; not confirmed hidden intel. Never tune against variants_private/.",
+  "prediction_aliases": [
+    "pred_alakazam_for_roserade",
+    "pred_alt_core",
+    "pred_bronzong_for_spiritomb",
+    "pred_dragonite_for_garchomp",
+    "pred_dusknoir_for_spiritomb",
+    "pred_electivire_for_lucario",
+    "pred_espeon_for_roserade",
+    "pred_first_choice_core",
+    "pred_gallade_for_lucario",
+    "pred_gengar_for_roserade",
+    "pred_infernape_for_lucario",
+    "pred_lapras_for_milotic",
+    "pred_salamence_for_garchomp",
+    "pred_tentacruel_for_milotic",
+    "pred_togekiss_for_gastrodon",
+    "pred_togekiss_for_milotic",
+    "pred_umbreon_for_spiritomb",
+    "pred_vaporeon_for_milotic"
+  ],
+  "prediction_skipped": [],
+  "overall_win_rate_pct": 83.37,
+  "variants": {
+    "public_canonical": {
+      "variant": "public_canonical",
+      "seeds": 50,
+      "wins": 46,
+      "win_rate_pct": 92.0,
+      "avg_turns_in_wins": 12.02,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 744,
+      "elapsed_s": 3.95,
+      "loss_seeds": [
+        60,
+        69,
+        79,
+        99
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 4
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_alakazam_for_roserade": {
+      "variant": "pred_alakazam_for_roserade",
+      "seeds": 50,
+      "wins": 38,
+      "win_rate_pct": 76.0,
+      "avg_turns_in_wins": 12.0,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 776,
+      "elapsed_s": 3.28,
+      "loss_seeds": [
+        63,
+        64,
+        65,
+        69,
+        71,
+        80,
+        83,
+        84,
+        90,
+        91,
+        93,
+        97
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 12
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_alt_core": {
+      "variant": "pred_alt_core",
+      "seeds": 50,
+      "wins": 29,
+      "win_rate_pct": 58.0,
+      "avg_turns_in_wins": 11.72,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 786,
+      "elapsed_s": 3.04,
+      "loss_seeds": [
+        52,
+        54,
+        55,
+        56,
+        57,
+        59,
+        67,
+        68,
+        70,
+        72,
+        76,
+        77,
+        78,
+        85,
+        88,
+        89,
+        93,
+        94,
+        95,
+        96,
+        98
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 21
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "loss",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_bronzong_for_spiritomb": {
+      "variant": "pred_bronzong_for_spiritomb",
+      "seeds": 50,
+      "wins": 48,
+      "win_rate_pct": 96.0,
+      "avg_turns_in_wins": 10.96,
+      "first_faints_a": [
+        [
+          "slaking",
+          46
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 663,
+      "elapsed_s": 3.23,
+      "loss_seeds": [
+        78,
+        83
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 2
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_dragonite_for_garchomp": {
+      "variant": "pred_dragonite_for_garchomp",
+      "seeds": 50,
+      "wins": 49,
+      "win_rate_pct": 98.0,
+      "avg_turns_in_wins": 12.22,
+      "first_faints_a": [
+        [
+          "slaking",
+          46
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 732,
+      "elapsed_s": 3.37,
+      "loss_seeds": [
+        66
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 1
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_dusknoir_for_spiritomb": {
+      "variant": "pred_dusknoir_for_spiritomb",
+      "seeds": 50,
+      "wins": 47,
+      "win_rate_pct": 94.0,
+      "avg_turns_in_wins": 12.11,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 747,
+      "elapsed_s": 3.41,
+      "loss_seeds": [
+        56,
+        66,
+        92
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 3
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 17,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_electivire_for_lucario": {
+      "variant": "pred_electivire_for_lucario",
+      "seeds": 50,
+      "wins": 43,
+      "win_rate_pct": 86.0,
+      "avg_turns_in_wins": 12.53,
+      "first_faints_a": [
+        [
+          "slaking",
+          48
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 782,
+      "elapsed_s": 3.48,
+      "loss_seeds": [
+        55,
+        56,
+        70,
+        76,
+        92,
+        94,
+        95
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 7
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_espeon_for_roserade": {
+      "variant": "pred_espeon_for_roserade",
+      "seeds": 50,
+      "wins": 26,
+      "win_rate_pct": 52.0,
+      "avg_turns_in_wins": 13.77,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 885,
+      "elapsed_s": 3.44,
+      "loss_seeds": [
+        50,
+        53,
+        54,
+        63,
+        69,
+        70,
+        71,
+        73,
+        74,
+        76,
+        80,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        88,
+        89,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 24
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_first_choice_core": {
+      "variant": "pred_first_choice_core",
+      "seeds": 50,
+      "wins": 28,
+      "win_rate_pct": 56.0,
+      "avg_turns_in_wins": 11.29,
+      "first_faints_a": [
+        [
+          "slaking",
+          48
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 782,
+      "elapsed_s": 3.21,
+      "loss_seeds": [
+        50,
+        54,
+        55,
+        56,
+        58,
+        59,
+        65,
+        66,
+        67,
+        68,
+        70,
+        71,
+        77,
+        82,
+        83,
+        85,
+        87,
+        89,
+        91,
+        92,
+        93,
+        96
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 22
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 7,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 7,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_gallade_for_lucario": {
+      "variant": "pred_gallade_for_lucario",
+      "seeds": 50,
+      "wins": 48,
+      "win_rate_pct": 96.0,
+      "avg_turns_in_wins": 12.75,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 787,
+      "elapsed_s": 3.37,
+      "loss_seeds": [
+        76,
+        78
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 2
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_gengar_for_roserade": {
+      "variant": "pred_gengar_for_roserade",
+      "seeds": 50,
+      "wins": 36,
+      "win_rate_pct": 72.0,
+      "avg_turns_in_wins": 11.06,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 706,
+      "elapsed_s": 3.02,
+      "loss_seeds": [
+        52,
+        53,
+        62,
+        66,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        84,
+        87,
+        88,
+        96
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 14
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_infernape_for_lucario": {
+      "variant": "pred_infernape_for_lucario",
+      "seeds": 50,
+      "wins": 27,
+      "win_rate_pct": 54.0,
+      "avg_turns_in_wins": 12.41,
+      "first_faints_a": [
+        [
+          "slaking",
+          49
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 850,
+      "elapsed_s": 3.54,
+      "loss_seeds": [
+        50,
+        51,
+        52,
+        54,
+        56,
+        59,
+        62,
+        63,
+        67,
+        68,
+        69,
+        72,
+        77,
+        78,
+        79,
+        81,
+        83,
+        87,
+        88,
+        89,
+        90,
+        92,
+        94
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 23
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_lapras_for_milotic": {
+      "variant": "pred_lapras_for_milotic",
+      "seeds": 50,
+      "wins": 48,
+      "win_rate_pct": 96.0,
+      "avg_turns_in_wins": 12.85,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 794,
+      "elapsed_s": 3.35,
+      "loss_seeds": [
+        74,
+        95
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 2
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 17,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 17,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_salamence_for_garchomp": {
+      "variant": "pred_salamence_for_garchomp",
+      "seeds": 50,
+      "wins": 46,
+      "win_rate_pct": 92.0,
+      "avg_turns_in_wins": 11.74,
+      "first_faints_a": [
+        [
+          "slaking",
+          45
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 705,
+      "elapsed_s": 3.41,
+      "loss_seeds": [
+        77,
+        83,
+        92,
+        93
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 4
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 7,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_tentacruel_for_milotic": {
+      "variant": "pred_tentacruel_for_milotic",
+      "seeds": 50,
+      "wins": 49,
+      "win_rate_pct": 98.0,
+      "avg_turns_in_wins": 11.39,
+      "first_faints_a": [
+        [
+          "slaking",
+          46
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 675,
+      "elapsed_s": 3.26,
+      "loss_seeds": [
+        96
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 1
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 7,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_togekiss_for_gastrodon": {
+      "variant": "pred_togekiss_for_gastrodon",
+      "seeds": 50,
+      "wins": 38,
+      "win_rate_pct": 76.0,
+      "avg_turns_in_wins": 10.39,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 660,
+      "elapsed_s": 2.87,
+      "loss_seeds": [
+        52,
+        54,
+        56,
+        57,
+        61,
+        71,
+        78,
+        83,
+        85,
+        86,
+        92,
+        97
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 12
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "loss",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_togekiss_for_milotic": {
+      "variant": "pred_togekiss_for_milotic",
+      "seeds": 50,
+      "wins": 50,
+      "win_rate_pct": 100.0,
+      "avg_turns_in_wins": 10.52,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 619,
+      "elapsed_s": 2.98,
+      "loss_seeds": [],
+      "loss_reasons": {},
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_umbreon_for_spiritomb": {
+      "variant": "pred_umbreon_for_spiritomb",
+      "seeds": 50,
+      "wins": 49,
+      "win_rate_pct": 98.0,
+      "avg_turns_in_wins": 10.65,
+      "first_faints_a": [
+        [
+          "slaking",
+          49
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 597,
+      "elapsed_s": 3.53,
+      "loss_seeds": [
+        94
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 1
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 8,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 17,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 17,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "pred_vaporeon_for_milotic": {
+      "variant": "pred_vaporeon_for_milotic",
+      "seeds": 50,
+      "wins": 47,
+      "win_rate_pct": 94.0,
+      "avg_turns_in_wins": 11.23,
+      "first_faints_a": [
+        [
+          "slaking",
+          50
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 689,
+      "elapsed_s": 2.99,
+      "loss_seeds": [
+        60,
+        69,
+        94
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 3
+      },
+      "per_seed": [
+        {
+          "seed": 50,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 51,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 52,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 53,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 54,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 55,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 56,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 57,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 58,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 59,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 60,
+          "result": "loss",
+          "turns": 16,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 61,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 62,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 63,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 64,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 65,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 66,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 67,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 68,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 69,
+          "result": "loss",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 70,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 71,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 72,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 73,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 74,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 75,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 76,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 77,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 78,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 79,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 80,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 81,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 82,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 83,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 84,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 85,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 86,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 87,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 88,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 89,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 90,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 91,
+          "result": "win",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 92,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 93,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 94,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 95,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 96,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 97,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 98,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 99,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    }
+  }
+}

@@ -12,6 +12,8 @@ only for robustness checks.
 Example:
     python tools/official_bench.py --variants troll,public_canonical,offensive \
         --seeds 100 --out logs/official_eval.json
+    python tools/official_bench.py --variants predictions \
+        --seeds 50 --out logs/official_eval_predictions.json
 """
 
 from __future__ import annotations
@@ -39,6 +41,12 @@ from engine.cynthia import CynthiaBot as _OfficialCynthiaBot
 from engine.data import load_all
 from engine.policy import check_policy_file, load_policy_callable
 from engine.validator import validate_team
+from swap_predictions import (
+    CSV_PATH as PREDICTION_CSV,
+    PREDICTION_NOTE,
+    build_specs as build_prediction_specs,
+    entry as prediction_entry,
+)
 
 VARIANTS_DIR = SIM / "variants"
 TMP_VARIANTS = Path("/tmp/opencode/gauntlet_official_variants")
@@ -97,24 +105,43 @@ def parse_seeds(spec: str) -> list[int]:
     return seeds
 
 
-def build_variant_configs() -> dict[str, Path]:
-    """Write intel-driven variant configs to /tmp (never into variants_private/)."""
+def build_variant_configs() -> tuple[dict[str, Path], dict]:
+    """Write what-if variant configs to /tmp (never into variants_private/).
+
+    The ``pred_`` aliases come from data/swap_predictions.csv and are predictions
+    only. They keep the published Cynthia AI settings and change just the roster.
+    """
     TMP_VARIANTS.mkdir(parents=True, exist_ok=True)
     overrides: dict[str, Path] = {}
     base = json.loads((VARIANTS_DIR / "public.json").read_text(encoding="utf-8"))
     for name, alias in PUBLISHED.items():
         overrides[name] = VARIANTS_DIR / alias
-    for name, swaps in CUSTOM_SPEC.items():
+
+    prediction_specs, prediction_skipped = build_prediction_specs(CORE_TEAM)
+    all_specs = dict(CUSTOM_SPEC)
+    all_specs.update(prediction_specs)
+    for name, swaps in all_specs.items():
         cfg = json.loads(json.dumps(base))
         cfg["variant"] = name
+        if name in prediction_specs:
+            cfg["prediction_note"] = PREDICTION_NOTE
         team = [dict(p) for p in CORE_TEAM]
         for idx, key in swaps:
-            team[idx] = dict(SWAP_SPECIES[key])
+            team[idx] = (
+                dict(SWAP_SPECIES[key]) if key in SWAP_SPECIES else prediction_entry(key)
+            )
         cfg["team"] = team
         path = TMP_VARIANTS / f"{name}.json"
         path.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
         overrides[name] = path
-    return overrides
+
+    metadata = {
+        "csv": str(PREDICTION_CSV),
+        "note": PREDICTION_NOTE,
+        "aliases": sorted(prediction_specs),
+        "skipped": prediction_skipped,
+    }
+    return overrides, metadata
 
 
 class _ConfiguredBot(_OfficialCynthiaBot):
@@ -164,7 +191,26 @@ def main() -> None:
     ap.add_argument("--crit", default="normal", help="normal, crit25, crit50, ...")
     ap.add_argument("--out", default="", help="Write detailed JSON results here")
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument(
+        "--list-variants",
+        action="store_true",
+        help="List published, custom, and prediction variant aliases and exit",
+    )
     args = ap.parse_args()
+
+    if args.list_variants:
+        overrides, metadata = build_variant_configs()
+        print("published:", ", ".join(PUBLISHED))
+        print("custom:", ", ".join(CUSTOM_SPEC))
+        print("group 'predictions':", ", ".join(metadata["aliases"]))
+        print("prediction source:", metadata["csv"])
+        print("prediction note:", metadata["note"])
+        for skipped in metadata["skipped"]:
+            print(
+                "skipped prediction:",
+                f"{skipped['candidate']} for {skipped['public']} ({skipped['reason']})",
+            )
+        return
 
     team_path = resolve_input(args.team)
     if not team_path.is_absolute():
@@ -186,14 +232,24 @@ def main() -> None:
             raise SystemExit(f"Policy check failed: {chk['errors']}")
         policy = load_policy_callable(policy_path, sandbox=False)
 
-    overrides = build_variant_configs()
+    overrides, prediction_metadata = build_variant_configs()
     _ConfiguredBot.overrides = overrides
     runner.CynthiaBot = _ConfiguredBot
     set_crit_mode(args.crit)
 
+    variants: list[str] = []
+    for token in args.variants.split(","):
+        token = token.strip()
+        if not token:
+            continue
+        if token == "predictions":
+            variants.extend(prediction_metadata["aliases"])
+        else:
+            variants.append(token)
+
     seeds = parse_seeds(args.seeds)
     results: dict[str, dict] = {}
-    for variant in [v.strip() for v in args.variants.split(",") if v.strip()]:
+    for variant in variants:
         calls = [0]
 
         def monitored(obs):
@@ -269,10 +325,14 @@ def main() -> None:
     overall = {
         "team": str(team_path),
         "team_cost": cost,
-        "policy": None if args.no_policy else str(Path(args.policy).resolve()),
+        "policy": None if args.no_policy else str(policy_path),
         "policy_check": chk,
         "crit_mode": args.crit,
         "seed_spec": args.seeds,
+        "prediction_source": prediction_metadata["csv"],
+        "prediction_note": prediction_metadata["note"],
+        "prediction_aliases": prediction_metadata["aliases"],
+        "prediction_skipped": prediction_metadata["skipped"],
         "overall_win_rate_pct": round(100.0 * overall_wins / overall_n, 2) if overall_n else 0.0,
         "variants": results,
     }
