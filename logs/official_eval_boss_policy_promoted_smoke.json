@@ -1,0 +1,221 @@
+{
+  "team": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/team.json",
+  "team_cost": 40,
+  "policy": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/policy.py",
+  "policy_check": {
+    "valid": true,
+    "errors": [],
+    "latencies_ms": [
+      23.08,
+      0.31,
+      0.1
+    ],
+    "max_latency_ms": 23.08
+  },
+  "crit_mode": "normal",
+  "boss_mode": true,
+  "seed_spec": "0-9",
+  "prediction_source": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/data/swap_predictions.csv",
+  "prediction_note": "Speculative user-provided swap predictions; not confirmed hidden intel. Never tune against variants_private/.",
+  "prediction_aliases": [
+    "pred_alakazam_for_roserade",
+    "pred_alt_core",
+    "pred_bronzong_for_spiritomb",
+    "pred_dragonite_for_garchomp",
+    "pred_dusknoir_for_spiritomb",
+    "pred_electivire_for_lucario",
+    "pred_espeon_for_roserade",
+    "pred_first_choice_core",
+    "pred_gallade_for_lucario",
+    "pred_gengar_for_roserade",
+    "pred_infernape_for_lucario",
+    "pred_lapras_for_milotic",
+    "pred_salamence_for_garchomp",
+    "pred_tentacruel_for_milotic",
+    "pred_togekiss_for_gastrodon",
+    "pred_togekiss_for_milotic",
+    "pred_umbreon_for_spiritomb",
+    "pred_vaporeon_for_milotic"
+  ],
+  "prediction_skipped": [],
+  "overall_win_rate_pct": 65.0,
+  "variants": {
+    "public_canonical": {
+      "variant": "public_canonical",
+      "battle_variant": "policy",
+      "boss_mode": true,
+      "seeds": 10,
+      "wins": 6,
+      "win_rate_pct": 60.0,
+      "avg_turns_in_wins": 13.17,
+      "first_faints_a": [
+        [
+          "slaking",
+          10
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 174,
+      "elapsed_s": 0.34,
+      "loss_seeds": [
+        3,
+        6,
+        8,
+        9
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 4
+      },
+      "per_seed": [
+        {
+          "seed": 0,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 1,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 2,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 3,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 4,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 5,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 6,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 7,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 8,
+          "result": "loss",
+          "turns": 13,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 9,
+          "result": "loss",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    },
+    "troll": {
+      "variant": "troll",
+      "battle_variant": "policy",
+      "boss_mode": true,
+      "seeds": 10,
+      "wins": 7,
+      "win_rate_pct": 70.0,
+      "avg_turns_in_wins": 11.14,
+      "first_faints_a": [
+        [
+          "slaking",
+          10
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 139,
+      "elapsed_s": 0.17,
+      "loss_seeds": [
+        3,
+        6,
+        8
+      ],
+      "loss_reasons": {
+        "all_opponents_fainted": 3
+      },
+      "per_seed": [
+        {
+          "seed": 0,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 1,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 2,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 3,
+          "result": "loss",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 4,
+          "result": "win",
+          "turns": 9,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 5,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 6,
+          "result": "loss",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 7,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 8,
+          "result": "loss",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 9,
+          "result": "win",
+          "turns": 12,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    }
+  }
+}

@@ -355,7 +355,7 @@ Why this happens:
 - Weavile and Sneasel remain the best dragon hitters: Weavile Ice Punch is **141–169%** vs Salamence and **114–138%** vs Garchomp; Sneasel Ice Punch is **115–136%** / **94–114%**. Dropping either for a 1-point filler loses more than Garchomp/Metagross gains.
 - Garchomp and Metagross can hurt dragons, but they cannot cover Grass/Electric roles at the same time. Metagross Ice Punch is **106–125%** vs Salamence and **85–101%** vs Garchomp, yet Metagross has no Grass/Electric move.
 
-Conclusion: the best direct replacement, `team37 + policy4`, is still about **14 points worse** on the screen and **14 points worse** on randomized API mean than `team5 + policy4`. Keeping Alakazam and adding Garchomp (`team33`) is also about 14 points worse because it loses both Ice hitters. No team was promoted during that experiment. The active submission was later finalized as `team5 + policy4`; see §17.
+Conclusion: the best direct replacement, `team37 + policy4`, is still about **14 points worse** on the screen and **14 points worse** on randomized API mean than `team5 + policy4`. Keeping Alakazam and adding Garchomp (`team33`) is also about 14 points worse because it loses both Ice hitters. No team was promoted during that experiment. The team was later finalized as `team5`; the policy was subsequently promoted from `policy4` to `policy11` in §22, so do not read this old pairing as current.
 
 ## 17. Speculative swap-prediction variants — 100 seeds
 
@@ -389,15 +389,17 @@ not read `variants_private/`.
 
 Logs: `logs/official_eval_predictions_50.json` (seeds 0–49) and
 `logs/official_eval_predictions_holdout50.json` (seeds 50–99). The high and low
-rows were stable across both halves. These are local what-if results only; no
-submission change is justified until the real simulator confirms it.
+rows were stable across both halves. These are local what-if results only; at
+the time no submission change was justified. Boss-mode replay in §22 later gave
+the real-simulator-equivalent evidence that promoted `policy10`'s body as
+`policy11`.
 
 ## 18. policy7 candidate — narrow Espeon/Infernape fix
 
 `policy7.py` is a non-promoted candidate: `policy4` plus two observation-only
-switches described in `docs/POLICY_DESIGN.md`. Team stays `team5` and the active
-`policy.py` stays `policy4`. These are local official-engine runs; the rows are
-still prediction-only.
+switches described in `docs/POLICY_DESIGN.md`. Team stays `team5`; at the time
+the active `policy.py` was `policy4`, and it is now `policy11`. These are local
+non-boss official-engine runs; the rows are still prediction-only.
 
 | Variant | policy4, 100 seeds | policy7, 100 seeds | policy4, 200 seeds | policy7, 200 seeds |
 |---|---:|---:|---:|---:|
@@ -413,6 +415,223 @@ The 100-seed full sweep across nine public/custom variants and all 18
 `logs/official_eval_policy7_focus_200.json`. Do not read this as confirmed
 hidden-variant intel; promote only with real-simulator evidence.
 
+## 19. Crit-stage sensitivity — 200 seeds, ten variants
+
+`--crit stageN` shifts the shared crit-stage probability table by N stages for
+**both** sides; move data is untouched. Stage 0 is the shipped table:
+
+| Mode | Stage 0 | Stage 1 | Stage 2 | Stage 3 | Stage 4 |
+|---|---:|---:|---:|---:|---:|
+| `stage0` / `normal` | 6.25% | 12.5% | 25% | 33.3% | 50% |
+| `stage1` | 12.5% | 25% | 33.3% | 50% | 50% |
+| `stage2` | 25% | 33.3% | 50% | 50% | 50% |
+
+Only stage 0 and stage 1 moves occur in these battles. The stage-1 moves are
+Weavile's `night-slash`, Sneasel's `shadow-claw`, and Cynthia Garchomp's
+`stone-edge`; they go 12.5% → 25% → 33.3%. Every other move goes
+6.25% → 12.5% → 25%. `policy.py` hardcodes `CRIT_PROB` at the shipped values,
+so the player policy keeps scoring at base odds while Cynthia's `engine.ai_core`
+reads the shifted config; this asymmetry is part of the measured effect.
+
+All runs use `team5`, seeds 0–199, and the same ten variants as §9 (`troll`
+included only as a diagnostic). Zero policy fallbacks in every run.
+
+### 10-variant screen, `policy4`
+
+| Variant | `stage0` | `stage1` | `stage2` |
+|---|---:|---:|---:|
+| troll | 83.0% | 86.0% | 88.5% |
+| public_canonical | 90.0% | 93.5% | 92.5% |
+| offensive | 95.5% | 95.5% | 94.5% |
+| defensive | 81.5% | 84.5% | 95.0% |
+| speed | 95.0% | 96.5% | 95.5% |
+| status | 90.5% | 94.5% | 96.0% |
+| glaceon | 98.5% | 95.0% | 94.5% |
+| salamence | 94.5% | 96.5% | 94.5% |
+| glaceon_salamence | 97.5% | 96.5% | 99.0% |
+| glaceon_for_roserade_salamence | 82.5% | 88.0% | 87.0% |
+| **Overall** | **90.85%** | **92.65%** | **93.70%** |
+
+`policy7` is effectively identical on this set: every row matches except
+`defensive` at `stage1` (84.0% instead of 84.5%), giving 92.60% overall at
+`stage1` and the same 90.85% / 93.70% at the endpoints. Wins get shorter as
+crits rise — `public_canonical` drops from 12.21 to 11.33 to 10.51 average
+turns — and the aggregate first faint is always Slaking.
+
+### Four prediction rows where `policy7` differs
+
+These are the same focus variants used in §18; they are prediction-only, not
+hidden-variant evidence.
+
+| Variant / policy | `stage0` | `stage1` | `stage2` |
+|---|---:|---:|---:|
+| `public_canonical`, `policy4` | 90.0% | 93.5% | 92.5% |
+| `public_canonical`, `policy7` | 90.0% | 93.5% | 92.5% |
+| `pred_espeon_for_roserade`, `policy4` | 47.5% | 66.5% | 77.0% |
+| `pred_espeon_for_roserade`, `policy7` | 77.0% | 88.0% | 89.0% |
+| `pred_infernape_for_lucario`, `policy4` | 49.0% | 60.0% | 69.0% |
+| `pred_infernape_for_lucario`, `policy7` | 63.5% | 65.5% | 72.0% |
+| `pred_alt_core`, `policy4` | 54.0% | 58.0% | 55.5% |
+| `pred_alt_core`, `policy7` | 69.5% | 73.0% | 69.0% |
+| **Overall, `policy4`** | **60.12%** | **69.50%** | **73.50%** |
+| **Overall, `policy7`** | **75.00%** | **80.00%** | **80.62%** |
+
+The `policy7` advantage narrows as crits rise (+29.5 / +21.5 / +12.0 points on
+Espeon, +14.5 / +5.5 / +3.0 on Infernape) but never disappears. Both policies
+still lose these rows far more often than the canonical roster.
+
+Treat this as a mechanics sensitivity check, not a team or policy promotion
+signal. The older `crit50` run in §9 used a different rule (all early stages
+floored at 50%) and scored 89.40% over the same seed range, so it is not
+directly comparable with `stage2`. Logs:
+`logs/official_eval_normal_200_policy4.json`,
+`logs/official_eval_critstage1_policy4_200.json`,
+`logs/official_eval_critstage2_policy4_200.json`,
+`logs/official_eval_normal_200_policy7.json`,
+`logs/official_eval_critstage1_policy7_200.json`,
+`logs/official_eval_critstage2_policy7_200.json`, and the four matching
+`*_focus_*_200.json` files.
+
+## 20. policy8 — guarded version of the policy7 switches (not promoted)
+
+`policy8.py` rewrites policy7's two switches as a small rule table. Espeon →
+Weavile/Sneasel now skips when Slaking already has an expected OHKO and checks
+that the incoming mon survives Espeon's moves; Garchomp → Weavile/Swinub now
+requires an Earthquake survival and a minimum-roll OHKO; candidate choice uses
+`_switch_score`. A direct Infernape → Alakazam switch was added first and then
+removed: it gave Infernape a free attack before Alakazam moved, a crit OHKOed
+the incoming Alakazam, and `pred_alt_core` lost two wins on seeds 0–99.
+
+| Test | `policy4` | `policy7` | `policy8` |
+|---|---:|---:|---:|
+| 100 seeds × 28 variants (includes troll diagnostic) | 85.50% | 87.29% | 87.29% |
+| 200-seed focus, normal crits | 60.12% | 75.00% | 75.00% |
+| 200-seed focus, stage1 crits | 69.50% | 80.00% | 80.00% |
+| 200-seed focus, stage2 crits | 73.50% | 80.62% | 80.62% |
+| 200-seed holdout focus (500–699), normal crits | — | 77.25% | 77.25% |
+
+Every row and every individual seed matches `policy7`; there are zero
+`policy8` vs `policy7` result differences in any of the runs above. The guards
+therefore add robustness to damaged or burned benches without changing measured
+win rate. They were not promotion evidence on their own; `policy8`'s guarded
+rule table was carried into `policy10` and promoted as `policy11` only after the
+boss-mode replay in §22. `policy7` and `policy8` remain unpromoted candidate
+files. Logs:
+`logs/official_eval_policy8_screen100_policy4.json` /
+`logs/official_eval_policy8_screen100_policy7.json` / the final
+`logs/official_eval_policy8_screen100_policy8_v2.json` (the unsuffixed
+`..._policy8.json` is the rejected Infernape-rule draft),
+`logs/official_eval_normal_focus_policy8_200.json`,
+`logs/official_eval_critstage{1,2}_focus_policy8_200.json`, and
+`logs/official_eval_holdout_focus_policy{7,8}_200.json`.
+
+## 21. Isolated opponent-speed lookup (policy9 / policy10)
+
+`policy9` adds `_opp_speed()` and uses it in `_switch_score()` instead of
+`_speed(opp)`, which defaulted to 100 because the opponent observation has no
+raw stats. `policy10` applies the same two edits on top of `policy8`. No other
+policy6 changes are included.
+
+| Seeds × 28 variants | Base | + speed lookup | Delta |
+|---|---:|---:|---:|
+| 0–99 | `policy4` 85.50% | `policy9` 85.54% | +0.04 |
+| 0–499 | `policy4` 84.81% | `policy9` 84.89% | +0.08 |
+| 0–99 | `policy8` 87.29% | `policy10` 87.32% | +0.03 |
+| 0–499 | `policy8` 86.89% | `policy10` 86.96% | +0.07 |
+| 500–699 | `policy4` 85.36% | `policy9` 85.38% | +0.02 |
+| 500–699 | `policy8` 87.59% | `policy10` 87.61% | +0.02 |
+
+On 500 seeds the changed battles are `pred_bronzong_for_spiritomb` +4,
+`pred_first_choice_core` +5, `pred_togekiss_for_milotic` +2, and
+`pred_lapras_for_milotic` -1. `policy10` gains one additional alt-core win.
+The holdout adds two gains and one loss in each pair, for 13 wins gained and
+2 lost across seeds 0–699. The direction is repeatable but the magnitude is
+tiny and concentrated in prediction-only rows. Neither candidate was promoted
+from non-boss evidence; `policy10`'s body was promoted as `policy11` after the
+boss-mode replay in §22. Logs:
+`logs/official_eval_policy8_screen100_policy4.json`,
+`logs/official_eval_policy8_screen100_policy8_v2.json`,
+`logs/official_eval_policy{9,10}_screen100.json`,
+`logs/official_eval_policy{4,8,9,10}_screen500.json`, and
+`logs/official_eval_policy{4,8,9,10}_screen_holdout200.json`.
+
+## 22. Boss-mode replay and promotion of `policy11`
+
+`tools/official_bench.py --boss` reproduces the real simulator's UI condition
+without changing `CynthiaXCustodia/`: `runner.run_battle` receives
+`variant="policy"` so `Battle` enables boss damage tuning, while
+`_BossConfiguredBot` loads the requested roster config. Smoke test on seeds
+0–4: `public_canonical` drops from 100% (non-boss) to 80% (boss), confirming
+the switch.
+
+Over 500 seeds × two published rosters (`public_canonical` and the Giratina
+`troll` team), all five policies are identical:
+
+| Policy | public_canonical | troll | Combined |
+|---|---:|---:|---:|
+| `policy4` | 67.6% | 59.2% | 63.4% |
+| `policy7` | 67.6% | 59.2% | 63.4% |
+| `policy8` | 67.6% | 59.2% | 63.4% |
+| `policy9` | 67.6% | 59.2% | 63.4% |
+| `policy10` | 67.6% | 59.2% | 63.4% |
+
+There are **zero per-seed differences** between any pair. This is consistent
+with the non-boss results: all candidate-specific decisions are on speculative
+swap rows, none on the two published rosters.
+
+A 100-seed screen across all 28 public, Glaceon/Salamence, prediction and troll
+rows exercises those decisions:
+
+| Policy | Overall (100 × 28) | Changed battles vs `policy4` |
+|---|---:|---:|
+| `policy4` | 57.64% | — |
+| `policy7` | 58.71% | 32 |
+| `policy8` | 58.71% | 32, same seeds as `policy7` |
+| `policy9` | 57.82% | 5 |
+| `policy10` | **58.96%** | 39 |
+
+Every public, Glaceon, Salamence and troll row is still identical. Gains appear
+only in `pred_alt_core`, `pred_espeon_for_roserade`,
+`pred_infernape_for_lucario`, `pred_bronzong_for_spiritomb`,
+`pred_first_choice_core` and `pred_gengar_for_roserade`. `policy10` has one
+Espeon loss but 13 net Espeon wins, so it remains the best boss-mode candidate.
+
+The 500-seed confirmation keeps the same shape:
+
+| Policy | Overall (500 × 28) | Changed battles vs `policy4` | Gains / losses |
+|---|---:|---:|---:|
+| `policy4` | 63.95% | — | — |
+| `policy7` | 65.51% | 237 | 228 / 9 |
+| `policy8` | 65.51% | 237 | 228 / 9 |
+| `policy9` | 64.09% | 19 | 19 / 0 |
+| `policy10` | **65.69%** | 261 | 252 / 9 |
+
+Every public, Glaceon, Salamence and troll row is still identical at 500 seeds.
+`policy10`'s gains are on `pred_alt_core` +11.6 pts,
+`pred_espeon_for_roserade` +19.8, `pred_infernape_for_lucario` +13.6,
+`pred_bronzong_for_spiritomb` +2.0, `pred_first_choice_core` +1.2,
+`pred_gengar_for_roserade` +0.2 and `pred_togekiss_for_milotic` +0.2. The 9
+losses are all Espeon seeds.
+
+The 200-seed holdout (500–699) agrees: `policy4` 62.98% → `policy10` 64.89%,
+with 112 wins gained and 5 lost across 5,600 battles. Changed rows are
+`pred_alt_core` 48.5% → 59.5%, `pred_espeon_for_roserade` 32.0% → 56.0%,
+`pred_infernape_for_lucario` 32.5% → 49.5%, `pred_bronzong_for_spiritomb`
+70.5% → 72.0%, and `pred_first_choice_core` 46.0% → 46.0% with one gain and
+one loss. Public, Glaceon, Salamence and troll rows are unchanged again.
+Across all 700 seeds × 28 variants, `policy4` is 63.67% and `policy10` is
+**65.46%**.
+
+`policy10.py` was therefore copied to `policy11.py` with only the status header
+changed, then mirrored to `policy.py` and `versions/policies/policy11.py`. The
+official policy check passes, and a promoted smoke run on seeds 0–9 matches
+`policy10` result-for-result. Logs:
+`logs/official_eval_boss_{policy4,policy7,policy8,policy9,policy10}_500.json`,
+`logs/official_eval_boss_screen100_{policy4,policy7,policy8,policy9,policy10}.json`,
+`logs/official_eval_boss_screen500_{policy4,policy7,policy8,policy9,policy10}.json`,
+`logs/official_eval_boss_holdout200_{policy4,policy10}.json`, and
+`logs/official_eval_boss_policy_promoted_smoke.json`.
+
 ## Reproducing
 
 ```bash
@@ -420,4 +639,7 @@ cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 python tools/official_bench.py --variants public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence --seeds 0-499 --out logs/official_eval_team5_policy4_0_499.json
 python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99 --out logs/official_eval_predictions_100.json
+python tools/official_bench.py --crit stage1 --seeds 0-199 --out logs/official_eval_critstage1_200.json
+python tools/official_bench.py --crit stage2 --seeds 0-199 --out logs/official_eval_critstage2_200.json
+python tools/official_bench.py --boss --seeds 0-499 --out logs/official_eval_boss_policy_500.json
 ```

@@ -159,7 +159,8 @@ policy4`: Slaking / Weavile / Alakazam / Sneasel / Ralts / Swinub, 40 points.
 `team5.json`; `versions/teams/team_current.json` was also refreshed. `team6`
 remains archived at `versions/teams/team6.json` and `team6.json`, with its
 local regression and 64.2% corrected real-simulator result preserved in the
-record. `save_log.sh` now defaults new logs to policy 4 / team 5.
+record. `save_log.sh` defaulted new logs to policy 4 / team 5 at the time and
+now defaults to policy 11 / team 5 after §19.
 
 The user also supplied a swap-prediction CSV, moved unchanged to
 `data/swap_predictions.csv`. It is explicitly prediction-only. I added
@@ -169,5 +170,25 @@ halves. The `public_canonical` control scored 91% overall. Predicted high rows
 included Togekiss-for-Milotic (99%), Umbreon-for-Spiritomb (99%), and
 Tentacruel-for-Milotic (98%); low rows included Espeon-for-Roserade (53%) and
 Infernape-for-Lucario (52%). Nothing here is confirmed hidden intel and no
-submission change followed. See `docs/SWAP_PREDICTIONS.md` and
-`docs/BENCHMARKS.md` §17.
+submission change followed from the non-boss screen. See
+`docs/SWAP_PREDICTIONS.md` and `docs/BENCHMARKS.md` §17.
+
+## 19. Boss-mode promotion of `policy11`
+
+The real simulator is the local engine with Cynthia's battle policy enabled, so
+`tools/official_bench.py --boss` was added to reproduce that condition
+headlessly. The harness passes `variant="policy"` to `runner.run_battle` while
+`_BossConfiguredBot` pins the requested roster config. A smoke check showed
+`public_canonical` dropping from 100% non-boss to 80% boss on seeds 0–4.
+
+On 500 seeds × the two published rosters (`public_canonical` and Giratina
+`troll`), `policy4`, `policy7`, `policy8`, `policy9` and `policy10` were
+identical at 67.6% / 59.2%, because all candidate-specific decisions are on
+speculative swap rows. Extending the same boss-mode test to all 28 rows changed
+the picture: `policy4` 63.95%, `policy7`/`policy8` 65.51%, `policy9` 64.09%, and
+`policy10` **65.69%**, with 252 wins gained and 9 lost and no
+public/Glaceon/Salamence/troll differences. The 200-seed holdout agreed
+(62.98% → 64.89%, 112 gains and 5 losses), so `policy10.py` was copied to
+`policy11.py` with only the status header changed and promoted to `policy.py`.
+The active pair is now `team5 + policy11`; `policy4` remains archived as the
+former active baseline. See `docs/BENCHMARKS.md` §22.

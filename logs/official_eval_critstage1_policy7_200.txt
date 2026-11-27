@@ -1,0 +1,12 @@
+troll                        172/200   86.00%  turns=11.73  fallbacks=  0  first_faint=slaking   14.6s
+public_canonical             187/200   93.50%  turns=11.33  fallbacks=  0  first_faint=slaking   13.6s
+offensive                    191/200   95.50%  turns=10.42  fallbacks=  0  first_faint=slaking   12.1s
+defensive                    168/200   84.00%  turns=12.13  fallbacks=  0  first_faint=slaking   21.2s
+speed                        193/200   96.50%  turns=11.16  fallbacks=  0  first_faint=slaking   14.1s
+status                       189/200   94.50%  turns=11.75  fallbacks=  0  first_faint=slaking   14.6s
+glaceon                      190/200   95.00%  turns=10.06  fallbacks=  0  first_faint=slaking   13.0s
+salamence                    193/200   96.50%  turns=11.10  fallbacks=  0  first_faint=slaking   13.7s
+glaceon_salamence            193/200   96.50%  turns= 9.61  fallbacks=  0  first_faint=slaking   13.3s
+glaceon_for_roserade_salamence 176/200   88.00%  turns=12.48  fallbacks=  0  first_faint=slaking   15.1s
+Wrote /home/phoenix/Projects/brainstrom projects/gauntlet-sim/logs/official_eval_critstage1_policy7_200.json
+OVERALL: 1852/2000 = 92.60%

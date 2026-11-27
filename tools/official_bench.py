@@ -7,13 +7,19 @@ local proxy in ``simulator/`` has been removed.
 It never reads or tunes against ``CynthiaXCustodia/variants_private/``.
 Publicly shipped variants and locally defined, intel-driven "what-if" variants
 (no legendaries/mythicals, Glaceon/Salamence swaps, crit-boosted RNG) are used
-only for robustness checks.
+only for robustness checks. ``--crit stageN`` shifts every move's crit-stage
+probability table by N stages (N=0 is normal, 1 and 2 are boosted) for both
+sides. These are sensitivity checks, not tuning targets.
 
 Example:
     python tools/official_bench.py --variants troll,public_canonical,offensive \
         --seeds 100 --out logs/official_eval.json
     python tools/official_bench.py --variants predictions \
         --seeds 50 --out logs/official_eval_predictions.json
+    python tools/official_bench.py --crit stage1 --seeds 0-199 \
+        --out logs/official_eval_critstage1.json
+    python tools/official_bench.py --boss --variants public_canonical,troll \
+        --seeds 0-499 --out logs/official_eval_boss_policy4.json
 """
 
 from __future__ import annotations
@@ -83,6 +89,7 @@ CUSTOM_SPEC = {
 
 PUBLISHED = {"troll": "policy.json", "public_bot": "public.json"}
 CRIT_BASE = [0.0625, 0.125, 0.25, 1.0 / 3.0, 0.5]
+TMP_CONFIG_STAGE = "mechanics_stage{n}.json"
 
 
 def resolve_input(path: str) -> Path:
@@ -153,15 +160,49 @@ class _ConfiguredBot(_OfficialCynthiaBot):
         super().__init__(variant=variant, config_path=self.overrides.get(variant, config_path))
 
 
+class _BossConfiguredBot(_OfficialCynthiaBot):
+    """Boss-mode CynthiaBot: keep the alias roster but pass variant='policy' to Battle.
+
+    The UI's /api/evaluate rewrites variant='public' to 'policy' whenever a
+    participant policy is loaded. runner.run_battle then gives Battle the
+    'policy' variant, which enables boss damage tuning, while launch_ui pins
+    CynthiaBot to the requested roster config. This class reproduces that split
+    headlessly: ``runner`` sees 'policy' (boss on), CynthiaBot loads the alias's
+    roster config, and no private-variant path is consulted.
+    """
+
+    overrides: dict[str, Path] = {}
+    alias: str = "public_canonical"
+
+    def __init__(self, variant: str = "policy", config_path=None):
+        super().__init__(variant=variant, config_path=self.overrides.get(self.alias, config_path))
+
+
 def set_crit_mode(mode: str) -> None:
-    """Point the engine at a mechanics.json with the requested crit probabilities."""
-    if mode == "normal":
+    """Point the engine at a mechanics.json with the requested crit probabilities.
+
+    ``stageN`` shifts the shipped crit-stage table left by N stages for both
+    sides: a stage-0 move uses probability ``base[N]`` and a stage-1 move uses
+    ``base[N+1]``, capped at the last entry. ``stage0`` is the normal table.
+    This leaves move data untouched and is written to a separate temp config so
+    it cannot overwrite the ``crit25``/``crit50`` floor-based modes.
+    """
+    if mode in ("normal", "stage0"):
         set_mechanics_path(None)
         get_mechanics(reload=True)
         return
-    if mode.startswith("crit"):
+    cfg = json.loads((SIM / "config" / "mechanics.json").read_text(encoding="utf-8"))
+    if mode.startswith("stage"):
+        offset = int(mode[5:])
+        if not 0 <= offset < len(CRIT_BASE):
+            raise ValueError(f"Crit stage offset out of range: {offset}")
+        base = cfg["crit_stage_probabilities"]
+        cfg["crit_stage_probabilities"] = [
+            base[min(i + offset, len(base) - 1)] for i in range(len(base))
+        ]
+        out_path = TMP_VARIANTS / TMP_CONFIG_STAGE.format(n=offset)
+    elif mode.startswith("crit"):
         p_base = float(mode[4:]) / 100.0
-        cfg = json.loads((SIM / "config" / "mechanics.json").read_text(encoding="utf-8"))
         cfg["crit_stage_probabilities"] = [
             min(1.0, p_base),
             min(1.0, max(p_base, 0.25)),
@@ -169,12 +210,13 @@ def set_crit_mode(mode: str) -> None:
             min(1.0, max(p_base, 2.0 / 3.0)),
             1.0,
         ]
-        TMP_VARIANTS.mkdir(parents=True, exist_ok=True)
-        TMP_CONFIG.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
-        set_mechanics_path(TMP_CONFIG)
-        get_mechanics(reload=True)
-        return
-    raise ValueError(f"Unknown crit mode: {mode}")
+        out_path = TMP_CONFIG
+    else:
+        raise ValueError(f"Unknown crit mode: {mode}")
+    TMP_VARIANTS.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(cfg, indent=2), encoding="utf-8")
+    set_mechanics_path(out_path)
+    get_mechanics(reload=True)
 
 
 def main() -> None:
@@ -188,9 +230,18 @@ def main() -> None:
         help="Comma-separated benchmark variant aliases",
     )
     ap.add_argument("--seeds", default="0-99", help="Seed spec, e.g. 0-99 or 1,3,7")
-    ap.add_argument("--crit", default="normal", help="normal, crit25, crit50, ...")
+    ap.add_argument(
+        "--crit",
+        default="normal",
+        help="normal, stage0/stage1/stage2 (+N crit stages for both sides), crit25, crit50, ...",
+    )
     ap.add_argument("--out", default="", help="Write detailed JSON results here")
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument(
+        "--boss",
+        action="store_true",
+        help="Force runner's battle variant to 'policy' (Cynthia boss mode) while keeping each alias roster",
+    )
     ap.add_argument(
         "--list-variants",
         action="store_true",
@@ -234,7 +285,11 @@ def main() -> None:
 
     overrides, prediction_metadata = build_variant_configs()
     _ConfiguredBot.overrides = overrides
-    runner.CynthiaBot = _ConfiguredBot
+    _BossConfiguredBot.overrides = overrides
+    if args.boss:
+        runner.CynthiaBot = _BossConfiguredBot
+    else:
+        runner.CynthiaBot = _ConfiguredBot
     set_crit_mode(args.crit)
 
     variants: list[str] = []
@@ -263,9 +318,12 @@ def main() -> None:
         faints: Counter[str] = Counter()
         fallbacks: Counter[str] = Counter()
         per_seed: list[dict] = []
+        if args.boss:
+            _BossConfiguredBot.alias = variant
+        battle_variant = "policy" if args.boss else variant
         for seed in seeds:
             res = runner.run_battle(
-                team, seed=seed, variant=variant, policy=(monitored if policy else None)
+                team, seed=seed, variant=battle_variant, policy=(monitored if policy else None)
             )
             if "error" in res:
                 raise SystemExit(f"Battle error in {variant} seed {seed}: {res['errors']}")
@@ -297,6 +355,8 @@ def main() -> None:
         n = len(seeds)
         summary = {
             "variant": variant,
+            "battle_variant": battle_variant,
+            "boss_mode": bool(args.boss),
             "seeds": n,
             "wins": wins,
             "win_rate_pct": round(100.0 * wins / n, 2) if n else 0.0,
@@ -328,6 +388,7 @@ def main() -> None:
         "policy": None if args.no_policy else str(policy_path),
         "policy_check": chk,
         "crit_mode": args.crit,
+        "boss_mode": bool(args.boss),
         "seed_spec": args.seeds,
         "prediction_source": prediction_metadata["csv"],
         "prediction_note": prediction_metadata["note"],

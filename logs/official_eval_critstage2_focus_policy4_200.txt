@@ -1,0 +1,6 @@
+public_canonical             185/200   92.50%  turns=10.51  fallbacks=  0  first_faint=slaking   13.3s
+pred_espeon_for_roserade     154/200   77.00%  turns=11.30  fallbacks=  0  first_faint=slaking   12.8s
+pred_infernape_for_lucario   138/200   69.00%  turns=11.21  fallbacks=  0  first_faint=slaking   13.0s
+pred_alt_core                111/200   55.50%  turns=11.55  fallbacks=  0  first_faint=slaking   13.5s
+Wrote /home/phoenix/Projects/brainstrom projects/gauntlet-sim/logs/official_eval_critstage2_focus_policy4_200.json
+OVERALL: 588/800 = 73.50%

@@ -33,8 +33,9 @@ python tools/official_bench.py --variants public_canonical,predictions \
 
 ## 100-seed official-engine screen
 
-Active submission `team5 + policy4`; `troll` excluded, matching private-style
-scoring. Logs: `logs/official_eval_predictions_50.json` and
+Active submission at the time was `team5 + policy4` (now `team5 + policy11`);
+`troll` excluded, matching private-style scoring. Logs:
+`logs/official_eval_predictions_50.json` and
 `logs/official_eval_predictions_holdout50.json`.
 
 | Variant | Seeds 0–49 | Seeds 50–99 | Combined |
@@ -63,4 +64,6 @@ The stable high rows are Togekiss-for-Milotic, Umbreon-for-Spiritomb,
 Tentacruel-for-Milotic, Dragonite-for-Garchomp, and Lapras-for-Milotic. The
 stable low rows are Espeon-for-Roserade, Infernape-for-Lucario, and the
 first-choice/all-swaps scenario. These are robustness checks for the finalized
-team, not a reason to change `team5` or `policy4` without real-simulator logs.
+team and did not change `team5`. Boss-mode replay of these speculative rows did
+later provide the evidence that promoted `policy10`'s body as `policy11`; see
+`BENCHMARKS.md` §22.

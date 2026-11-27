@@ -1,8 +1,11 @@
-"""Curated Gen 4 battle policy for Cynthia's Gauntlet.
+"""Active submission policy: policy10 logic, promoted after boss-mode evidence.
 
-Self-contained: no imports, no file/network access, no hidden-state assumptions.
-Uses exact Lv50 damage floors, full type chart, speed tiers, priority, and
-selective switching based only on the public observation.
+This is policy10 unchanged except for this status header. It adds policy9's
+exact opponent-speed lookup to policy8's guarded Espeon/Garchomp switches.
+Promotion followed 500 seeds x 28 boss-mode variants (65.69% vs policy4 63.95%)
+and a 200-seed holdout (64.89% vs 62.98%), with no regressions on public,
+Glaceon, Salamence, or troll rows. Self-contained: no imports, no file/network
+access, and no hidden-state assumptions. Uses only the public observation.
 """
 OPP_STATS = {
     "abomasnow":(165,112,95,112,105,80), "absol":(140,150,80,95,80,95), "aerodactyl":(155,125,85,80,95,150), "aggron":(145,130,200,80,80,70),
@@ -220,6 +223,16 @@ def _speed(mon):
     return spe
 
 
+def _opp_speed(opp, opp_stats, opp_stages):
+    # Opponent observations omit raw stats, so use the exact species lookup.
+    spe = float(opp_stats.get("spe") or 100)
+    spe *= _stage((opp_stages or {}).get("speed", 0))
+    status = str(opp.get("status") or "").lower()
+    if status in ("par", "paralysis", "paralyzed"):
+        spe *= 0.25
+    return spe
+
+
 def _opp_stats(opp):
     species = str(opp.get("species") or "").lower()
     tuple_stats = OPP_STATS.get(species)
@@ -402,7 +415,7 @@ def _switch_score(mon, opp, opp_stats, opp_stages, forced):
     incoming = _incoming_fraction(opp, opp_stats, opp_stages, mon)
     max_hp = max(1.0, float(mon.get("max_hp") or 100))
     hp_frac = float(mon.get("current_hp") or 0) / max_hp
-    faster = _speed(mon) > _speed(opp)
+    faster = _speed(mon) > _opp_speed(opp, opp_stats, opp_stages)
 
     score = best_frac * 100.0 - incoming * 100.0 * 0.85
     score += hp_frac * 25.0 + (max_hp / 200.0) * 8.0
@@ -418,6 +431,115 @@ def _switch_score(mon, opp, opp_stats, opp_stages, forced):
         score += 500.0  # any healthy candidate beats a faint
     return score
 
+
+
+# (opponents, our active species, target species, own HP below, opponent
+# remaining at least, stay if best fraction >=, target must survive,
+# target must OHKO at min roll, forced survival move list)
+_TACTICAL_RULES = (
+    (("espeon",), ("slaking",), ("weavile", "sneasel"), 1.01, 0, 1.0, True, False, None),
+    (("garchomp",), ("alakazam",), ("weavile", "swinub", "sneasel"), 0.60, 3, 1.01, True, True, ("earthquake",)),
+)
+
+_TACTICAL_FALLBACK = {
+    "espeon": ("psychic", "shadow-ball", "signal-beam"),
+    "garchomp": ("earthquake", "dragon-claw", "stone-edge", "brick-break"),
+}
+
+
+def _max_incoming_fraction(opp, opp_stats, opp_stages, target, forced_moves=None):
+    """Worst non-crit hit from the opponent as a fraction of target HP."""
+    t_stats = target.get("stats") or _opp_stats(target)
+    t_stages = target.get("stat_stages") or {}
+    t_types = _team_types(target)
+    target_hp = max(1.0, float(target.get("current_hp") or 0))
+    species = str(opp.get("species") or "").lower()
+    infos = []
+    if forced_moves:
+        for ident in forced_moves:
+            infos.append(_info({"identifier": ident}))
+    else:
+        for move in opp.get("known_moves") or []:
+            info = _info(move)
+            if int(info.get("power") or 0) > 0:
+                infos.append(info)
+        if not infos:
+            for ident in _TACTICAL_FALLBACK.get(species, ()):
+                infos.append(_info({"identifier": ident}))
+        if not infos:
+            for dtype in _team_types(opp):
+                for category in ("physical", "special"):
+                    infos.append({"type": dtype, "category": category, "power": 95, "accuracy": 100, "priority": 0, "crit": 0})
+    best = 0.0
+    for info in infos:
+        d = _damage(opp_stats, opp_stages, _team_types(opp), opp.get("status"), t_stats, t_stages, t_types, info, 100)
+        if d > best:
+            best = d
+    return best / target_hp
+
+
+def _target_can_ohko(mon, opp, opp_stats, opp_stages, opp_hp):
+    """True when a PP-positive move KOs at the minimum damage roll."""
+    m_stats = mon.get("stats") or _opp_stats(mon)
+    m_stages = mon.get("stat_stages") or {}
+    m_types = _team_types(mon)
+    d_types = _team_types(opp)
+    for move in mon.get("moves") or []:
+        if int(move.get("pp") or 0) <= 0:
+            continue
+        info = _info(move)
+        if int(info.get("power") or 0) <= 0:
+            continue
+        d = _damage(m_stats, m_stages, m_types, mon.get("status"), opp_stats, opp_stages, d_types, info, 85)
+        if d >= opp_hp:
+            return True
+    return False
+
+
+def _tactical_switch(active, opp, bench_map, switch_actions, turn,
+                     last_switch_turn, state_remaining, best_frac,
+                     opp_stats, opp_stages, opp_hp):
+    """Narrow, damage-guarded switches; leave the rest of policy4 untouched."""
+    if not switch_actions or turn - last_switch_turn < 2:
+        return None, last_switch_turn
+    a = str(active.get("species") or "").lower()
+    o = str(opp.get("species") or "").lower()
+    if not a or not o:
+        return None, last_switch_turn
+
+    cur = float(active.get("current_hp") or 0)
+    mx = max(1.0, float(active.get("max_hp") or 1))
+    remaining = int(state_remaining or 0)
+
+    for opponents, actives, targets, hp_below, min_remaining, stay_frac, need_survive, need_ohko, survival_moves in _TACTICAL_RULES:
+        if o not in opponents or a not in actives:
+            continue
+        if cur >= mx * hp_below or remaining < min_remaining:
+            continue
+        if best_frac >= stay_frac:
+            continue
+
+        best = None
+        best_score = -1e9
+        for act in switch_actions:
+            mon = bench_map.get(int(act.get("index", -1)))
+            if not mon:
+                continue
+            if str(mon.get("species") or "").lower() not in targets:
+                continue
+            if float(mon.get("current_hp") or 0) <= 0:
+                continue
+            if need_survive and _max_incoming_fraction(opp, opp_stats, opp_stages, mon, survival_moves) >= 1.0:
+                continue
+            if need_ohko and not _target_can_ohko(mon, opp, opp_stats, opp_stages, opp_hp):
+                continue
+            score = _switch_score(mon, opp, opp_stats, opp_stages, False)
+            if score > best_score:
+                best_score = score
+                best = act
+        if best is not None:
+            return best, turn
+    return None, last_switch_turn
 
 def choose_move(state):
     global _last_switch_turn, _switch_streak
@@ -479,6 +601,15 @@ def choose_move(state):
                 best_score = score
                 best_frac = frac
                 best_move_action = act
+
+        tactical, tactical_turn = _tactical_switch(
+            active, opp, bench_map, switch_actions, turn, _last_switch_turn,
+            state.get("opponent_remaining_count") or 0, best_frac,
+            opp_stats, opp_stages, opp_hp
+        )
+        if tactical is not None:
+            _last_switch_turn = tactical_turn
+            return tactical
 
         # Proactive switch: only when walled or about to be KO'd, and never
         # two turns in a row (protects against the 200-turn stall loss).

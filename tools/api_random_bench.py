@@ -138,6 +138,10 @@ def main() -> None:
     arms: dict[str, tuple[str, str]] = {
         "team2_policy2": ("versions/teams/team2.json", "versions/policies/policy2.py"),
         "team5_policy4": ("versions/teams/team5.json", "policy4.py"),
+        "team5_policy7": ("versions/teams/team5.json", "policy7.py"),
+        "team5_policy8": ("versions/teams/team5.json", "policy8.py"),
+        "team5_policy9": ("versions/teams/team5.json", "policy9.py"),
+        "team5_policy10": ("versions/teams/team5.json", "policy10.py"),
         "team6_policy4": ("team6.json", "policy4.py"),
         "team12_policy4": ("versions/teams/team12.json", "policy4.py"),
         "team15_policy4": ("versions/teams/team15.json", "policy4.py"),

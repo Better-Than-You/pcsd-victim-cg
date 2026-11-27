@@ -10,11 +10,11 @@
 `save_log.sh` copies a log and names it `log<seed>_<policy#>_<team#>.txt`. The seed is always parsed from the log's `Seed:` line; it cannot be passed by hand. Only the submission numbers are optional arguments:
 
 ```bash
-./save_log.sh ~/Downloads/log.txt        # policy 4 / team 5
+./save_log.sh ~/Downloads/log.txt        # policy 11 / team 5
 ./save_log.sh ~/Downloads/log.txt 3 3    # explicit older numbered submission
 ```
 
-If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 4 / team 5, matching the active submission.
+If the log has no `Seed:` line, the script errors instead of guessing. Defaults are policy 11 / team 5, matching the active submission.
 
 To classify a batch quickly:
 
@@ -37,7 +37,14 @@ python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
 python tools/official_bench.py --team versions/teams/team5.json --variants public_canonical,salamence --seeds 0-99 --out logs/team5_check.json
 python tools/official_bench.py --list-variants
 python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99 --out logs/official_eval_predictions_100.json
+python tools/official_bench.py --boss --policy policy.py --variants public_canonical,troll --seeds 0-499 --out logs/official_eval_boss_policy_500.json
 ```
+
+`--boss` reproduces the real-simulator condition headlessly: `runner.run_battle`
+receives `variant="policy"` so `Battle` enables boss mode, while `_BossConfiguredBot`
+loads the alias's roster config. The two fair public rosters for this check are
+`public_canonical` and `troll` (the published Giratina team). Troll is still
+excluded from private-style selection.
 
 The `predictions` group expands the speculative `pred_*` aliases generated from
 `data/swap_predictions.csv`. It is not confirmed hidden intel; see

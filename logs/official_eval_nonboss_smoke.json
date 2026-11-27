@@ -1,0 +1,96 @@
+{
+  "team": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/team.json",
+  "team_cost": 40,
+  "policy": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/policy4.py",
+  "policy_check": {
+    "valid": true,
+    "errors": [],
+    "latencies_ms": [
+      69.65,
+      1.0,
+      0.65
+    ],
+    "max_latency_ms": 69.65
+  },
+  "crit_mode": "normal",
+  "boss_mode": false,
+  "seed_spec": "0-4",
+  "prediction_source": "/home/phoenix/Projects/brainstrom projects/gauntlet-sim/data/swap_predictions.csv",
+  "prediction_note": "Speculative user-provided swap predictions; not confirmed hidden intel. Never tune against variants_private/.",
+  "prediction_aliases": [
+    "pred_alakazam_for_roserade",
+    "pred_alt_core",
+    "pred_bronzong_for_spiritomb",
+    "pred_dragonite_for_garchomp",
+    "pred_dusknoir_for_spiritomb",
+    "pred_electivire_for_lucario",
+    "pred_espeon_for_roserade",
+    "pred_first_choice_core",
+    "pred_gallade_for_lucario",
+    "pred_gengar_for_roserade",
+    "pred_infernape_for_lucario",
+    "pred_lapras_for_milotic",
+    "pred_salamence_for_garchomp",
+    "pred_tentacruel_for_milotic",
+    "pred_togekiss_for_gastrodon",
+    "pred_togekiss_for_milotic",
+    "pred_umbreon_for_spiritomb",
+    "pred_vaporeon_for_milotic"
+  ],
+  "prediction_skipped": [],
+  "overall_win_rate_pct": 100.0,
+  "variants": {
+    "public_canonical": {
+      "variant": "public_canonical",
+      "battle_variant": "public_canonical",
+      "boss_mode": false,
+      "seeds": 5,
+      "wins": 5,
+      "win_rate_pct": 100.0,
+      "avg_turns_in_wins": 13.0,
+      "first_faints_a": [
+        [
+          "slaking",
+          5
+        ]
+      ],
+      "policy_fallbacks": {},
+      "policy_calls": 83,
+      "elapsed_s": 0.94,
+      "loss_seeds": [],
+      "loss_reasons": {},
+      "per_seed": [
+        {
+          "seed": 0,
+          "result": "win",
+          "turns": 10,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 1,
+          "result": "win",
+          "turns": 14,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 2,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 3,
+          "result": "win",
+          "turns": 11,
+          "reason": "all_opponents_fainted"
+        },
+        {
+          "seed": 4,
+          "result": "win",
+          "turns": 15,
+          "reason": "all_opponents_fainted"
+        }
+      ]
+    }
+  }
+}

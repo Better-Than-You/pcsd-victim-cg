@@ -1,31 +1,40 @@
 # Consolidated findings — 2026-11-27
 
 This is the single index of what the project has learned. The finalized
-submission is now `team.json` = `team5` and `policy.py` = `policy4`. Detailed
+submission is now `team.json` = `team5` and `policy.py` = `policy11` (policy10
+logic with a corrected status header). Detailed
 tables stay in `BENCHMARKS.md`, `TEAM_LIBRARY.md`, `PROGRESSION.md`,
 `LOG_ANALYSIS.md`, `POLICY_DESIGN.md`, `EVALUATION_GUIDE.md`, and the speculative
 `SWAP_PREDICTIONS.md`.
 
 ## 1. Bottom line
 
-- The active pair is **`team5 + policy4`**: Slaking / Weavile / Alakazam /
-  Sneasel / Ralts / Swinub, 40 points. The user finalized this pair after the
-  real-simulator comparison and prediction screen; `team6` remains archived as
-  the Haunter anti-Lucario experiment.
+- The active pair is **`team5 + policy11`**: Slaking / Weavile / Alakazam /
+  Sneasel / Ralts / Swinub, 40 points. The team was finalized after the
+  real-simulator comparison; `policy11` was promoted later after boss-mode
+  replay. `team6` remains archived as the Haunter anti-Lucario experiment.
+- `policy11` is `policy10` with only the status header changed. Under
+  `--boss`, it scores **65.69%** over 500 seeds × 28 variants versus `policy4`
+  **63.95%**, and **64.89%** versus **62.98%** on holdout seeds 500–699.
+  Combined across 700 seeds: 65.46% versus 63.67%, with no regressions on
+  public/Glaceon/Salamence/troll rows.
 - On the real simulator **with Cynthia's battle policy enabled** over 500
   combined public ± Giratina-Altered iterations: `team2 + policy2` **64.4%**,
   `team5 + policy4` **69.2%**, `team6 + policy4` **64.2%**.
 - The older **91.8%** figure for `team2` came from a run where Cynthia's battle
   policy was not set. It is retired as a performance claim.
 - Locally, on the official engine and randomized API with boss mode off,
-  `team5 + policy4` is the strongest generalized pair: **92.88%** mean across
-  five public-derived rosters, worst row **82.8%**. `team6 + policy4` is
-  **86.28%** mean there.
-- No policy after `policy4` improved results. `policy5` and `policy6` are
-  rejected and archived.
+  `team5 + policy4` remains the strongest historical generalized pair:
+  **92.88%** mean across five public-derived rosters, worst row **82.8%**.
+  `team6 + policy4` is **86.28%** mean there. `policy11`'s non-boss
+  official-engine gain was small; its promotion came from boss-mode replay.
+- `policy5` and `policy6` are rejected and archived. `policy7`, `policy8` and
+  `policy9` remain unpromoted candidates; `policy10`'s body was promoted as
+  `policy11` after boss-mode replay.
 - The user-supplied swap CSV is stored at `data/swap_predictions.csv` and is
   **prediction-only**. Generated `pred_*` variants scored 52–99% over 100 seeds;
-  none justifies changing the finalized pair without real-simulator evidence.
+  they did not justify changing the team. Boss-mode replay of those rows did
+  provide the evidence that promoted `policy10`'s body as `policy11`.
 
 ## 2. The UI/API discrepancy is a variant-string trap
 
@@ -121,6 +130,47 @@ Randomized 500-seed API means over `public_canonical`, `salamence`, `glaceon`,
 The specialists win their target rows but lose generality: `team15`/`team17`
 are strong into Salamence, `team16` is strong into
 `glaceon_for_roserade_salamence`, but neither beats `team5` overall.
+
+A crit-stage sensitivity screen (`--crit stageN`, 200 seeds × ten variants,
+`team5`) moved `policy4` from 90.85% at normal odds to 92.65% at +1 stage and
+93.70% at +2 stages, with zero fallbacks. Only `night-slash`, `shadow-claw` and
+Garchomp's `stone-edge` start above stage 0. `policy7` was effectively identical
+on that set, but on the four prediction rows where it actually differs it stayed
+ahead at every stage: 75.00% / 80.00% / 80.62% versus `policy4`'s 60.12% /
+69.50% / 73.50%. This is a mechanics check, not promotion evidence; see
+`BENCHMARKS.md` §19.
+
+`policy8` tested two refinements to those switches: HP/KO guards on Espeon,
+survival/OHKO guards on Garchomp, and `_switch_score` candidate selection. A
+direct Infernape → Alakazam switch was tried first and rejected — the free
+switch-in attack lets a crit OHKO Alakazam before it can move, which cost two
+wins on `pred_alt_core`. With that rule removed, `policy8` matches `policy7`
+exactly on 100 seeds × 28 variants, normal/stage1/stage2 200-seed focus rows,
+and a 200-seed holdout focus. The guards are robustness-only, not a measured
+win-rate gain; see `BENCHMARKS.md` §20 and `POLICY_DESIGN.md` §`policy8 candidate`.
+
+The isolated opponent-speed lookup from the rejected `policy6` was tested as
+`policy9` (on `policy4`) and `policy10` (on `policy8`). Over 500 seeds × 28
+variants it adds 0.08 points to `policy4` (84.81% → 84.89%) and 0.07 points to
+`policy8` (86.89% → 86.96%), with gains on Bronzong, first-choice-core and
+Togekiss-for-Milotic rows and one loss on Lapras-for-Milotic. A 200-seed holdout
+adds two gains and one loss per pair (13 wins gained, 2 lost over seeds 0–699),
+so the direction is repeatable but tiny and prediction-heavy; neither candidate
+was promoted from non-boss evidence. `policy10`'s body was promoted later as
+`policy11` after boss-mode replay. See `BENCHMARKS.md` §§21–22.
+
+`official_bench.py --boss` now replays the real simulator's Cynthia-policy mode
+headlessly. On 500 seeds × `public_canonical` + published Giratina `troll`, all
+five policies produce identical results: 67.6% public, 59.2% troll, 63.4%
+combined, with zero per-seed differences. That is expected because every
+candidate-specific decision so far is on speculative swap rows, not on those
+two rosters. Across 500 seeds × all 28 rows, `policy10` leads at 65.69% versus
+`policy4` 63.95%; `policy7`/`policy8` are 65.51% and `policy9` is 64.09%. That
+is 252 wins gained and 9 lost for `policy10`, with every gain on a speculative
+swap row and no public/Glaceon/Salamence/troll differences. The 200-seed holdout
+agrees at 64.89% versus 62.98% (112 gains, 5 losses), so `policy10` was promoted
+as `policy11` and `policy.py` now uses that logic. Across 700 seeds × 28
+variants, `policy4` is 63.67% and `policy11` is 65.46%. See `BENCHMARKS.md` §22.
 
 ## 6. Exact-damage findings
 
@@ -259,13 +309,28 @@ Validate any team with `tools/official_bench.py` before considering it.
   `logs/official_eval_predictions_50.json` and
   `logs/official_eval_predictions_holdout50.json`.
 
-## 12. Reproduce
+## 12. Knowledge graph retrieval
+
+The AST-only graph is useful for traversal but bare symbol labels do not explain
+what a node does. `tools/annotate_graph.py` now adds short `attributes` to the
+high-signal policy/harness nodes, seven curated context nodes (submission
+pair, boss mode, promotion bar, prediction rows, graph scope, speed fix, switch
+rules), and a `__doc__` attribute for every local Python function node. The
+docstring sorts first in `graphify query`'s node info; functions without one
+are marked explicitly. `graphify query` searches and displays those attributes,
+so an agent can triage a node without reading the whole file. The visual
+`graph.html` is regenerated after annotation. Current graph: 562 nodes, 1298
+edges, 28 communities. Details and refresh commands are in
+`docs/KNOWLEDGE_GRAPH.md`.
+
+## 13. Reproduce
 
 ```bash
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --variants public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence --seeds 0-49
 python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99
 python tools/api_random_bench.py --seeds 500 --seed-base 20261127
+python tools/official_bench.py --boss --seeds 0-499
 ```
 
 Omit `troll` from `--variants` for private-style scoring. Full screens and logs
