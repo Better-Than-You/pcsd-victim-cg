@@ -140,6 +140,14 @@ ahead at every stage: 75.00% / 80.00% / 80.62% versus `policy4`'s 60.12% /
 69.50% / 73.50%. This is a mechanics check, not promotion evidence; see
 `BENCHMARKS.md` §19.
 
+The finalized `team5 + policy11` pair was later screened for 1000 seeds on all
+27 non-troll, non-boss variants: nine published/custom rosters plus all 18
+speculative `pred_*` rows. Combined win rate is 87.70% at normal crits, 89.02%
+at stage 1, and 89.09% at stage 2, with zero policy fallbacks. The
+published/custom subset holds 92.18% / 93.48% / 93.88%; the `pred_*` subset is
+85.47% / 86.79% / 86.70%. The README has the full per-variant table and
+`BENCHMARKS.md` §23 has the logs and caveats.
+
 `policy8` tested two refinements to those switches: HP/KO guards on Espeon,
 survival/OHKO guards on Garchomp, and `_switch_score` candidate selection. A
 direct Infernape → Alakazam switch was tried first and rejected — the free

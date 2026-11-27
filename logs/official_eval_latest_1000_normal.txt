@@ -1,0 +1,29 @@
+public_canonical             935/1000   93.50%  turns=12.02  fallbacks=  0  first_faint=slaking   18.3s
+offensive                    963/1000   96.30%  turns=10.72  fallbacks=  0  first_faint=slaking   15.9s
+defensive                    825/1000   82.50%  turns=12.68  fallbacks=  0  first_faint=slaking   27.8s
+speed                        937/1000   93.70%  turns=12.15  fallbacks=  0  first_faint=slaking   18.6s
+status                       900/1000   90.00%  turns=12.31  fallbacks=  0  first_faint=slaking   19.6s
+glaceon                      966/1000   96.60%  turns=10.33  fallbacks=  0  first_faint=slaking   18.4s
+salamence                    949/1000   94.90%  turns=12.17  fallbacks=  0  first_faint=slaking   19.5s
+glaceon_salamence            985/1000   98.50%  turns= 9.97  fallbacks=  0  first_faint=slaking   18.6s
+glaceon_for_roserade_salamence 836/1000   83.60%  turns=13.51  fallbacks=  0  first_faint=slaking   20.8s
+pred_alakazam_for_roserade   726/1000   72.60%  turns=12.10  fallbacks=  0  first_faint=slaking   20.5s
+pred_alt_core                729/1000   72.90%  turns=11.83  fallbacks=  0  first_faint=slaking   18.7s
+pred_bronzong_for_spiritomb  967/1000   96.70%  turns=11.03  fallbacks=  0  first_faint=slaking   19.9s
+pred_dragonite_for_garchomp  978/1000   97.80%  turns=11.86  fallbacks=  0  first_faint=slaking   20.5s
+pred_dusknoir_for_spiritomb  926/1000   92.60%  turns=11.81  fallbacks=  0  first_faint=slaking   20.4s
+pred_electivire_for_lucario  879/1000   87.90%  turns=12.59  fallbacks=  0  first_faint=slaking   21.2s
+pred_espeon_for_roserade     770/1000   77.00%  turns=13.03  fallbacks=  0  first_faint=weavile   20.4s
+pred_first_choice_core       640/1000   64.00%  turns=11.58  fallbacks=  0  first_faint=slaking   18.3s
+pred_gallade_for_lucario     925/1000   92.50%  turns=12.73  fallbacks=  0  first_faint=slaking   19.1s
+pred_gengar_for_roserade     713/1000   71.30%  turns=11.80  fallbacks=  0  first_faint=slaking   19.1s
+pred_infernape_for_lucario   643/1000   64.30%  turns=12.23  fallbacks=  0  first_faint=slaking   21.9s
+pred_lapras_for_milotic      943/1000   94.30%  turns=12.64  fallbacks=  0  first_faint=slaking   20.1s
+pred_salamence_for_garchomp  937/1000   93.70%  turns=12.05  fallbacks=  0  first_faint=slaking   19.9s
+pred_tentacruel_for_milotic  924/1000   92.40%  turns=11.65  fallbacks=  0  first_faint=slaking   20.4s
+pred_togekiss_for_gastrodon  774/1000   77.40%  turns=10.74  fallbacks=  0  first_faint=slaking   17.8s
+pred_togekiss_for_milotic    976/1000   97.60%  turns=10.53  fallbacks=  0  first_faint=slaking   16.6s
+pred_umbreon_for_spiritomb   986/1000   98.60%  turns=10.75  fallbacks=  0  first_faint=slaking   19.9s
+pred_vaporeon_for_milotic    948/1000   94.80%  turns=11.11  fallbacks=  0  first_faint=slaking   18.2s
+Wrote /home/phoenix/Projects/brainstrom projects/gauntlet-sim/logs/official_eval_latest_1000_normal.json
+OVERALL: 23680/27000 = 87.70%

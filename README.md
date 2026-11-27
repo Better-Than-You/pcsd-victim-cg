@@ -50,6 +50,63 @@ It stays around 1 ms per turn after warm-up, far below the 1-second limit. The l
 
 ## Results
 
+### Latest submission and 1000-seed non-boss validation
+
+As of 2026-11-28, the active submission is `team.json` + `policy.py`:
+
+| Artifact | Latest version | What it is |
+|---|---|---|
+| `team.json` | `team5` | Generalized priority core, Slaking lead, 40/40 points, official validator legal |
+| `policy.py` | `policy11` | Promoted body of `policy10` with a corrected status header; import-free and AST-safe |
+| Team mirror | `team5.json` | Numbered mirror of the active team |
+| Policy mirror | `policy11.py` | Numbered mirror of the active policy |
+| Archive | `versions/policies/policy11.py` | Numbered archived active policy |
+| Official check | passing | `python -m engine.policy --check` reports `"valid": true` with no fallback calls in these runs |
+
+The table below is the current submission on **1000 seeds per variant**, with **boss mode off** and **`troll` excluded**. It covers all nine non-troll published/custom rosters plus all 18 speculative `pred_*` what-if rosters from `data/swap_predictions.csv`. Each cell is a win rate over 1000 battles.
+
+| Variant | Normal crits | Stage 1 crits | Stage 2 crits |
+|---|---:|---:|---:|
+| `public_canonical` | 93.50% | 94.30% | 92.00% |
+| `offensive` | 96.30% | 95.90% | 92.70% |
+| `defensive` | 82.50% | 84.40% | 94.00% |
+| `speed` | 93.70% | 95.10% | 94.60% |
+| `status` | 90.00% | 93.70% | 95.00% |
+| `glaceon` | 96.60% | 96.80% | 95.70% |
+| `salamence` | 94.90% | 95.50% | 93.50% |
+| `glaceon_salamence` | 98.50% | 98.10% | 98.60% |
+| `glaceon_for_roserade_salamence` | 83.60% | 87.50% | 88.80% |
+| `pred_alakazam_for_roserade` | 72.60% | 69.80% | 72.40% |
+| `pred_alt_core` | 72.90% | 69.70% | 66.00% |
+| `pred_bronzong_for_spiritomb` | 96.70% | 97.40% | 95.80% |
+| `pred_dragonite_for_garchomp` | 97.80% | 97.20% | 94.80% |
+| `pred_dusknoir_for_spiritomb` | 92.60% | 94.70% | 94.70% |
+| `pred_electivire_for_lucario` | 87.90% | 89.90% | 91.20% |
+| `pred_espeon_for_roserade` | 77.00% | 86.30% | 85.50% |
+| `pred_first_choice_core` | 64.00% | 65.70% | 68.00% |
+| `pred_gallade_for_lucario` | 92.50% | 92.20% | 94.40% |
+| `pred_gengar_for_roserade` | 71.30% | 77.80% | 78.30% |
+| `pred_infernape_for_lucario` | 64.30% | 66.20% | 70.60% |
+| `pred_lapras_for_milotic` | 94.30% | 93.30% | 93.10% |
+| `pred_salamence_for_garchomp` | 93.70% | 94.80% | 95.10% |
+| `pred_tentacruel_for_milotic` | 92.40% | 91.30% | 89.80% |
+| `pred_togekiss_for_gastrodon` | 77.40% | 87.20% | 87.40% |
+| `pred_togekiss_for_milotic` | 97.60% | 96.80% | 94.70% |
+| `pred_umbreon_for_spiritomb` | 98.60% | 97.50% | 96.80% |
+| `pred_vaporeon_for_milotic` | 94.80% | 94.40% | 92.00% |
+| **Published/custom mean** | **92.18%** | **93.48%** | **93.88%** |
+| **`pred_*` mean** | **85.47%** | **86.79%** | **86.70%** |
+| **Combined non-troll mean** | **87.70%** | **89.02%** | **89.09%** |
+
+Logs: `logs/official_eval_latest_1000_normal.json`, `logs/official_eval_latest_1000_stage1.json`, and `logs/official_eval_latest_1000_stage2.json`, with matching `.txt` summaries.
+
+Notes:
+
+- `pred_*` rows are prediction-only robustness checks, not confirmed hidden-variant intel.
+- The variant names are opponent rosters, not alternate submitted teams; the submitted team is always `team5`.
+- `--crit stageN` shifts the shared crit-probability table for both sides. `policy11` still scores moves using the shipped/base crit odds, so these rows measure sensitivity rather than a policy retune.
+- Policy fallbacks were zero in all three runs. Max observed policy latency was 20.69 ms at normal crits, 20.81 ms at stage 1, and 22.55 ms at stage 2.
+
 ### Real simulator, Cynthia battle policy enabled
 
 500 combined iterations across public and Giratina-Altered rosters:
@@ -98,6 +155,12 @@ cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 
 # Non-boss official-engine screen; omit troll for private-style scoring
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
+
+# Current-submission 1000-seed matrix: non-boss, no troll, what-if rows included
+VARIANTS=public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence,predictions
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --out logs/official_eval_latest_1000_normal.json
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --crit stage1 --out logs/official_eval_latest_1000_stage1.json
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --crit stage2 --out logs/official_eval_latest_1000_stage2.json
 
 # Speculative swap-prediction variants (not confirmed intel)
 python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99

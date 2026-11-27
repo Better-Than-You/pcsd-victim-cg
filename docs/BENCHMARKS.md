@@ -632,11 +632,64 @@ official policy check passes, and a promoted smoke run on seeds 0–9 matches
 `logs/official_eval_boss_holdout200_{policy4,policy10}.json`, and
 `logs/official_eval_boss_policy_promoted_smoke.json`.
 
+## 23. Current submission — 1000 seeds, non-boss, no troll, 27 variants
+
+The active pair is `team.json` + `policy.py` (`team5` + `policy11`). All three
+runs below use seeds 0–999, boss mode off, `troll` excluded, and the same 27
+variant aliases: nine non-troll published/custom rosters plus the 18 speculative
+`pred_*` rows from `data/swap_predictions.csv`. Each cell is 1000 battles.
+The official policy check passes and policy fallbacks are zero in all runs.
+
+| Variant | Normal | Stage 1 | Stage 2 |
+|---|---:|---:|---:|
+| `public_canonical` | 93.50% | 94.30% | 92.00% |
+| `offensive` | 96.30% | 95.90% | 92.70% |
+| `defensive` | 82.50% | 84.40% | 94.00% |
+| `speed` | 93.70% | 95.10% | 94.60% |
+| `status` | 90.00% | 93.70% | 95.00% |
+| `glaceon` | 96.60% | 96.80% | 95.70% |
+| `salamence` | 94.90% | 95.50% | 93.50% |
+| `glaceon_salamence` | 98.50% | 98.10% | 98.60% |
+| `glaceon_for_roserade_salamence` | 83.60% | 87.50% | 88.80% |
+| `pred_alakazam_for_roserade` | 72.60% | 69.80% | 72.40% |
+| `pred_alt_core` | 72.90% | 69.70% | 66.00% |
+| `pred_bronzong_for_spiritomb` | 96.70% | 97.40% | 95.80% |
+| `pred_dragonite_for_garchomp` | 97.80% | 97.20% | 94.80% |
+| `pred_dusknoir_for_spiritomb` | 92.60% | 94.70% | 94.70% |
+| `pred_electivire_for_lucario` | 87.90% | 89.90% | 91.20% |
+| `pred_espeon_for_roserade` | 77.00% | 86.30% | 85.50% |
+| `pred_first_choice_core` | 64.00% | 65.70% | 68.00% |
+| `pred_gallade_for_lucario` | 92.50% | 92.20% | 94.40% |
+| `pred_gengar_for_roserade` | 71.30% | 77.80% | 78.30% |
+| `pred_infernape_for_lucario` | 64.30% | 66.20% | 70.60% |
+| `pred_lapras_for_milotic` | 94.30% | 93.30% | 93.10% |
+| `pred_salamence_for_garchomp` | 93.70% | 94.80% | 95.10% |
+| `pred_tentacruel_for_milotic` | 92.40% | 91.30% | 89.80% |
+| `pred_togekiss_for_gastrodon` | 77.40% | 87.20% | 87.40% |
+| `pred_togekiss_for_milotic` | 97.60% | 96.80% | 94.70% |
+| `pred_umbreon_for_spiritomb` | 98.60% | 97.50% | 96.80% |
+| `pred_vaporeon_for_milotic` | 94.80% | 94.40% | 92.00% |
+| **Published/custom mean** | **92.18%** | **93.48%** | **93.88%** |
+| **`pred_*` mean** | **85.47%** | **86.79%** | **86.70%** |
+| **Combined non-troll mean** | **87.70%** | **89.02%** | **89.09%** |
+
+`--crit stageN` shifts crit odds for both sides while `policy11` keeps the
+shipped/base crit table in its scoring, so this is a sensitivity check, not a
+retune. `pred_*` rows are prediction-only robustness checks. Max policy latency
+was 20.69 ms / 20.81 ms / 22.55 ms for normal / stage1 / stage2. Logs:
+`logs/official_eval_latest_1000_normal.json`,
+`logs/official_eval_latest_1000_stage1.json`, and
+`logs/official_eval_latest_1000_stage2.json`, with matching `.txt` files.
+
 ## Reproducing
 
 ```bash
 cd CynthiaXCustodia && python -m engine.policy --check ../policy.py && cd ..
 python tools/official_bench.py --seeds 0-99 --out logs/official_eval.json
+VARIANTS=public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence,predictions
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --out logs/official_eval_latest_1000_normal.json
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --crit stage1 --out logs/official_eval_latest_1000_stage1.json
+python tools/official_bench.py --variants "$VARIANTS" --seeds 0-999 --crit stage2 --out logs/official_eval_latest_1000_stage2.json
 python tools/official_bench.py --variants public_canonical,offensive,defensive,speed,status,glaceon,salamence,glaceon_salamence,glaceon_for_roserade_salamence --seeds 0-499 --out logs/official_eval_team5_policy4_0_499.json
 python tools/official_bench.py --variants public_canonical,predictions --seeds 0-99 --out logs/official_eval_predictions_100.json
 python tools/official_bench.py --crit stage1 --seeds 0-199 --out logs/official_eval_critstage1_200.json
