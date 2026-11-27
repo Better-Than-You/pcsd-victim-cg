@@ -10,3 +10,6 @@ __pycache__/
 
 # Scratch copy left over from log triage
 temp
+
+# Local theming reference, not part of the public submission
+sample_README.md

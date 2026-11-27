@@ -155,11 +155,11 @@ The reason is the 40-point cap. Slaking (13) + Garchomp/Metagross (11) + Alakaza
 
 After the corrected real-simulator comparison, the user finalized `team5 +
 policy4`: Slaking / Weavile / Alakazam / Sneasel / Ralts / Swinub, 40 points.
-`versions/teams/team5.json` was copied back to `team.json` and mirrored as
-`team5.json`; `versions/teams/team_current.json` was also refreshed. `team6`
-remains archived at `versions/teams/team6.json` and `team6.json`, with its
+`versions/teams/team5.json` was copied back to `team.json`; `versions/teams/team_current.json` was also
+refreshed. `team6` remains archived at `versions/teams/team6.json`, with its
 local regression and 64.2% corrected real-simulator result preserved in the
-record. `save_log.sh` defaulted new logs to policy 4 / team 5 at the time and
+record. Numbered root copies were later removed; the root now holds only the
+active `team.json` and `policy.py`. `save_log.sh` defaulted new logs to policy 4 / team 5 at the time and
 now defaults to policy 11 / team 5 after §19.
 
 The user also supplied a swap-prediction CSV, moved unchanged to
@@ -188,7 +188,7 @@ speculative swap rows. Extending the same boss-mode test to all 28 rows changed
 the picture: `policy4` 63.95%, `policy7`/`policy8` 65.51%, `policy9` 64.09%, and
 `policy10` **65.69%**, with 252 wins gained and 9 lost and no
 public/Glaceon/Salamence/troll differences. The 200-seed holdout agreed
-(62.98% → 64.89%, 112 gains and 5 losses), so `policy10.py` was copied to
-`policy11.py` with only the status header changed and promoted to `policy.py`.
+(62.98% → 64.89%, 112 gains and 5 losses), so `versions/policies/policy10.py` was copied to
+`versions/policies/policy11.py` with only the status header changed and promoted to `policy.py`.
 The active pair is now `team5 + policy11`; `policy4` remains archived as the
 former active baseline. See `docs/BENCHMARKS.md` §22.

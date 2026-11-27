@@ -4,7 +4,7 @@ All archived files in `versions/teams/` were validated with the local proxy vali
 
 ## Submission team
 
-`team5.json` / `team.json` / `versions/teams/team5.json` / `versions/teams/team_current.json` — **cost 40/40, official-engine legal, finalized by the user**. Generalized priority core (Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub).
+`team.json` / `versions/teams/team5.json` / `versions/teams/team_current.json` — **cost 40/40, official-engine legal, finalized by the user**. `team.json` is the only team file at the repo root. Generalized priority core (Slaking/Weavile/Alakazam/Sneasel/Ralts/Swinub).
 
 | Slot | Species | Cost | Moves | Role |
 |---:|---|---:|---|---|
@@ -19,7 +19,7 @@ Slot 0 is fixed as Slaking, but Slaking is not locked out of in-battle switching
 
 ### Previous submission
 
-`team6.json` / `versions/teams/team6.json` — **cost 39/40, official-engine legal, archived**. Haunter anti-Lucario core (Slaking/Weavile/Alakazam/Haunter/Ralts/Swinub) promoted earlier after the seed 91557 loss log. Local screen regressed to 86.0% over 50 seeds × eight variants (Salamence 76% vs 96%; troll 60% vs 84%), and the corrected real-simulator run scored 64.2%. Superseded when the user finalized `team5`.
+`versions/teams/team6.json` — **cost 39/40, official-engine legal, archived**. Haunter anti-Lucario core (Slaking/Weavile/Alakazam/Haunter/Ralts/Swinub) promoted earlier after the seed 91557 loss log. Local screen regressed to 86.0% over 50 seeds × eight variants (Salamence 76% vs 96%; troll 60% vs 84%), and the corrected real-simulator run scored 64.2%. Superseded when the user finalized `team5`.
 
 ### Earlier submission
 

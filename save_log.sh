@@ -5,8 +5,8 @@
 # Usage:
 #   ./save_log.sh <logfile> [policy_num] [team_num]
 #
-#   policy_num  defaults to 11 (policy11.py / policy.py)
-#   team_num    defaults to 5  (team5.json / team.json)
+#   policy_num  defaults to 11 (versions/policies/policy11.py / policy.py)
+#   team_num    defaults to 5  (versions/teams/team5.json / team.json)
 #
 # Examples:
 #   ./save_log.sh ~/Downloads/log.txt

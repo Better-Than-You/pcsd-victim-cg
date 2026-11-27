@@ -79,8 +79,9 @@ comparable with `tools/official_bench.py` or the §15/§16 tables.
 `tools/api_random_bench.py` uses one reproducible randomized 500-seed list per
 variant (`seed_base=20261127`) and reuses it across arms. The endpoint itself
 does not randomize; the harness supplies the seed list. Older JSON logs still
-record historical root paths such as `team5.json`; those files are now archived
-under `versions/teams/`, which is where the harness points today.
+record historical root paths such as `team5.json`; those numbered copies were
+removed from the root and now live only under `versions/teams/` and
+`versions/policies/`, which is where the harness points today.
 
 ## 4. Real-simulator results
 

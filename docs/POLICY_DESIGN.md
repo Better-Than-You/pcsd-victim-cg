@@ -1,6 +1,6 @@
 # Policy design
 
-Submission: `policy.py` at the repo root; `versions/policies/policy11.py` is the identical numbered archive. `versions/policies/policy4.py` is the former active baseline and `versions/policies/policy2.py` is an older active version. It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes the official `python -m engine.policy --check`.
+Submission: `policy.py` is the only policy file at the repo root; `versions/policies/policy11.py` is the identical numbered archive. `versions/policies/policy4.py` is the former active baseline and `versions/policies/policy2.py` is an older active version. It defines only `choose_move(state)` plus private helpers and static tables. No imports, no I/O, no forbidden builtins; it passes the official `python -m engine.policy --check`.
 
 ## Observation contract
 
@@ -58,7 +58,7 @@ Proactive switching out of predicted super-effective hits was revisited on the o
 
 ## policy7 candidate — not promoted
 
-`policy7.py` is `policy4` plus two very narrow switches aimed only at the weak
+`versions/policies/policy7.py` is `policy4` plus two very narrow switches aimed only at the weak
 prediction rows. It is archived as a candidate; its rules were carried into
 `policy8`, `policy10` and `policy11`. `policy.py` now uses `policy11`.
 
@@ -81,9 +81,9 @@ at 90.0%. A 100-seed full sweep showed no regression outside those three rows.
 
 ## policy8 candidate — not promoted
 
-`policy8.py` is `policy7` with the same two switches rewritten as a small rule
-table with damage guards. It is archived as a candidate; `policy.py` remains
-`policy4`. The changes are:
+`versions/policies/policy8.py` is `policy7` with the same two switches rewritten as a small rule
+table with damage guards. It is archived as a candidate; `policy.py` uses
+`policy11`. The changes are:
 
 - Espeon/Slaking now targets Weavile or Sneasel only (Ralts' Psychic does just
   17–21%), skips the switch if Slaking already has an expected OHKO, and verifies
@@ -111,10 +111,10 @@ files.
 
 ## policy9 / policy10 candidates — policy10 body promoted as `policy11`
 
-`policy9.py` isolates `policy6`'s exact opponent-speed lookup without its
+`versions/policies/policy9.py` isolates `policy6`'s exact opponent-speed lookup without its
 rejected broad-switch changes. The only functional edits are a `_opp_speed()`
 helper and replacing `_speed(opp)` with that lookup in `_switch_score()`.
-`policy10.py` applies the same two edits on top of `policy8`.
+`versions/policies/policy10.py` applies the same two edits on top of `policy8`.
 
 On 100 seeds × 28 variants the lookup changes only three seeds: two losses
 become wins (`pred_bronzong_for_spiritomb`, `pred_first_choice_core`) and one
@@ -144,8 +144,8 @@ simulator's boss damage tuning.
 
 The 200-seed holdout agrees: `policy4` 62.98% → `policy10` 64.89%, with 112
 gains and 5 losses and no public/Glaceon/Salamence/troll changes. Across 700
-seeds × 28 variants the rates are 63.67% versus **65.46%**. `policy10.py` was
-therefore copied to `policy11.py` with only the status header changed and
+seeds × 28 variants the rates are 63.67% versus **65.46%**. `versions/policies/policy10.py` was
+therefore copied to `versions/policies/policy11.py` with only the status header changed and
 promoted to `policy.py`; the official check passes and a promoted smoke run
 matches `policy10` on seeds 0–9. `policy9`, `policy7` and `policy8` remain
 unpromoted candidate files, although their narrow rules are included in
@@ -153,9 +153,9 @@ unpromoted candidate files, although their narrow rules are included in
 
 ## policy11 — active submission
 
-`policy11.py` is `policy10.py` with a corrected status header only; every
-function body is byte-identical. It is mirrored as `policy.py` and
-`versions/policies/policy11.py`. It keeps `policy4`'s sub-85% accuracy penalty,
+`versions/policies/policy11.py` is `policy10.py` with a corrected status header only; every
+function body is byte-identical. It is archived there and active as `policy.py`.
+It keeps `policy4`'s sub-85% accuracy penalty,
 `policy8`'s guarded Espeon/Garchomp switches, and `policy9`/`policy10`'s exact
 opponent-speed lookup. Promotion was based on boss-mode replay, not on the
 prediction rows alone.

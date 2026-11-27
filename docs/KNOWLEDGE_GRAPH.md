@@ -17,6 +17,11 @@ The current graph has 562 nodes, 1298 edges, 28 communities, and the interactive
 OpenCode plugin at `~/.opencode/plugins/graphify.js` reminds the agent that the
 graph exists before the first shell command of a session.
 
+The index predates the root cleanup: it still contains nodes for the former root
+copies of the numbered policies. `tools/annotate_graph.py` now targets
+`versions/policies/` paths, so rerun the commands above to refresh the graph
+before relying on those nodes.
+
 ## What it covers
 
 - Python files at the repo root and in `tools/`, `findings/`, and

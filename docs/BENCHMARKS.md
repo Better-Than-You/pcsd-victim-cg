@@ -2,7 +2,7 @@
 
 Sections 1–8 are historical results from the removed local proxy engine. That reconstruction was **not** the real competition engine and its stat scaling differed from real logs; keep these tables only for provenance. The authoritative local results are the official-engine runs in §§9–13 and the speculative prediction screen in §17; §14 records the real simulator with Cynthia's battle policy enabled. The older 91.8% `team2` figure came from a run where Cynthia's battle policy was not set and is retired as a performance claim.
 
-Historical proxy variants: `public_canonical`, `policy` (Giratina-Altered), `offensive`, `defensive`, `speed`, `status`. `variants_private/` was never used. §17 adds speculative, user-predicted swap variants; they are robustness checks only.
+Historical proxy variants: `public_canonical`, `policy` (Giratina-Altered), `offensive`, `defensive`, `speed`, `status`. `variants_private/` was never used. §17 adds speculative, user-predicted swap variants; they are robustness checks only. Numbered candidates named below (`policy4.py`, `team5.json`, and so on) now live only in `versions/policies/` and `versions/teams/`; the repo root keeps the active `team.json` and `policy.py`.
 
 ## 1. Team screening — 50 seeds × 6 variants, curated policy
 

@@ -32,12 +32,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_GRAPH = ROOT / "graphify-out" / "graph.json"
 
 POLICY_FILES = (
-    "policy4.py",
-    "policy7.py",
-    "policy8.py",
-    "policy9.py",
-    "policy10.py",
-    "policy11.py",
+    "versions/policies/policy4.py",
+    "versions/policies/policy7.py",
+    "versions/policies/policy8.py",
+    "versions/policies/policy9.py",
+    "versions/policies/policy10.py",
+    "versions/policies/policy11.py",
 )
 
 DOC_ATTR = "__doc__"
@@ -155,34 +155,34 @@ POLICY_ROLES: dict[str, dict[str, str]] = {
 }
 
 FILE_MODULE_ROLES: dict[str, dict[str, str]] = {
-    "policy4.py": {
+    "versions/policies/policy4.py": {
         "role": "Former active reliability-tuned policy",
         "why": "Accuracy penalty baseline; superseded by policy11 after boss-mode replay.",
         "status": "archived",
     },
-    "policy7.py": {
+    "versions/policies/policy7.py": {
         "role": "policy4 plus two narrow switches",
         "why": "Repairs Espeon/Infernape prediction rows; narrow rules carried forward.",
         "status": "candidate",
     },
-    "policy8.py": {
+    "versions/policies/policy8.py": {
         "role": "policy7 switches with guards",
         "why": "Matches policy7 win-for-win; guarded rule table carried forward.",
         "status": "candidate",
     },
-    "policy9.py": {
+    "versions/policies/policy9.py": {
         "role": "policy4 plus exact opponent speed",
         "why": "Isolates policy6's speed fix; tiny non-boss gain, carried forward.",
         "status": "candidate",
     },
-    "policy10.py": {
+    "versions/policies/policy10.py": {
         "role": "policy8 plus exact opponent speed",
         "why": "Boss-mode winner; its body was promoted as policy11 with a header-only edit.",
         "status": "promoted-as-policy11",
     },
-    "policy11.py": {
-        "role": "Active submission policy",
-        "why": "policy10 body with corrected status header; mirrored as policy.py.",
+    "versions/policies/policy11.py": {
+        "role": "Active submission policy archive",
+        "why": "policy10 body with corrected status header; active copy is policy.py.",
         "status": "promoted",
     },
 }
@@ -239,7 +239,7 @@ CONCEPT_NODES: list[dict[str, Any]] = [
             "evidence": "Boss-mode 65.69% over 500 seeds x 28 variants and 64.89% on holdout; policy4 was 63.95%/62.98%.",
             "status": "policy.py is policy11; policy4 is archived.",
         },
-        "targets": [("policy11.py", "policy11.py"), ("tools/official_bench.py", "main()")],
+        "targets": [("versions/policies/policy11.py", "policy11.py"), ("tools/official_bench.py", "main()")],
     },
     {
         "id": "curated_boss_mode",
@@ -265,7 +265,7 @@ CONCEPT_NODES: list[dict[str, Any]] = [
             "why": "Boss-mode replay is the real-simulator condition; pred_* rows alone are not enough.",
             "candidates": "policy10 met the bar and was promoted as policy11; policy7/8/9 remain candidates.",
         },
-        "targets": [("policy10.py", "policy10.py"), ("policy11.py", "policy11.py"), ("tools/official_bench.py", "official_bench.py")],
+        "targets": [("versions/policies/policy10.py", "policy10.py"), ("versions/policies/policy11.py", "policy11.py"), ("tools/official_bench.py", "official_bench.py")],
     },
     {
         "id": "curated_prediction_rows",
@@ -284,7 +284,7 @@ CONCEPT_NODES: list[dict[str, Any]] = [
         "id": "curated_graph_scope",
         "label": "GRAPH SCOPE: AST-only index",
         "attributes": {
-            "covers": "Root/tool policy Python code, not engine internals or docs.",
+            "covers": "Active root policy, tool Python code, and versions/policies/; not engine internals or docs.",
             "why": "No LLM key or Ollama; graphify extract used --code-only.",
             "refresh": "graphify update --force; cluster-only; python tools/annotate_graph.py",
         },
@@ -302,10 +302,10 @@ CONCEPT_NODES: list[dict[str, Any]] = [
             "status": "Tiny in non-boss runs; promoted via policy10/policy11 after boss-mode replay.",
         },
         "targets": [
-            ("policy9.py", "_opp_speed()"),
-            ("policy10.py", "_opp_speed()"),
-            ("policy11.py", "_opp_speed()"),
-            ("policy9.py", "_switch_score()"),
+            ("versions/policies/policy9.py", "_opp_speed()"),
+            ("versions/policies/policy10.py", "_opp_speed()"),
+            ("versions/policies/policy11.py", "_opp_speed()"),
+            ("versions/policies/policy9.py", "_switch_score()"),
         ],
     },
     {
@@ -317,10 +317,10 @@ CONCEPT_NODES: list[dict[str, Any]] = [
             "rejected": "Direct Infernape -> Alakazam gives Infernape a free attack.",
         },
         "targets": [
-            ("policy7.py", "_tactical_switch()"),
-            ("policy8.py", "_tactical_switch()"),
-            ("policy10.py", "_tactical_switch()"),
-            ("policy11.py", "_tactical_switch()"),
+            ("versions/policies/policy7.py", "_tactical_switch()"),
+            ("versions/policies/policy8.py", "_tactical_switch()"),
+            ("versions/policies/policy10.py", "_tactical_switch()"),
+            ("versions/policies/policy11.py", "_tactical_switch()"),
         ],
     },
 ]
